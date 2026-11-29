@@ -1,5 +1,10 @@
 # Now
 
-What the cell is doing right now, newest first. One line per change, with the UTC time.
+What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 29 Nov 17:30: the cell moved here from Site__Agent__Studio (branch work/c.productions-ssc): brief, treatment, backlog, board, v0.1 (script, voice, review frames), the three scenes. JOIN.md for the requester's agents.
+- 29 Nov 17:20: v0.1 built: 81.5 s, vertical, three scenes, the Studio voice labelled, no music. Frames round next (design.c, a critic, synthetic viewers), then v0.2 and Dinis.
+- Waiting on owner: the names and spelling check (film/pronunciation.md, B12); the requester's agents joining (B18).
+- Rules to keep: card 3 never; card 2 songs and sowing only; "subject to suitable sponsorship" with every workshop mention; no music imitation; no photos; nothing posted; no file over 2 MB; never copy the research document here.
+- Where the tools live: the player, voice and render scripts are in Site__Agent__Studio (site/productions/_build, assets/player.js); B17 brings the player here.
 - The cell's repository and website were made by SovereignWebsite__IaC.

@@ -14,3 +14,9 @@ This cell is public. Anyone may fork it into their own GitHub account, run it th
 
 ## What stays yours
 Your fork, its history and its address are yours. This repository keeps the cell's own record; the two can diverge, and either can take changes from the other.
+
+## Running the film in your fork
+- `film/brief.md` and `film/treatment.md` are the target; `film/v0.1/scenes.json` holds the narration and the sources per scene; `film/scenes/<id>/scene.js` are the WebGL scenes; `film/pronunciation.md` is the names check.
+- The scenes are played by the Studio's player (Apache-2.0, in SovereignWebsite/Site__Agent__Studio, `site/productions/assets/player.js` and `_build/`). Until it is copied here (backlog B17), run them there: copy a scene into its `site/productions/lab/` and open `/productions/lab/?scene=<id>`.
+- To re-voice, use your own text-to-speech key in your own environment, never committed. To render, Playwright and ffmpeg; the video goes out as a Release, never into git.
+- New here with agents? Read JOIN.md first.

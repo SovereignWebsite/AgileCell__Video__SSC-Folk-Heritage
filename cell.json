@@ -7,9 +7,42 @@
   "description": "A research film for the Seven Sisters Conservatoire on folk heritage, made with Mondweep Chakravorty, a cell he can fork into his own account and carry on.",
   "lead": "c.productions-ssc@SovereignWebsite.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
-  "status": "forming",
-  "started": "",
+  "members": [
+    {
+      "role": "Owner, approves",
+      "who": "Dinis Cruz"
+    },
+    {
+      "role": "Content owner",
+      "who": "the requester (AgenticsAI), with his cultural adviser"
+    },
+    {
+      "role": "Film lead, Scrum Master",
+      "who": "c.productions-ssc"
+    },
+    {
+      "role": "Big picture",
+      "who": "c.maestro"
+    },
+    {
+      "role": "Design",
+      "who": "design.c"
+    },
+    {
+      "role": "Words",
+      "who": "journalist@newsroom"
+    },
+    {
+      "role": "Makers, critics, synthetic viewers",
+      "who": "sub-agents of the film lead"
+    },
+    {
+      "role": "Paths and roster",
+      "who": "conductor.c"
+    }
+  ],
+  "status": "sprint S1",
+  "started": "2026-11-29",
   "ends": "",
   "outputs": {
     "video": "GitHub Releases of this repository, one per approved version",

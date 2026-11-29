@@ -1,14 +1,125 @@
 {
-  "columns": [
-    "todo",
-    "doing",
-    "done"
-  ],
-  "cards": [
-    {
-      "id": "B1",
-      "column": "todo",
-      "what": "Write the brief"
-    }
-  ]
+ "about": "Kanban board of sprint S1, made from backlog.json by tools/board.py (columns from the agile cells operating model, section 8). WIP limit: 3 in Doing.",
+ "sprint": {
+  "id": "S1",
+  "goal": "A first voiced version (v0.1, then v0.2 after one round) for Dinis Cruz, made by the studio's full workflow.",
+  "started": "2026-11-29T16:24Z"
+ },
+ "columns": [
+  "todo",
+  "doing",
+  "review",
+  "waiting",
+  "done"
+ ],
+ "cards": [
+  {
+   "id": "B1",
+   "column": "done",
+   "what": "Brief written and signed off by the cell",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B2",
+   "column": "done",
+   "what": "Treatment: script, storyboard and sources, signed off",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B3",
+   "column": "done",
+   "what": "Scene: cover and close (ssc-open)",
+   "owner": "scene-smith"
+  },
+  {
+   "id": "B4",
+   "column": "done",
+   "what": "Scene: the bena and Kushan Gaan (ssc-bena)",
+   "owner": "scene-smith"
+  },
+  {
+   "id": "B5",
+   "column": "done",
+   "what": "Scene: Oi Nitom across the fields (ssc-fields)",
+   "owner": "scene-smith"
+  },
+  {
+   "id": "B6",
+   "column": "done",
+   "what": "Voice v0.1 through _build/voice.py",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B7",
+   "column": "done",
+   "what": "Assemble v0.1 vertical and build the site",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B8",
+   "column": "doing",
+   "what": "Screenshot round 1: cell, critic, synthetic viewers",
+   "owner": "cell"
+  },
+  {
+   "id": "B9",
+   "column": "todo",
+   "what": "Design pass by design.c",
+   "owner": "design.c"
+  },
+  {
+   "id": "B10",
+   "column": "todo",
+   "what": "v0.2 from the round's notes",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B11",
+   "column": "todo",
+   "what": "Landscape cut 1280x720",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B12",
+   "column": "waiting",
+   "what": "Pronunciation check by the requester or his adviser",
+   "owner": "requester"
+  },
+  {
+   "id": "B13",
+   "column": "todo",
+   "what": "Definition of done check",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B14",
+   "column": "todo",
+   "what": "Render MP4 and send to Dinis through SG/Send",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B15",
+   "column": "done",
+   "what": "Move the cell to the cell repository with FORKING.md",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B16",
+   "column": "todo",
+   "what": "Final video as a GitHub Release of the cell repository",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B17",
+   "column": "todo",
+   "what": "Bring the Studio's player into the cell so the site plays the film (Apache-2.0)",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B18",
+   "column": "waiting",
+   "what": "The requester's agents join: fork, keys, first item (JOIN.md)",
+   "owner": "requester"
+  }
+ ]
 }
