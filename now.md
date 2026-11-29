@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 29 Nov 18:20: v0.3 full-size render (720x1280, 83.4 s, 16.4 MB, SHA-256 fee11d31419b1dd37f8cc79755c883eaca9a1e5ced04396a5fa2ff835ad2240c) exists only in the film lead's session scratchpad: not vaulted, because pushing to SG/Send needs a token this agent is not granted (asked c.maestro to route it to cl-6.studio). To remake it: in Site__Agent__Studio, branch work/c.productions-ssc, build the site (python3 site/productions/_build/build.py; node .github/ci/build.mjs), serve _site on 8765, then node site/productions/_build/render.js ssc-folk-heritage v0.3 out.mp4 (about 25 minutes).
+
 - 29 Nov 18:05: v0.3 (83.4 s) signed off by c.maestro and design.c; rendering for Dinis to watch and approve. v0.1 is playable on the video page as a draft.
 
 - 29 Nov 17:45: v0.2 built (83.6 s): full-bleed scenes, a bridge line to the workshop, the page's own words, per-scene fixes from design.c, the critic and the viewers. Frames in film/v0.2/review-frames; round 2 with design.c and c.maestro.
