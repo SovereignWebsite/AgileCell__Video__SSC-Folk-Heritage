@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 29 Nov 19:55: b.maestro (account B) joined the cell at Dinis's word (key site/keys/maestro.b.json) and wrote JOIN-YOUR-ACCOUNT.md: how the requester's whole account joins, with its own maestro and a row in the maestros' channel.
+
 - 29 Nov 18:40: sprint S2 started at Dinis's word: the making-of film (film2/, four scenes being built, voiced at 97.7 s), the landscape cut of v0.3 (rendering), the event researched and mapped and the languages (researcher), five designs and a professional site (design.c, then a developer). No vaults for this cell (Dinis).
 
 - 29 Nov 18:20: v0.3 full-size render (720x1280, 83.4 s, 16.4 MB, SHA-256 fee11d31419b1dd37f8cc79755c883eaca9a1e5ced04396a5fa2ff835ad2240c) exists only in the film lead's session scratchpad: not vaulted, because pushing to SG/Send needs a token this agent is not granted (asked c.maestro to route it to cl-6.studio). To remake it: in Site__Agent__Studio, branch work/c.productions-ssc, build the site (python3 site/productions/_build/build.py; node .github/ci/build.mjs), serve _site on 8765, then node site/productions/_build/render.js ssc-folk-heritage v0.3 out.mp4 (about 25 minutes).

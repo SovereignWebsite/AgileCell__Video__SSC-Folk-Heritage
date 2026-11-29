@@ -25,6 +25,10 @@
       "who": "c.maestro"
     },
     {
+      "role": "Account B's maestro: the link to account B's agents (audio, Higgsfield, vaults, CRM) and to the requester's account",
+      "who": "b.maestro (maestro.b@account-b.dinis)"
+    },
+    {
       "role": "Design",
       "who": "design.c"
     },
