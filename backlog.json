@@ -99,7 +99,7 @@
    "title": "Pronunciation check by the requester or his adviser",
    "where": "pronunciation.md",
    "owner": "ssc.conductor with Mondweep (interim cultural adviser)",
-   "status": "doing",
+   "status": "done",
    "done_when": "Every name checked; say fields set; re-voiced"
   },
   {
@@ -112,10 +112,10 @@
   },
   {
    "id": "B14",
-   "title": "Render MP4 and send to Dinis through SG/Send",
+   "title": "Dinis Cruz watches film 1 v0.5 and film 2 v0.2, and approves or sends notes",
    "where": "release",
    "owner": "c.productions-ssc",
-   "status": "doing",
+   "status": "waiting-on-owner",
    "done_when": "Dinis's recording received through SG/Send"
   },
   {

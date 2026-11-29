@@ -192,8 +192,8 @@ ${body}
 
 // ---------- shared pieces ----------
 const fmtLen = (s) => `${Math.floor(s / 60)} min ${Math.round(s % 60)} s`;
-const V = { dir: 'v0.4', file: 'one-string-many-fields-v0.4-draft.mp4', poster: 'poster.jpg', len: 86.5 };
-const H = { dir: 'v0.4-horizontal', file: 'one-string-many-fields-v0.4-horizontal-draft.mp4', poster: 'poster.jpg', len: 86.5 };
+const V = { dir: 'v0.5', file: 'one-string-many-fields-v0.5-draft.mp4', poster: 'poster.jpg', len: 95.0 };
+const H = { dir: 'v0.5-horizontal', file: 'one-string-many-fields-v0.5-horizontal-draft.mp4', poster: 'poster.jpg', len: 95.0 };
 const hasH = existsSync(`site/video/${H.dir}/${H.file}`);
 const video = ({ base, f, w, h, label, cls }) => `<video class="${cls}" controls preload="metadata" playsinline width="${w}" height="${h}" poster="${base}${f.dir}/${f.poster}" aria-label="${esc(label)}" data-duration-for><source src="${base}${f.dir}/${f.file}" type="video/mp4"><track kind="captions" src="${base}${f.dir}/captions.en.vtt" srclang="en" label="English" default><p>Your browser cannot play this film here. <a href="${base}${f.dir}/${f.file}">Download it</a> (MP4).</p></video>`;
 const soon = ({ base, path, w, h, label, cls, text }) => `<video class="${cls}" controls preload="metadata" playsinline width="${w}" height="${h}" aria-label="${esc(label)}" hidden data-src="${base}${path}.mp4" data-poster="${base}${dirname(path)}/poster.jpg" data-track="${base}${dirname(path)}/captions.en.vtt" data-duration-for><p>${esc(text)}</p></video>
@@ -225,12 +225,12 @@ const home = shell({
   <h2 id="films-h" class="band-label">The films</h2>
   <div class="films">
     <figure class="film film--v">
-      <div class="film-frame">${video({ base: '/video/', f: V, w: 540, h: 960, label: 'One string, many fields, vertical draft v0.4', cls: 'film-video' })}</div>
-      ${filmMeta({ title: 'One string, many fields', kind: 'Vertical, draft v0.4', len: fmtLen(V.len), transcript: '/video/#transcript' })}
+      <div class="film-frame">${video({ base: '/video/', f: V, w: 540, h: 960, label: 'One string, many fields, vertical draft v0.5', cls: 'film-video' })}</div>
+      ${filmMeta({ title: 'One string, many fields', kind: 'Vertical, draft v0.5', len: fmtLen(V.len), transcript: '/video/#transcript' })}
     </figure>
     <figure class="film film--h">
-      <div class="film-frame">${hasH ? video({ base: '/video/', f: H, w: 960, h: 540, label: 'One string, many fields, landscape draft v0.4', cls: 'film-video' }) : soon({ base: '/video/', path: `${H.dir}/${H.file.replace('.mp4', '')}`, w: 960, h: 540, label: 'One string, many fields, landscape draft v0.4', cls: 'film-video', text: 'The landscape cut of v0.4 is coming soon.' })}</div>
-      ${filmMeta({ title: 'One string, many fields', kind: 'Landscape, draft v0.4', len: fmtLen(H.len), transcript: '/video/#transcript', extra: ' · <a href="/video/#main">Every version</a>' })}
+      <div class="film-frame">${hasH ? video({ base: '/video/', f: H, w: 960, h: 540, label: 'One string, many fields, landscape draft v0.5', cls: 'film-video' }) : soon({ base: '/video/', path: `${H.dir}/${H.file.replace('.mp4', '')}`, w: 960, h: 540, label: 'One string, many fields, landscape draft v0.5', cls: 'film-video', text: 'The landscape cut of v0.5 is coming soon.' })}</div>
+      ${filmMeta({ title: 'One string, many fields', kind: 'Landscape, draft v0.5', len: fmtLen(H.len), transcript: '/video/#transcript', extra: ' · <a href="/video/#main">Every version</a>' })}
     </figure>
   </div>
   <p class="films-note">Both cuts are drafts for review: the names are still to be checked with the communities, and the film is not yet approved by the Seven Sisters Conservatoire. There is no music, by rule: no machine should imitate songs that belong to living communities.</p>
@@ -287,7 +287,7 @@ write('site/index.html', home);
 const frames = [['01-thumb-1', 'The cover: one amber string over a river of fields, with the title One string, many fields'], ['02-cover-2', 'The cover with its caption'], ['03-night-2', 'Kushan Gaan: a ring of lamps in a night field'], ['04-string-3', 'The bena: a single bowed string of amber light'], ['05-troupe-3', 'The troupe as lights: the Dowari, the Pails and the khol'], ['06-river-2', 'The Mising community along the Brahmaputra, songs as threads of light'], ['07-sowing-3', 'Ali-Aye-Ligang: a line of lights sowing Ahu paddy'], ['08-workshop-3', 'Seven lights gather at Guwahati: the 2027 workshop, subject to suitable sponsorship'], ['09-involved-2', 'The get-involved address'], ['10-credits-3', 'Credits: the communities, the sources, and that it is a draft']];
 const videoPage = shell({
   id: 'video', path: '/video/', title: 'Every version', scripts: ['/assets/app.js', '/player/player2.js'],
-  desc: 'Every version of One string, many fields: the v0.4 drafts in vertical and landscape, the earlier v0.3 and v0.1, frames, transcript and releases.',
+  desc: 'Every version of One string, many fields: the v0.5 drafts in vertical and landscape (names voiced as the requester checked them), the earlier v0.3 and v0.1, frames, transcript and releases.',
   body: `${mainOpen()}
 <div class="mark">From the cell</div>
 <h1>The films, version by version</h1>
@@ -310,16 +310,17 @@ const videoPage = shell({
 <div class="script" data-role="script" hidden></div>
 <div data-role="out"></div>
 </section>
-<h2 id="v04">In review: v0.4, not yet approved</h2>
+<h2 id="v05">In review: v0.5, not yet approved</h2>
+<p class="note">The names are voiced as the requester checked them (film/pronunciation.md), by an AI voice through OpenRouter. No one has yet checked this take by ear: the requester or his adviser should listen for Mising, Ramayana, Pails, Brahmaputra, Guwahati and Assam before the film is shown more widely.</p>
 <p>About 83 seconds, every frame drawn in code, the voice made by AI, no music. Signed off by the cell (c.maestro, design.c) and waiting for Dinis Cruz. The captions are also burned into the picture.</p>
 <div class="films films--page">
-  <figure class="film film--v"><div class="film-frame">${video({ base: '', f: V, w: 540, h: 960, label: 'One string, many fields, vertical draft v0.4', cls: 'film-video' })}</div>${filmMeta({ title: 'Vertical, v0.4', kind: '540 by 960, 1.9 MB', len: fmtLen(V.len), transcript: '#transcript' })}</figure>
-  <figure class="film film--h"><div class="film-frame">${hasH ? video({ base: '', f: H, w: 960, h: 540, label: 'One string, many fields, landscape draft v0.4', cls: 'film-video' }) : soon({ base: '', path: `${H.dir}/${H.file.replace('.mp4', '')}`, w: 960, h: 540, label: 'One string, many fields, landscape draft v0.4', cls: 'film-video', text: 'The landscape cut of v0.4 is coming soon.' })}</div>${filmMeta({ title: 'Landscape, v0.4', kind: '960 by 540, 1.8 MB', len: fmtLen(H.len), transcript: '#transcript' })}</figure>
+  <figure class="film film--v"><div class="film-frame">${video({ base: '', f: V, w: 540, h: 960, label: 'One string, many fields, vertical draft v0.5', cls: 'film-video' })}</div>${filmMeta({ title: 'Vertical, v0.5', kind: '540 by 960, 1.9 MB', len: fmtLen(V.len), transcript: '#transcript' })}</figure>
+  <figure class="film film--h"><div class="film-frame">${hasH ? video({ base: '', f: H, w: 960, h: 540, label: 'One string, many fields, landscape draft v0.5', cls: 'film-video' }) : soon({ base: '', path: `${H.dir}/${H.file.replace('.mp4', '')}`, w: 960, h: 540, label: 'One string, many fields, landscape draft v0.5', cls: 'film-video', text: 'The landscape cut of v0.5 is coming soon.' })}</div>${filmMeta({ title: 'Landscape, v0.5', kind: '960 by 540, 1.8 MB', len: fmtLen(H.len), transcript: '#transcript' })}</figure>
 </div>
 <h2 id="frames">One frame per scene</h2>
-<p>Frames of v0.3 (v0.4 changes only the workshop scene):</p>
+<p>Frames of v0.3 (v0.4 changed the workshop scene; v0.5 the voice):</p>
 <ul class="frames">${frames.map(([f, alt]) => `<li><img src="v0.3/${f}.jpg" width="240" height="427" alt="${esc(alt)}" loading="lazy"></li>`).join('')}</ul>
-<h2 id="transcript">Transcript of v0.4</h2>
+<h2 id="transcript">Transcript of v0.5</h2>
 <p>The voice is made by AI. Phonetic spellings for the voice are never shown; the names are still to be checked (<a href="${blob('film/pronunciation.md')}">film/pronunciation.md</a>).</p>
 <div data-render="transcript-film">${R.renderTranscript(film.scenes)}</div>
 <h2 id="earlier">Earlier drafts</h2>
