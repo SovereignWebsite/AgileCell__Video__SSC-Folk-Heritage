@@ -120,6 +120,12 @@
    "column": "waiting",
    "what": "The requester's agents join: fork, keys, first item (JOIN.md)",
    "owner": "requester"
+  },
+  {
+   "id": "B19",
+   "column": "waiting",
+   "what": "Real, credited, consented recordings of the bena, the khol and an Oi Nitom (from the synthetic viewers)",
+   "owner": "requester"
   }
  ]
 }

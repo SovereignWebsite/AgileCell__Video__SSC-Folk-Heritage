@@ -148,7 +148,15 @@
    "where": "JOIN.md",
    "owner": "requester",
    "status": "waiting-on-owner",
-   "done_when": "A first pull request or signed diff from his agents"
+   "done_when": "riskmandate-mondweep added as collaborator (factory.c, at Dinis's word); a first pull request or signed diff from his agents"
+  },
+  {
+   "id": "B19",
+   "title": "Real, credited, consented recordings of the bena, the khol and an Oi Nitom (from the synthetic viewers)",
+   "where": "film/",
+   "owner": "requester",
+   "status": "waiting-on-owner",
+   "done_when": "Musicians named with consent; a licence on record; then the film uses them in place of silence"
   }
  ]
 }
