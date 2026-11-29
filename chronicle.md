@@ -22,3 +22,4 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - 29 Nov 18:00: v0.1 on the video page as a draft (540x960, 1.7 MB, under the 2 MB rule; c.maestro agreed), with a captions track, at Dinis's request.
 - 29 Nov 18:05: v0.3 signed off by the cell: c.maestro (with its critic's notes) and design.c (two non-blocking nits, B20). Rendering for Dinis.
 - 29 Nov 18:15: v0.3 rendered (83.4 s) and on the video page as a draft (1.8 MB, captions track); v0.1 kept as the earlier draft. Waiting for Dinis's approval.
+- 29 Nov 18:40: Dinis asks for a guided-tour film of how the film and its sound were made, a landscape cut, the event researched and mapped, five designs including cultural ones, the native languages; no vaults for this cell. Sprint S2 started.

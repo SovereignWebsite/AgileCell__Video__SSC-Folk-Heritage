@@ -1,9 +1,9 @@
 {
  "about": "Kanban board of sprint S1, made from backlog.json by tools/board.py (columns from the agile cells operating model, section 8). WIP limit: 3 in Doing.",
  "sprint": {
-  "id": "S1",
-  "goal": "A first voiced version (v0.1, then v0.2 after one round) for Dinis Cruz, made by the studio's full workflow.",
-  "started": "2026-11-29T16:24Z"
+  "id": "S2",
+  "goal": "The making-of film, the landscape cut, and the site as a professional website about the film, its making and its event (five designs, the event researched and mapped, the languages).",
+  "started": "2026-11-29T17:50Z"
  },
  "columns": [
   "todo",
@@ -132,6 +132,42 @@
    "column": "todo",
    "what": "Two design nits for the next version: lift the cover arc 20 px off the AI label; the Mising district line to 36 px type",
    "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B21",
+   "column": "doing",
+   "what": "The making-of film: brief, treatment, four scenes, voice, rounds",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B22",
+   "column": "doing",
+   "what": "Landscape cut of v0.3",
+   "owner": "c.productions-ssc"
+  },
+  {
+   "id": "B23",
+   "column": "doing",
+   "what": "The event researched and mapped (data graph with sources)",
+   "owner": "researcher"
+  },
+  {
+   "id": "B24",
+   "column": "doing",
+   "what": "The native languages mapped (names in native script only where sourced, to be checked by a speaker)",
+   "owner": "researcher"
+  },
+  {
+   "id": "B25",
+   "column": "doing",
+   "what": "Five designs and a professional site (design.c's spec, a developer sub-agent)",
+   "owner": "design.c + developer"
+  },
+  {
+   "id": "B26",
+   "column": "done",
+   "what": "No vaults for this cell (Dinis, 29 Nov): renders are remade from git",
+   "owner": "owner"
   }
  ]
 }
