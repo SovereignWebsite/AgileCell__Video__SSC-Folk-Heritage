@@ -54,8 +54,8 @@ const furrowZ = (j) => FIELD.z0 + (j + 0.5) * FIELD.sp;
 
 // ---- cameras: [time, x, y, z, tx, ty, tz] keys per orientation ----
 const CAM = {
-  port: { fov: 54, keys: [[0, -74, 9, 22, -20, -1.2, -66], [9.4, -70, 8.5, 12, -16, -1.7, -76], [12.8, -81, 9.5, -40, -49, -2.5, -57.5], [END, -72, 9, -42, -38, -2.5, -59]] },
-  land: { fov: 38, keys: [[0, -76, 7, 24, -26, 0.2, -66], [9.4, -72, 6.8, 14, -22, 0, -76], [12.8, -70, 11, -31, -49, -3, -60], [END, -65, 10.5, -32, -45, -3, -61]] },
+  port: { fov: 54, keys: [[0, -74, 9, 22, -20, -1.2, -66], [9.4, -72, 8.8, 17, -18, -1.4, -71], [12.8, -81, 9.5, -40, -49, -2.5, -57.5], [END, -72, 9, -42, -38, -2.5, -59]] },
+  land: { fov: 38, keys: [[0, -76, 7, 24, -26, 0.2, -66], [9.4, -74, 6.9, 19, -24, 0.1, -71], [12.8, -70, 11, -31, -49, -3, -60], [END, -65, 10.5, -32, -45, -3, -61]] },
 };
 const camAt = (o, t) => {
   const k = CAM[o].keys; let i = 0; while (i < k.length - 2 && t > k[i + 1][0]) i++;
@@ -194,7 +194,7 @@ export async function create({ canvas, THREE, reduced }) {
   // placed by where they fall on the vertical frame at 5 s (the narrower view), then put on solid ground
   { const c = camAt('port', 5); probe.fov = CAM.port.fov; probe.aspect = 720 / 1280; probe.updateProjectionMatrix();
     probe.position.set(c[0], c[1], c[2]); probe.lookAt(c[3], c[4], c[5]); probe.updateMatrixWorld();
-    for (const [sx, sy] of [[0.12, 0.665], [0.38, 0.575], [0.66, 0.655], [0.9, 0.585]]) {
+    for (const [sx, sy] of [[0.12, 0.625], [0.38, 0.56], [0.66, 0.615], [0.9, 0.57]]) {
       v3.set(sx * 2 - 1, 1 - sy * 2, 0.5).unproject(probe).sub(probe.position).normalize();
       const k = (0.6 - probe.position.y) / v3.y; let x = probe.position.x + v3.x * k; const z = probe.position.z + v3.z * k;
       const dr = x - riverX(z), half = riverW(z) / 2 + 4; if (Math.abs(dr) < half) x = riverX(z) + Math.sign(dr || 1) * half;
@@ -225,7 +225,7 @@ export async function create({ canvas, THREE, reduced }) {
   // when the song first reaches each light
   const reached = people.map(() => 99); segs.forEach((s) => { reached[s.a] = Math.min(reached[s.a], s.t0); reached[s.b] = Math.min(reached[s.b], s.t0 + s.dur); });
   // the lights that gather into the line, nearest the field first, ordered by z so the paths do not cross much
-  const NL = FIELD.N, gather = [...people.keys()].sort((a, b) => Math.hypot(people[a].x - FIELD.x0, people[a].z - FIELD.z0) - Math.hypot(people[b].x - FIELD.x0, people[b].z - FIELD.z0)).slice(0, NL);
+  const NL = FIELD.N, gather = [...people.keys()].filter((i) => !people[i].near).sort((a, b) => Math.hypot(people[a].x - FIELD.x0, people[a].z - FIELD.z0) - Math.hypot(people[b].x - FIELD.x0, people[b].z - FIELD.z0)).slice(0, NL);
   const sortedG = [...gather].sort((a, b) => people[a].z - people[b].z), slotOf = new Map(sortedG.map((p, j) => [p, j]));
   // seeds along every furrow, released as the line passes
   const seeds = [];
@@ -320,7 +320,7 @@ export async function create({ canvas, THREE, reduced }) {
       let x = p.x, y = 0.6 + 0.08 * Math.sin(t * 1.3 + p.ph), z = p.z, k = 1;
       if (slot !== undefined) { const kk = gK(10.0 + slot * 0.06), [lx, ly, lz] = lineLight(slot, t); x = lerp(p.x, lx, kk); z = lerp(p.z, lz, kk); y = lerp(y, ly, kk) + 9 * Math.sin(Math.PI * kk) * (1 - 0.5 * kk);
         setP(n++, x, y, z, AMBER, lerp(lit, 1.25, kk), lerp(p.near ? 1.0 : 2.6, 0.75, kk)); }
-      else { k = 1 - 0.6 * ss(10, 12.5, t); setP(n++, x, y, z, AMBER, lit * k, p.near ? 1.0 : 2.6); }
+      else { k = p.near ? 1 - ss(9.4, 10.2, t) : 1 - 0.6 * ss(10, 12.5, t); setP(n++, x, y, z, AMBER, lit * k, p.near ? 1.0 : 2.6); }
     });
     const song = 1 + 0.4 * ss(5.8, 6.8, t) * (1 - ss(9, 10.5, t)); // the threads brighten as their name appears
     // threads: drawn light to light; from 10 s each becomes the trail of one light of the line
@@ -331,7 +331,8 @@ export async function create({ canvas, THREE, reduced }) {
         const pulse = 0.5 * Math.exp(-(((u - ((t * 0.32 + g.ph) % 1.4) + 0.2) / 0.08) ** 2));
         let [x, y, z] = threadAt(g, u, t);
         let k = song * (0.75 + pulse + 1.2 * Math.exp(-(((head - u) * 14) ** 2)) * (head < 1 ? 1 : 0)) * vis;
-        const kk = s5((t - 10.1 - 0.9 * u - (si % 4) * 0.12) / 2.4);
+        const kk = g.near ? 0 : s5((t - 10.1 - 0.9 * u - (si % 4) * 0.12) / 2.4);
+        if (g.near) k *= 1 - ss(9.4, 10.2, t); // the near song fades as the camera moves on, so it never sweeps into the caption band
         if (kk > 0) { const [tx, ty, tz] = trailAt(j, u, t); x = lerp(x, tx, kk); z = lerp(z, tz, kk); y = lerp(y, ty, kk) + 6 * Math.sin(Math.PI * kk) * (1 - u * 0.5);
           k = lerp(k, 0.62 * (1 - u) ** 1.3 * (si % NL === j || slotOf.has(g.b) ? 1 : 0.6), kk) * (head > 0 || kk > 0.02 ? 1 : 0); }
         setP(n++, x, y, z, THREAD, k * (g.near ? 0.8 : 1), lerp(g.near ? 0.32 : 0.9, 0.22, kk));

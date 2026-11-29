@@ -22,7 +22,7 @@ const WORDS = {
   title: 'Kushan Gaan',
   folk: 'a folk drama of the Koch-Rajbongshi people',
   ramayana: ['the Ramayana:', ' sung, danced, acted'],
-  mul: ['the Mul (or Gidal):', ' lead singer'],
+  mul: ['the Mul:', ' lead singer'],
   bena: ['bena:', ' one string, bowed'],
   dowari: ['Dowari:', ' comic assistant'],
   pails: ['Pails:', ' chorus'],
@@ -32,6 +32,9 @@ const WORDS = {
 const SHOW = { title: [0.5, 9.1], folk: [2.3, 9.1], ramayana: [5.4, 9.1], mul: [9.7, 17.1], bena: [12.4, 17.1], dowari: [18.0, 26], pails: [20.5, 26], khol: [23.0, 26] };
 const T = { dolly: [9, 11.2], irisIn: [10.7, 11.7], bowIn: 11.9, bowOff: 15.6, irisOut: [16.1, 17.0], dowari: 17.4, pails: 20.1, drums: 22.4, still: 24.6 };
 
+// Line sizes are font sizes in canvas pixels at 720 wide (portrait) or 720 high (landscape). A capital in Inter is about
+// 0.73 of the font size, so 36 px type gives 26 px capitals, which is what design asked the lines to measure.
+const LINE_PX = 36;
 const PAPER = '#f3ead8', SECOND = '#9aa3b8';
 const KHOL = [0.722, 0.510, 0.227], AMBER = [0.949, 0.706, 0.353], SILVER = [0.788, 0.827, 0.851], ROSE = [0.949, 0.627, 0.482], INKW = [0.953, 0.918, 0.847];
 const FONT = '"SSC Inter", Inter, system-ui, sans-serif';
@@ -55,9 +58,9 @@ const BEATS = []; for (let k = 0; k < 8; k++) BEATS.push({ t: T.drums + 0.35 + k
 // Design layouts, in pixels. Portrait keeps words below the top 8% and everything key above the bottom 26%;
 // landscape keeps words in a left column below the top 8% and the bottom 20% clear.
 const LAY = {
-  port: { W: 720, H: 1280, fov: 62, shift: [0, 0.12], shift3: [0, 0.0], text: { x: 360, align: 'c', y: [140, 188, 232] }, lab: { y: [140, 192, 244] },
-    str: { A: [168, 770], B: [580, 340], amp: 62 }, troupeK: 1.0 },
-  land: { W: 1280, H: 720, fov: 40, shift: [0.36, -0.04], shift3: [0.12, 0.0], text: { x: 70, align: 'l', y: [96, 144, 186] }, lab: { y: [96, 146, 196] },
+  port: { W: 720, H: 1280, fov: 62, fieldK: 1.14, shift: [0, 0.1], shift3: [0, 0.0], text: { x: 360, align: 'c', y: [140, 200, 244, 300] }, lab: { y: [140, 200, 260] },
+    str: { A: [168, 700], B: [580, 290], amp: 62 }, troupeK: 1.0 },
+  land: { W: 1280, H: 720, fov: 40, fieldK: 1.0, shift: [0.36, -0.04], shift3: [0.12, 0.0], text: { x: 70, align: 'l', y: [96, 154, 198, 252] }, lab: { y: [96, 156, 216] },
     str: { A: [520, 498], B: [1190, 250], amp: 56 }, troupeK: 1.0 },
 };
 
@@ -92,11 +95,14 @@ export async function create({ canvas, THREE, reduced }) {
 
   // the field: grass under moonless indigo, a circle of trodden earth, lamp light pooling on the ring, the performers'
   // light on the floor, and the khol's pulses spreading over the ground
-  const gU = { uLamp: { value: 1 }, uMul: { value: new THREE.Vector4() }, uDow: { value: new THREE.Vector4() }, uRings: { value: Array.from({ length: 8 }, () => new THREE.Vector4()) }, uLit: { value: 1 } };
+  // in portrait, every light fades out above the band the player keeps for its pill and captions (68% down and below)
+  const FADE = { value: new THREE.Vector2(1280, 1) };
+  const fadeGL = 'float fadeK(){ float y = 1.0 - gl_FragCoord.y / uFade.x; return smoothstep(0.50, 0.67, y) * uFade.y; } float fadeY(){ return 1.0 - 0.97 * fadeK(); }';
+  const gU = { uLamp: { value: 1 }, uMul: { value: new THREE.Vector4() }, uDow: { value: new THREE.Vector4() }, uRings: { value: Array.from({ length: 8 }, () => new THREE.Vector4()) }, uLit: { value: 1 }, uFade: FADE };
   const groundGeo = keep(new THREE.PlaneGeometry(320, 320)); groundGeo.rotateX(-Math.PI / 2);
   const ground = new THREE.Mesh(groundGeo, keep(new THREE.ShaderMaterial({ uniforms: gU,
     vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-    fragmentShader: `precision highp float; varying vec3 vW; uniform float uLamp, uLit; uniform vec4 uMul, uDow; uniform vec4 uRings[8];
+    fragmentShader: `precision highp float; varying vec3 vW; uniform float uLamp, uLit; uniform vec4 uMul, uDow; uniform vec4 uRings[8]; uniform vec2 uFade; ${fadeGL}
       float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
       float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(h(i), h(i + vec2(1, 0)), f.x), mix(h(i + vec2(0, 1)), h(i + vec2(1, 1)), f.x), f.y); }
       void main(){ vec2 p = vW.xz; float r = length(p), th = atan(p.y, p.x), vD = distance(vW, cameraPosition);
@@ -116,7 +122,7 @@ export async function create({ canvas, THREE, reduced }) {
         col += vec3(0.722, 0.510, 0.227) * ring * 0.75;
         float fog = 1.0 - exp(-max(vD - 18.0, 0.0) * 0.03);
         col = mix(col, vec3(0.075, 0.082, 0.19), fog);
-        col *= uLit;
+        col = mix(col * uLit, vec3(0.055, 0.060, 0.135) * uLit, fadeK());
         col += (h(gl_FragCoord.xy) - 0.5) * 2.0 / 255.0;
         gl_FragColor = vec4(col, 1.0); }` })));
   ground.frustumCulled = false; world.add(ground);
@@ -128,15 +134,15 @@ export async function create({ canvas, THREE, reduced }) {
   const aPos = new THREE.BufferAttribute(pos, 3), aCol = new THREE.BufferAttribute(col, 3), aSiz = new THREE.BufferAttribute(siz, 1), aHal = new THREE.BufferAttribute(hal, 1);
   [aPos, aCol, aSiz, aHal].forEach((a) => a.setUsage(THREE.DynamicDrawUsage));
   pGeo.setAttribute('position', aPos); pGeo.setAttribute('color', aCol); pGeo.setAttribute('size', aSiz); pGeo.setAttribute('halo', aHal);
-  const pU = { uPx: { value: 600 } };
+  const pU = { uPx: { value: 600 }, uFade: FADE };
   const points = new THREE.Points(pGeo, keep(new THREE.ShaderMaterial({ uniforms: pU, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
     vertexShader: `attribute vec3 color; attribute float size, halo; uniform float uPx; varying vec3 vC; varying float vH, vCore;
       void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.0); float px = size * uPx / -mv.z; gl_PointSize = clamp(px, 0.0, 512.0);
         vC = color * clamp(px / 2.5, 0.0, 1.0); vH = halo; vCore = clamp(2.2 / max(px, 1.0), 0.06, 0.5); gl_Position = projectionMatrix * mv; }`,
-    fragmentShader: `precision highp float; varying vec3 vC; varying float vH, vCore;
+    fragmentShader: `precision highp float; varying vec3 vC; varying float vH, vCore; uniform vec2 uFade; ${fadeGL}
       void main(){ float d = length(gl_PointCoord - 0.5) * 2.0; if (d > 1.0) discard;
         float core = smoothstep(vCore * 1.6 + 0.08, vCore * 0.6, d), halo = exp(-d * d * 7.0) * vH * (1.0 - d);
-        vec3 c = vC * (core * 1.5 + halo) + vec3(1.0) * core * 0.35 * length(vC);
+        vec3 c = (vC * (core * 1.5 + halo) + vec3(1.0) * core * 0.35 * length(vC)) * fadeY();
         gl_FragColor = vec4(c, 1.0); }` })));
   points.frustumCulled = false; points.renderOrder = 2; world.add(points);
 
@@ -224,11 +230,12 @@ export async function create({ canvas, THREE, reduced }) {
       runs.forEach(([s, wt, colr], i) => { g.font = fs[i]; g.fillStyle = colr; g.fillText(s, x, h / 2 + px * 0.06 * S); g.fillText(s, x, h / 2 + px * 0.06 * S); x += ws[i]; });
     }), transparent: true, depthTest: false, depthWrite: false })));
     m.frustumCulled = false; m.renderOrder = 6; over.add(m); m.userData = { w: cw / S, h: ch / S, pad: padX / S }; return m; };
-  const label = ([a, b], px = 26) => words([[a, 600, PAPER], [b, 400, SECOND]], px, true);
+  const label = ([a, b], px = LINE_PX) => words([[a, 600, PAPER], [b, 400, SECOND]], px, true);
   const TXT = {
     title: words([[WORDS.title, 600, PAPER]], 44),
-    folk: words([[WORDS.folk, 400, SECOND]], 26),
-    ramayana: words([[WORDS.ramayana[0], 600, PAPER], [WORDS.ramayana[1], 400, PAPER]], 28),
+    // the community line wraps after 'the' so it fits 720 wide at this size
+    folk: words([[WORDS.folk.slice(0, 19), 400, SECOND]], LINE_PX), folk2: words([[WORDS.folk.slice(20), 400, SECOND]], LINE_PX),
+    ramayana: words([[WORDS.ramayana[0], 600, PAPER], [WORDS.ramayana[1], 400, PAPER]], LINE_PX),
     mul: label(WORDS.mul), bena: label(WORDS.bena), dowari: label(WORDS.dowari), pails: label(WORDS.pails), khol: label(WORDS.khol),
   };
   // small marks before the troupe labels, in each role's own light
@@ -241,13 +248,13 @@ export async function create({ canvas, THREE, reduced }) {
   const tmp = new THREE.Vector3();
 
   // the camera, by time: high and slow over the field; down into the circle to the Mul; back up for the troupe
-  const poseField = (t) => { const k = sstep(t / 9); return { hr: lerp(17, 14.2, k), hy: lerp(17.5, 13.6, k), look: [0, 0, 0] }; };
+  const poseField = (t, L) => { const k = sstep(t / 9); return { hr: lerp(17, 14.2, k) * L.fieldK, hy: lerp(17.5, 13.6, k) * L.fieldK, look: [0, 0, 0] }; };
   const poseTroupe = (t, L) => { const k = sstep((t - 16) / 9); return { hr: lerp(6.4, 5.8, k) * L.troupeK, hy: lerp(3.9, 3.5, k) * L.troupeK, look: [0.12, 0.7, 0] }; };
   const poseMul = { hr: 4.0, hy: 2.3, look: [0, 1.0, 0] };
   const mixPose = (a, b, k) => ({ hr: lerp(a.hr, b.hr, k), hy: lerp(a.hy, b.hy, k), look: a.look.map((v, i) => lerp(v, b.look[i], k)) });
   const pose = (t, L) => {
-    if (t < T.dolly[0]) return poseField(t);
-    if (t < 14.4) return mixPose(poseField(T.dolly[0]), poseMul, s5((t - T.dolly[0]) / (T.dolly[1] - T.dolly[0])));
+    if (t < T.dolly[0]) return poseField(t, L);
+    if (t < 14.4) return mixPose(poseField(T.dolly[0], L), poseMul, s5((t - T.dolly[0]) / (T.dolly[1] - T.dolly[0])));
     return mixPose(poseMul, poseTroupe(t, L), s5((t - 14.4) / 1.6));
   };
 
@@ -273,7 +280,7 @@ export async function create({ canvas, THREE, reduced }) {
     const sk = s5((t - 14.4) / 1.6), shx = lerp(L.shift[0], L.shift3[0], sk), shy = lerp(L.shift[1], L.shift3[1], sk);
     cam.projectionMatrix.elements[8] = -shx; cam.projectionMatrix.elements[9] = -shy; cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert();
     cam.updateMatrixWorld();
-    pU.uPx.value = h / (2 * Math.tan((L.fov * Math.PI) / 360));
+    pU.uPx.value = h / (2 * Math.tan((L.fov * Math.PI) / 360)); FADE.value.set(h, port ? 1 : 0);
     skyU.uRes.value.set(w, h);
 
     // ---- the lights
@@ -343,7 +350,7 @@ export async function create({ canvas, THREE, reduced }) {
       // the bow: enters sliding along itself, crosses the string, then long strokes down and up; lifts at the end
       const bowLen = port ? 400 : 520, sb = 0.2, stroke = 2.0;
       const enter = s5((t - T.bowIn) / 0.9), ph = Math.max(0, t - T.bowIn - 0.9);
-      const off = lerp(-(bowLen * 0.5 + 260), 0, enter) + (port ? 110 : 150) * Math.sin((ph / stroke) * Math.PI * 2 * 0.5 + 0) * enter;
+      const off = lerp(-(bowLen * 0.5 + 260), 0, enter) + (port ? 80 : 150) * Math.sin((ph / stroke) * Math.PI * 2 * 0.5 + 0) * enter;
       const lift = sstep((t - T.bowOff) / 0.5), bowA = sstep((t - T.bowIn + 0.2) / 0.4) * (1 - lift);
       // the string: rises once the bow bites, holds with the stroke, sags a touch at each turn, rings down after the bow lifts
       const bite = clamp((t - T.bowIn - 0.55) / 0.01), grow = 1 - Math.exp(-Math.max(0, t - T.bowIn - 0.55) / 0.45);
@@ -355,7 +362,7 @@ export async function create({ canvas, THREE, reduced }) {
       const dispJ = (s) => E * (Math.sin(Math.PI * s) * Math.cos(W) + 0.22 * Math.sin(2 * Math.PI * s) * Math.cos(2 * W + 1) + 0.12 * Math.sin(3 * Math.PI * s) * Math.cos(3 * W + 2.1));
       const cpD = dispJ(sb), cx = A[0] + tt[0] * sb * Ls + nn[0] * cpD, cy = A[1] + tt[1] * sb * Ls + nn[1] * cpD;
       const ang = Math.atan2(nn[1], nn[0]) + 0.28; cU.uBowC.value.set(cx, cy); cU.uBowD.value.set(Math.cos(ang), Math.sin(ang)); cU.uBow.value.set(off, bowLen, bowA);
-      bok.forEach((b, i) => cU.uBok.value[i].set((b.x * L.W + b.sp * t) * k, (b.y * L.H + 40) * k, b.r * k, b.i));
+      bok.forEach((b, i) => cU.uBok.value[i].set((b.x * L.W + b.sp * t) * k, (b.y * (port ? 0.62 : 1) * L.H + 40) * k, b.r * (port ? 0.8 : 1) * k, b.i));
     }
 
     // ---- words
@@ -366,7 +373,8 @@ export async function create({ canvas, THREE, reduced }) {
     const tx = L.text.x, al = L.text.align, rise = (key) => 10 * (1 - s5((t - SHOW[key][0]) / 0.7));
     place(TXT.title, tx, L.text.y[0] + rise('title'), op('title'), al);
     place(TXT.folk, tx, L.text.y[1] + rise('folk'), op('folk'), al);
-    place(TXT.ramayana, tx, L.text.y[2] + rise('ramayana'), op('ramayana'), al);
+    place(TXT.folk2, tx, L.text.y[2] + rise('folk'), op('folk'), al);
+    place(TXT.ramayana, tx, L.text.y[3] + rise('ramayana'), op('ramayana'), al);
     // labels: the troupe labels take a small mark of their light; in portrait they sit centred, in landscape left
     const labs = [['mul', 0], ['bena', 1], ['dowari', 0], ['pails', 1], ['khol', 2]];
     for (const [key, row] of labs) { const m = TXT[key], a = op(key), y = L.lab.y[row] + rise(key), dm = DOTS[key];
