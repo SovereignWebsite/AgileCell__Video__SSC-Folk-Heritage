@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Video__SSC-Folk-Heritage",
+  "title": "SSC folk heritage",
+  "topic": "video",
+  "name": "ssc-folk-heritage",
+  "address": "https://ssc-folk-heritage.video.cells.sovereignweb.site",
+  "description": "A research film for the Seven Sisters Conservatoire on folk heritage, made with Mondweep Chakravorty, a cell he can fork into his own account and carry on.",
+  "lead": "c.productions-ssc@SovereignWebsite.dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
