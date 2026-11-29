@@ -67,7 +67,7 @@
    "title": "Screenshot round 1: cell, critic, synthetic viewers",
    "where": "v0.1/reviews",
    "owner": "cell",
-   "status": "doing",
+   "status": "done",
    "done_when": "Notes per frame recorded; answered"
   },
   {
@@ -75,7 +75,7 @@
    "title": "Design pass by design.c",
    "where": "design.md",
    "owner": "design.c",
-   "status": "to-do",
+   "status": "done",
    "done_when": "Notes applied or answered"
   },
   {
@@ -83,7 +83,7 @@
    "title": "v0.2 from the round's notes",
    "where": "v0.2",
    "owner": "c.productions-ssc",
-   "status": "to-do",
+   "status": "review",
    "done_when": "Cell signs off"
   },
   {

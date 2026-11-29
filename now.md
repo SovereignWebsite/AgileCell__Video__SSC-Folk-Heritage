@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 29 Nov 17:45: v0.2 built (83.6 s): full-bleed scenes, a bridge line to the workshop, the page's own words, per-scene fixes from design.c, the critic and the viewers. Frames in film/v0.2/review-frames; round 2 with design.c and c.maestro.
+
 - 29 Nov 17:30: the cell moved here from Site__Agent__Studio (branch work/c.productions-ssc): brief, treatment, backlog, board, v0.1 (script, voice, review frames), the three scenes. JOIN.md for the requester's agents.
 - 29 Nov 17:20: v0.1 built: 81.5 s, vertical, three scenes, the Studio voice labelled, no music. Frames round next (design.c, a critic, synthetic viewers), then v0.2 and Dinis.
 - Waiting on owner: the names and spelling check (film/pronunciation.md, B12); the requester's agents joining (B18).

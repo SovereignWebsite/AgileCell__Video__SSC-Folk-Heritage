@@ -57,19 +57,19 @@
   },
   {
    "id": "B8",
-   "column": "doing",
+   "column": "done",
    "what": "Screenshot round 1: cell, critic, synthetic viewers",
    "owner": "cell"
   },
   {
    "id": "B9",
-   "column": "todo",
+   "column": "done",
    "what": "Design pass by design.c",
    "owner": "design.c"
   },
   {
    "id": "B10",
-   "column": "todo",
+   "column": "review",
    "what": "v0.2 from the round's notes",
    "owner": "c.productions-ssc"
   },
