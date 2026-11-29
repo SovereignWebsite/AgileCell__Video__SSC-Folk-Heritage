@@ -159,7 +159,7 @@
   },
   {
    "id": "B25",
-   "column": "doing",
+   "column": "review",
    "what": "Five designs and a professional site (design.c's spec, a developer sub-agent)",
    "owner": "design.c + developer"
   },

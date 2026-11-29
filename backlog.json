@@ -203,7 +203,7 @@
    "title": "Five designs and a professional site (design.c's spec, a developer sub-agent)",
    "where": "site/",
    "owner": "design.c + developer",
-   "status": "doing",
+   "status": "review",
    "done_when": "Passes tools/check.sh including accessibility; works at phone width"
   },
   {
