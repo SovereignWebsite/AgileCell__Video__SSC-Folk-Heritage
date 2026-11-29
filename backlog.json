@@ -214,6 +214,14 @@
    "owner": "owner",
    "status": "done",
    "done_when": "Recorded"
+  },
+  {
+   "id": "B27",
+   "title": "Proposal from the requester: a new cell and film, 'Sovereign creation' (one repository is enough)",
+   "where": "proposals/sovereign-creation/",
+   "owner": "Dinis Cruz (decide); requester (content)",
+   "status": "waiting-on-owner",
+   "done_when": "Dinis decides: a new cell (made by SovereignWebsite__IaC) or sprint S3 here, with a film lead; the proposal's files move there"
   }
  ]
 }
