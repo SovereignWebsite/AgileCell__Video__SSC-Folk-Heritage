@@ -1,0 +1,191 @@
+{
+ "about": "Derived from film/v0.3/scenes.json by tools/site_build.mjs: the scenes, their words and their sources.",
+ "title": "One string, many fields",
+ "version": "v0.3",
+ "voice": {
+  "made_by_ai": true,
+  "provider": "Mistral",
+  "model": "voxtral-mini-tts-3",
+  "voice": "voice_3150 (James, a stock preset)",
+  "speed": 1.25
+ },
+ "scenes": [
+  {
+   "id": "cover",
+   "title": "One string, many fields",
+   "narration": "One string that carries an epic. Love songs sung across the fields. Two folk traditions from Assam.",
+   "on_screen": "One string, many fields. Two folk traditions from Assam.",
+   "sources": [
+    {
+     "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/work/c.productions-ssc/site/productions/ssc-folk-heritage/brief.md",
+     "title": "The brief of this film",
+     "publisher": "the SSC folk heritage cell"
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "title": "The night drama",
+   "narration": "In western Assam, the Ramayana is not only read. In Kushan Gaan, a folk drama of the Koch-Rajbongshi people, it is sung, danced and acted.",
+   "on_screen": "Kushan Gaan: a folk drama of the Koch-Rajbongshi people. The Ramayana: sung, danced, acted.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kushan_dance",
+     "title": "Kushan dance",
+     "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://arghadeepbarua.blogspot.com/2015/05/different-styles-of-folk-drama-of.html",
+     "title": "Different styles of folk drama of Goalpara",
+     "publisher": "A. Barua (2015 blog citing an Asom Sahitya Sabha paper)"
+    }
+   ]
+  },
+  {
+   "id": "string",
+   "title": "One string",
+   "narration": "At its centre, the lead singer, the Mul, plays the bena: a small bowed instrument with a single string. With it, the Mul leads the story.",
+   "on_screen": "The Mul: lead singer. Bena: one string, bowed.",
+   "sources": [
+    {
+     "url": "https://arghadeepbarua.blogspot.com/2015/05/different-styles-of-folk-drama-of.html",
+     "title": "Different styles of folk drama of Goalpara",
+     "publisher": "A. Barua (2015 blog citing an Asom Sahitya Sabha paper)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kushan_dance",
+     "title": "Kushan dance",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "id": "troupe",
+   "title": "The troupe",
+   "narration": "A comic assistant, the Dowari, answers back. The Pails sing the chorus, and drummers keep time on the khol.",
+   "on_screen": "Dowari: comic assistant. Pails: chorus. Khol: drum.",
+   "sources": [
+    {
+     "url": "https://arghadeepbarua.blogspot.com/2015/05/different-styles-of-folk-drama-of.html",
+     "title": "Different styles of folk drama of Goalpara",
+     "publisher": "A. Barua (2015 blog citing an Asom Sahitya Sabha paper)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kushan_dance",
+     "title": "Kushan dance",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "id": "river",
+   "title": "The river people",
+   "narration": "Far to the east, along the Brahmaputra, the Mising people sing love songs, laments and lullabies. Best known are the love songs, Oi Nitom.",
+   "on_screen": "Mising community, along the Brahmaputra: Dhemaji, Lakhimpur, Majuli. Oi Nitom: love songs.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mising_people",
+     "title": "Mising people",
+     "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oi_Nitom",
+     "title": "Oi Nitom",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "id": "sowing",
+   "title": "Songs at the sowing",
+   "narration": "Young people sing them as they work in the fields, and dance to them at Ali-Aye-Ligang, the festival that opens the sowing of Ahu paddy each February.",
+   "on_screen": "Ali-Aye-Ligang: the first sowing of Ahu paddy, each February.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mising_people",
+     "title": "Mising people",
+     "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang",
+     "title": "Ali A:yé Lígang",
+     "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://sentinelassam.com/north-east-india-news/assam-news/ali-aye-ligang-festival-of-mising-tribe-celebrated-across-golaghat-in-assam",
+     "title": "Ali-Aye-Ligang festival of Mising tribe celebrated across Golaghat in Assam",
+     "publisher": "The Sentinel (15 Feb 2024)"
+    }
+   ]
+  },
+  {
+   "id": "workshop",
+   "title": "The 2027 workshop",
+   "narration": "Traditions like these are part of the music of the North East. The Seven Sisters Conservatoire plans its second International Music Workshop in Guwahati, from the thirty-first of May to the fifth of June 2027, subject to suitable sponsorship.",
+   "on_screen": "Seven Sisters International Music Workshop, for young musicians from across the North East. Guwahati, 31 May to 5 June 2027. Subject to suitable sponsorship.",
+   "sources": [
+    {
+     "url": "https://sevensistersconservatoire.org/get-involved/",
+     "title": "2027 Events & Collaboration",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ]
+  },
+  {
+   "id": "involved",
+   "title": "Get involved",
+   "narration": "Its page asks for ideas and offers of help. To get involved, visit seven sisters conservatoire dot org.",
+   "on_screen": "From its page: share an idea or offer. sevensistersconservatoire.org/get-involved. Ideas, sponsors, venues, artists, broadcasters, educators, volunteers.",
+   "sources": [
+    {
+     "url": "https://sevensistersconservatoire.org/get-involved/",
+     "title": "2027 Events & Collaboration",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ]
+  },
+  {
+   "id": "credits",
+   "title": "Credits",
+   "narration": "",
+   "on_screen": "Kushan Gaan: Koch-Rajbongshi community, Goalpara and Dhubri (lower Assam). Oi Nitom: Mising community, Dhemaji, Lakhimpur, Majuli (Assam). Sources. A draft for review; not yet approved by the Seven Sisters Conservatoire. Drawn in code, voice made by AI.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kushan_dance",
+     "title": "Kushan dance",
+     "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://arghadeepbarua.blogspot.com/2015/05/different-styles-of-folk-drama-of.html",
+     "title": "Different styles of folk drama of Goalpara",
+     "publisher": "A. Barua (2015 blog citing an Asom Sahitya Sabha paper)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mising_people",
+     "title": "Mising people",
+     "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Oi_Nitom",
+     "title": "Oi Nitom",
+     "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang",
+     "title": "Ali A:yé Lígang",
+     "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://sentinelassam.com/north-east-india-news/assam-news/ali-aye-ligang-festival-of-mising-tribe-celebrated-across-golaghat-in-assam",
+     "title": "Ali-Aye-Ligang festival of Mising tribe celebrated across Golaghat in Assam",
+     "publisher": "The Sentinel (15 Feb 2024)"
+    },
+    {
+     "url": "https://sevensistersconservatoire.org/get-involved/",
+     "title": "2027 Events & Collaboration",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ]
+  }
+ ]
+}
