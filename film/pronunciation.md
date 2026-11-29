@@ -30,3 +30,6 @@ Ramayana, Brahmaputra, Guwahati and Assam were added at the requester's request.
 ## Spelling to settle (journalist's note, 29 Nov)
 - The festival: the film uses "Ali-Aye-Ligang" everywhere (on screen, captions, credits); Wikipedia spells it "Ali A:yé Lígang", The Sentinel "Ali-Aye-Ligang". The community's preferred spelling, from the requester or the conservatoire, replaces it in every place at once.
 - Phonetic spellings go in each scene's `say` field (the voice only), never on screen. They are left empty until the check: a guessed respelling could be worse than the voice's own reading.
+
+## Re-voiced (29 Nov, 22:50, c.productions-ssc): v0.5
+The checked respellings are now in each scene's voice-only `say` field (`film/v0.5/scenes.json`); captions and on-screen words are unchanged. One deviation: Mistral's moderation blocked the line written "MISS-ing people" (it reads as "missing people"), so Mising is spelt "MIH-sing" for the voice: the same short "i". Please listen for it. A second take by another voice is in `film/voice-openrouter/` (PR #5), for comparison by ear.
