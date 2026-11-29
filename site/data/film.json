@@ -1,7 +1,7 @@
 {
- "about": "Derived from film/v0.3/scenes.json by tools/site_build.mjs: the scenes, their words and their sources.",
+ "about": "Derived from film/v0.4/scenes.json by tools/site_build.mjs: the scenes, their words and their sources.",
  "title": "One string, many fields",
- "version": "v0.3",
+ "version": "v0.4",
  "voice": {
   "made_by_ai": true,
   "provider": "Mistral",
@@ -121,12 +121,17 @@
   {
    "id": "workshop",
    "title": "The 2027 workshop",
-   "narration": "Traditions like these are part of the music of the North East. The Seven Sisters Conservatoire plans its second International Music Workshop in Guwahati, from the thirty-first of May to the fifth of June 2027, subject to suitable sponsorship.",
-   "on_screen": "Seven Sisters International Music Workshop, for young musicians from across the North East. Guwahati, 31 May to 5 June 2027. Subject to suitable sponsorship.",
+   "narration": "The Seven Sisters Conservatoire wants its 2027 week to give a place to living folk traditions like these, presented with the communities that keep them. Its second International Music Workshop is planned for the thirty-first of May to the fifth of June 2027, in Guwahati or the Bodoland Territorial Region, subject to suitable sponsorship.",
+   "on_screen": "Seven Sisters International Music Workshop, for young musicians from across the North East. 31 May to 5 June 2027. Guwahati or the Bodoland Territorial Region. Subject to suitable sponsorship. A place for the living folk traditions of Assam, presented with the communities that keep them.",
    "sources": [
     {
      "url": "https://sevensistersconservatoire.org/get-involved/",
      "title": "2027 Events & Collaboration",
+     "publisher": "Seven Sisters Conservatoire"
+    },
+    {
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/",
+     "title": "Preparations for May 2027",
      "publisher": "Seven Sisters Conservatoire"
     }
    ]
@@ -183,6 +188,11 @@
     {
      "url": "https://sevensistersconservatoire.org/get-involved/",
      "title": "2027 Events & Collaboration",
+     "publisher": "Seven Sisters Conservatoire"
+    },
+    {
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/",
+     "title": "Preparations for May 2027",
      "publisher": "Seven Sisters Conservatoire"
     }
    ]
