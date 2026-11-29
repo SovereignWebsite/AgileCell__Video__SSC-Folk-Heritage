@@ -69,8 +69,8 @@
   },
   {
    "id": "B10",
-   "column": "review",
-   "what": "v0.2 from the round's notes",
+   "column": "done",
+   "what": "v0.2 and v0.3 from the rounds' notes (v0.3 signed off by c.maestro and design.c)",
    "owner": "c.productions-ssc"
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "id": "B14",
-   "column": "todo",
+   "column": "doing",
    "what": "Render MP4 and send to Dinis through SG/Send",
    "owner": "c.productions-ssc"
   },
@@ -126,6 +126,12 @@
    "column": "waiting",
    "what": "Real, credited, consented recordings of the bena, the khol and an Oi Nitom (from the synthetic viewers)",
    "owner": "requester"
+  },
+  {
+   "id": "B20",
+   "column": "todo",
+   "what": "Two design nits for the next version: lift the cover arc 20 px off the AI label; the Mising district line to 36 px type",
+   "owner": "c.productions-ssc"
   }
  ]
 }

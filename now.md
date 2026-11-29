@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 29 Nov 18:05: v0.3 (83.4 s) signed off by c.maestro and design.c; rendering for Dinis to watch and approve. v0.1 is playable on the video page as a draft.
+
 - 29 Nov 17:45: v0.2 built (83.6 s): full-bleed scenes, a bridge line to the workshop, the page's own words, per-scene fixes from design.c, the critic and the viewers. Frames in film/v0.2/review-frames; round 2 with design.c and c.maestro.
 
 - 29 Nov 17:30: the cell moved here from Site__Agent__Studio (branch work/c.productions-ssc): brief, treatment, backlog, board, v0.1 (script, voice, review frames), the three scenes. JOIN.md for the requester's agents.

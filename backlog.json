@@ -80,10 +80,10 @@
   },
   {
    "id": "B10",
-   "title": "v0.2 from the round's notes",
+   "title": "v0.2 and v0.3 from the rounds' notes (v0.3 signed off by c.maestro and design.c)",
    "where": "v0.2",
    "owner": "c.productions-ssc",
-   "status": "review",
+   "status": "done",
    "done_when": "Cell signs off"
   },
   {
@@ -115,7 +115,7 @@
    "title": "Render MP4 and send to Dinis through SG/Send",
    "where": "release",
    "owner": "c.productions-ssc",
-   "status": "to-do",
+   "status": "doing",
    "done_when": "Dinis's recording received through SG/Send"
   },
   {
@@ -157,6 +157,14 @@
    "owner": "requester",
    "status": "waiting-on-owner",
    "done_when": "Musicians named with consent; a licence on record; then the film uses them in place of silence"
+  },
+  {
+   "id": "B20",
+   "title": "Two design nits for the next version: lift the cover arc 20 px off the AI label; the Mising district line to 36 px type",
+   "where": "film/scenes/",
+   "owner": "c.productions-ssc",
+   "status": "to-do",
+   "done_when": "Frames show both fixed"
   }
  ]
 }

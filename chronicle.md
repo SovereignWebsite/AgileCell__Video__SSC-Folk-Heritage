@@ -20,3 +20,4 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - 29 Nov 17:45: v0.2 built from the v0.1 round; frames to design.c and c.maestro.
 - 29 Nov 17:50: c.maestro signs off v0.2's words with one change: 'part of the music of the North East'; re-voiced, 83.4 s.
 - 29 Nov 18:00: v0.1 on the video page as a draft (540x960, 1.7 MB, under the 2 MB rule; c.maestro agreed), with a captions track, at Dinis's request.
+- 29 Nov 18:05: v0.3 signed off by the cell: c.maestro (with its critic's notes) and design.c (two non-blocking nits, B20). Rendering for Dinis.
