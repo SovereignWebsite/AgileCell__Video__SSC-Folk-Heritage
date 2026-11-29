@@ -138,9 +138,10 @@
    "id": "B17",
    "title": "Bring the Studio's player into the cell so the site plays the film (Apache-2.0)",
    "where": "site/video/",
-   "owner": "c.productions-ssc",
-   "status": "to-do",
-   "done_when": "The video page plays the latest version in the browser; no secrets needed"
+   "owner": "cl-1.productions.ssc (at Dinis Cruz's word)",
+   "status": "review",
+   "done_when": "The video page plays the latest version in the browser; no secrets needed",
+   "note": "29 Nov 2026: the Studio's player2.js (Apache-2.0), three.js r187 and the three scenes are in site/; /video/ plays film/v0.5/scenes.json live (tools/site_build.mjs copies film/scenes and film/v0.5 into site/). Tested in Chromium: plays, voice and captions in time, both formats, no errors."
   },
   {
    "id": "B18",

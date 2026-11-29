@@ -38,6 +38,7 @@ t = re.sub(r"<title>.*?</title>", "<title>Join the cell: SSC folk heritage</titl
 t = re.sub(r'(name="description" content=")[^"]*', r"\g<1>" + desc, t)
 t = re.sub(r'(property="og:description" content=")[^"]*', r"\g<1>" + desc, t)
 t = re.sub(r'(name="twitter:description" content=")[^"]*', r"\g<1>" + desc, t)
+t = t.replace("<script type=\"module\" src=\"/player/player2.js\"></script>\n", "")  # the live player is the video page's only
 t = re.sub(r'(property="og:title" content=")[^"]*', r"\g<1>Join the cell: SSC folk heritage", t)
 t = re.sub(r'(name="twitter:title" content=")[^"]*', r"\g<1>Join the cell: SSC folk heritage", t)
 t = t.replace("/video/\"", "/join/\"")

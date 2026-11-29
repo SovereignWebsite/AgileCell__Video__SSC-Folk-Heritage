@@ -111,9 +111,9 @@
   },
   {
    "id": "B17",
-   "column": "todo",
+   "column": "review",
    "what": "Bring the Studio's player into the cell so the site plays the film (Apache-2.0)",
-   "owner": "c.productions-ssc"
+   "owner": "cl-1.productions.ssc"
   },
   {
    "id": "B18",

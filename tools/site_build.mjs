@@ -6,7 +6,7 @@
 // site/data/ are read, never written), the pages index, video, making, event, languages, map, sources, and the board
 // page's shell (its lists stay board.py's); then it runs tools/board.py and tools/join_page.py.
 // By the site's developer agent for the SSC folk heritage cell, 29 Nov 2026.
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, cpSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { dirname } from 'node:path';
 
@@ -28,6 +28,20 @@ const film = {
   scenes: v03.scenes.filter((s) => s.id !== 'thumb').map((s) => ({ id: s.id, title: s.title, narration: s.narration, on_screen: s.on_screen, sources: s.sources.map(({ url, title, publisher }) => ({ url, title, publisher })) })),
 };
 write('site/data/film.json', JSON.stringify(film, null, 1) + '\n');
+
+// ---------- the live film (B17): the Studio's player plays film/<LIVE>/scenes.json in the browser ----------
+// The player (site/player/player2.js, Apache-2.0, from Site__Agent__Studio) imports each scene from ../lab/<id>/scene.js,
+// so the scenes are copied from film/scenes/ to site/lab/, and the version's scenes.json and voice to site/video/live/.
+// film/ stays the one source: edit there, run this build, and the site plays the change.
+const LIVE = 'v0.5';
+const live = J(`film/${LIVE}/scenes.json`);
+rmSync('site/lab', { recursive: true, force: true }); rmSync('site/video/live', { recursive: true, force: true });
+cpSync('film/scenes', 'site/lab', { recursive: true }); // the scenes, and the Inter font they load from ../newsreel-desk/fonts (OFL 1.1), at the Studio's paths
+mkdirSync('site/video/live/audio', { recursive: true });
+for (const s of live.scenes) if (s.audio) cpSync(`film/${LIVE}/${s.audio}`, `site/video/live/${s.audio}`);
+write('site/video/live/scenes.json', JSON.stringify(live, null, 1) + '\n');
+const liveLen = live.scenes.reduce((a, s) => a + s.seconds, 0);
+const mmss = (t) => `${Math.floor(t / 60)}:${String(Math.round(t % 60)).padStart(2, '0')}`;
 
 // ---------- derived data: the making-of ----------
 const { DATA: D } = await import('data:text/javascript;base64,' + Buffer.from(readFileSync('film2/data.js', 'utf8')).toString('base64'));
@@ -272,12 +286,30 @@ write('site/index.html', home);
 // ---------- Every version (/video/): its <main> opens with the mark line that tools/join_page.py expects ----------
 const frames = [['01-thumb-1', 'The cover: one amber string over a river of fields, with the title One string, many fields'], ['02-cover-2', 'The cover with its caption'], ['03-night-2', 'Kushan Gaan: a ring of lamps in a night field'], ['04-string-3', 'The bena: a single bowed string of amber light'], ['05-troupe-3', 'The troupe as lights: the Dowari, the Pails and the khol'], ['06-river-2', 'The Mising community along the Brahmaputra, songs as threads of light'], ['07-sowing-3', 'Ali-Aye-Ligang: a line of lights sowing Ahu paddy'], ['08-workshop-3', 'Seven lights gather at Guwahati: the 2027 workshop, subject to suitable sponsorship'], ['09-involved-2', 'The get-involved address'], ['10-credits-3', 'Credits: the communities, the sources, and that it is a draft']];
 const videoPage = shell({
-  id: 'video', path: '/video/', title: 'Every version', scripts: ['/assets/app.js'],
+  id: 'video', path: '/video/', title: 'Every version', scripts: ['/assets/app.js', '/player/player2.js'],
   desc: 'Every version of One string, many fields: the v0.4 drafts in vertical and landscape, the earlier v0.3 and v0.1, frames, transcript and releases.',
   body: `${mainOpen()}
 <div class="mark">From the cell</div>
 <h1>The films, version by version</h1>
 <p class="lede">Each approved version becomes a GitHub Release of this repository, with the video attached; videos are never committed to git. Until then, the drafts in review play here.</p>
+<h2 id="live">Live: ${LIVE}, played in your browser</h2>
+<p>The film as it stands in <a href="${blob(`film/${LIVE}/scenes.json`)}">film/${LIVE}/scenes.json</a>, drawn on your device by the Studio's player as you watch: every change to the words, the voice or the timing plays here as soon as it is pushed. The voice is made by AI (${esc(live.voice.provider)}, ${esc(live.voice.model)}); no music. A draft, not approved.</p>
+<section class="player" data-player data-src="live/scenes.json" tabindex="0" aria-label="Player: ${esc(live.title)}, ${LIVE}, ${mmss(liveLen)}">
+<div class="stage"><canvas width="${live.format.w}" height="${live.format.h}" role="img" aria-label="An animation of ${live.scenes.length} scenes. Everything it shows and says is in the transcript below."></canvas></div>
+<p class="cap" data-role="caption" aria-hidden="true"></p>
+<div class="bar" role="group" aria-label="Player controls">
+<button type="button" class="primary" data-act="play" aria-pressed="false">Play</button>
+<button type="button" data-act="prev">Previous scene</button>
+<button type="button" data-act="next">Next scene</button>
+<label class="vh" for="seek">Position in the film</label><input id="seek" type="range" min="0" max="${liveLen.toFixed(1)}" step="0.1" value="0" data-role="seek">
+<output data-role="time" for="seek">0:00 / ${mmss(liveLen)}</output>
+<button type="button" data-act="format">Landscape 16:9</button>
+<button type="button" data-act="full">Full screen</button>
+</div>
+<p data-role="status" role="status"></p>
+<div class="script" data-role="script" hidden></div>
+<div data-role="out"></div>
+</section>
 <h2 id="v04">In review: v0.4, not yet approved</h2>
 <p>About 83 seconds, every frame drawn in code, the voice made by AI, no music. Signed off by the cell (c.maestro, design.c) and waiting for Dinis Cruz. The captions are also burned into the picture.</p>
 <div class="films films--page">
