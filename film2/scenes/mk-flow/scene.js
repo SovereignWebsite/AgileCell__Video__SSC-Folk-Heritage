@@ -52,19 +52,19 @@ const PICS = ['03-night-2', '04-string-3', '07-sowing-3'];
 
 // Layouts in design pixels. Portrait: words from 8% to 68%, nothing lit below 68%. Landscape: nothing below 80%.
 const LAY = {
-  port: { W: 720, H: 1280, cy: 0.42, dark: 0.68, tpx: 52,
-    title: [[360, 150]], gate: { y: 440, x0: 40, x1: 680 }, card: { w: 180, h: 112 },
-    up: [[130, 300], [360, 300], [590, 300]], down: [[190, 562], [530, 562]],
-    tags: [[[190, 652], [190, 704]], [[530, 652], [530, 704]]],
-    rest3: [130, 300], lab3: { x: 244, y: [258, 302, 346] },
-    chip: [360, 774], spons: [[360, 830]],
-    pics: [[360, 150], [360, 208]], cols: [125, 360, 595], tok: 292, rest: 336, fr: { w: 200, h: 356, y: 560 },
-    tags2: [[150, 808], [290, 808], [430, 808], [580, 808]],
+  port: { W: 720, H: 1280, cy: 0.47, dark: 0.68, hor: 0.665, tpx: 52,
+    title: [[360, 150]], gate: { y: 510, x0: 40, x1: 680 }, card: { w: 180, h: 112 },
+    up: [[130, 380], [360, 380], [590, 380]], down: [[190, 640], [530, 640]],
+    tags: [[[190, 730], [190, 782]], [[530, 730], [530, 782]]],
+    rest3: [130, 380], lab3: { x: 244, y: [338, 382, 426] },
+    chip: [360, 228], spons: [[360, 282]],
+    pics: [[360, 150], [360, 208]], cols: [125, 360, 595], tok: 362, rest: 404, fr: { w: 186, h: 330, y: 618 },
+    tags2: [[150, 826], [290, 826], [430, 826], [580, 826]],
     rounds: [360, 150, 'center'], signed: [[360, 150], [360, 208]], spx: 50,
-    rev: { x: [140, 360, 580], y: 318, lab: 264 },
-    wall: { x0: 30, y0: 384, w: 60.6, h: 108, gap: 6 },
-    ctr: { x: 360, y: 790, dy: 842 } },
-  land: { W: 1280, H: 720, cy: 0.46, dark: 0.8, tpx: 52,
+    rev: { x: [140, 360, 580], y: 356, lab: 302 },
+    wall: { x0: 30, y0: 420, w: 60.6, h: 108, gap: 6 },
+    ctr: { x: 360, y: 796, dy: 842 } },
+  land: { W: 1280, H: 720, cy: 0.46, dark: 0.8, hor: 0.835, tpx: 52,
     title: [[640, 92]], gate: { y: 318, x0: 150, x1: 1130 }, card: { w: 180, h: 104 },
     up: [[380, 212], [640, 212], [900, 212]], down: [[470, 402], [800, 402]],
     tags: [[[470, 484], [470, 530]], [[800, 484], [800, 530]]],
@@ -80,7 +80,7 @@ const LAY = {
 
 // When things happen (seconds from the scene's start).
 const T = { drop: [[2.0, 3.0], [2.6, 3.6]], c3: { go: 3.8, hit: 4.4, rest: [4.9, 5.9] }, chip: 6.1, lock: [6.4, 7.3], out1: [8.4, 9.0],
-  write: 10.2, wdur: 2.4, img: 12.7, idur: 1.6, tags: [13.9, 14.5, 15.1, 15.7], out2: [16.4, 17.0],
+  write: 9.9, wstep: 1.0, wdur: 1.2, img: 1.1, idur: 1.4, tags: [13.9, 14.5, 15.1, 15.7], out2: [16.4, 17.0],
   wall: 17.0, round: [[18.0, 20.3], [21.9, 23.3]], flip: [20.5, 23.5], sign: 25.0 };
 
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -115,11 +115,13 @@ export async function create({ canvas, THREE, reduced }) {
   const tx = (v, name) => TX[`${v}/${name}`] || blank;
 
   // ---- the backdrop: night indigo, a soft pool of light where the action is, darker under the caption band ----
-  const bgU = { uRes: { value: new THREE.Vector2(720, 1280) }, uCy: { value: 0.42 }, uDark: { value: 0.68 }, uWarm: { value: 0.0 } };
+  const bgU = { uRes: { value: new THREE.Vector2(720, 1280) }, uCy: { value: 0.42 }, uDark: { value: 0.68 }, uWarm: { value: 0.0 }, uHor: { value: 851 }, uT: { value: 0 } };
   const bg = new THREE.Mesh(keep(new THREE.PlaneGeometry(2, 2)), keep(new THREE.ShaderMaterial({ uniforms: bgU, depthTest: false, depthWrite: false,
     vertexShader: 'void main(){ gl_Position = vec4(position.xy, 0.0, 1.0); }',
-    fragmentShader: `precision highp float; uniform vec2 uRes; uniform float uCy, uDark, uWarm;
+    fragmentShader: `precision highp float; uniform vec2 uRes; uniform float uCy, uDark, uWarm, uHor, uT;
       float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+      float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
+        return mix(mix(h21(i), h21(i + vec2(1.0, 0.0)), f.x), mix(h21(i + vec2(0.0, 1.0)), h21(i + vec2(1.0, 1.0)), f.x), f.y); }
       void main(){ vec2 px = vec2(gl_FragCoord.x, uRes.y - gl_FragCoord.y), p = px / uRes; float asp = uRes.x / uRes.y;
         vec3 base = vec3(0.071, 0.078, 0.180);
         vec2 q = (p - vec2(0.5, uCy)) * vec2(asp, 1.0) / max(asp, 1.0);
@@ -128,7 +130,36 @@ export async function create({ canvas, THREE, reduced }) {
         float s = min(uRes.x, uRes.y) / 720.0, g = 36.0 * s; vec2 f = abs(fract(px / g) - 0.5) * g;
         float dots = smoothstep(1.4 * s, 0.4 * s, length(f)) * pool;
         col += vec3(0.79, 0.83, 0.85) * dots * 0.035;
-        col *= mix(1.0, 0.62, smoothstep(uDark - 0.06, uDark + 0.02, p.y));
+        // faint stars above the horizon
+        vec2 sc = floor(px / (26.0 * s)), so = vec2(h21(sc + 1.3), h21(sc + 7.7));
+        float sh = h21(sc), sd = length(px - (sc + 0.2 + 0.6 * so) * 26.0 * s);
+        float star = step(sh, 0.07) * smoothstep(1.3 * s, 0.2 * s, sd) * (0.35 + 0.65 * h21(sc + 4.4)) * (0.75 + 0.25 * sin(uT * (1.0 + 2.0 * so.x) + sh * 60.0));
+        star *= smoothstep(uHor, uHor - 60.0 * s, px.y) * (1.0 - 0.75 * pool);
+        col += vec3(0.85, 0.87, 0.92) * star * 0.5;
+        col += vec3(0.949, 0.706, 0.353) * exp(-pow((px.y - uHor) / (14.0 * s), 2.0)) * 0.035;
+        // the ground: a quiet river plain in perspective (fields, a silver river), as in the film's own frame
+        float dy = px.y - uHor;
+        if (dy > 0.0) {
+          float F = uRes.y * 0.42, z0 = F / dy, wx = (px.x - uRes.x * 0.5) * z0 / F, z = z0 + uT * 0.05;
+          float row = floor(z / 0.46), rh = h21(vec2(row, 3.1)), pw = 0.55 + 0.8 * rh;
+          vec2 gg = vec2(wx / pw + rh * 7.0, z / 0.46), id = floor(gg), ff = fract(gg); float hs = h21(id);
+          vec3 green = mix(vec3(0.20, 0.33, 0.22), vec3(0.42, 0.55, 0.38), hs * hs) * (0.6 + 0.3 * h21(id + 5.0));
+          float ori = step(0.7, h21(id + 3.0)), rows = mix(sin(wx * 38.0), sin(z * 30.0), ori) * 0.5 + 0.5, rfw = mix(fwidth(wx * 38.0), fwidth(z * 30.0), ori);
+          green *= 0.86 + 0.22 * mix(rows, 0.5, clamp(rfw * 0.7, 0.0, 1.0));
+          vec2 e = min(ff, 1.0 - ff), bw = vec2(fwidth(gg.x), fwidth(gg.y));
+          float bund = max(smoothstep(bw.x * 1.2 + 0.01, 0.01, e.x), smoothstep(bw.y * 1.2 + 0.015, 0.015, e.y));
+          green = mix(green, vec3(0.05, 0.07, 0.09), bund * 0.45 * (1.0 - clamp((bw.x + bw.y) * 1.6, 0.0, 1.0)));
+          float rx = 0.55 * sin(0.33 * z + 1.25) + 0.16 * sin(0.95 * z + 0.4) - 0.05, rw = 0.22 + 0.08 * sin(0.47 * z + 2.0) + (vn(vec2(z * 1.7, 3.0)) - 0.5) * 0.05;
+          float dr = abs(wx - rx) - rw, aw = fwidth(dr) * 1.2 + 1e-4, water = smoothstep(aw, -aw, dr);
+          float fd = clamp(fwidth(z * 16.0) * 0.8, 0.0, 1.0), streak = mix(pow(vn(vec2(wx * 2.6 + 1.7, z * 16.0 - uT * 1.1)), 3.0) * 0.8, 0.15, fd);
+          vec3 silver = vec3(0.788, 0.827, 0.851) * (0.36 + 0.3 * streak + 0.1 * vn(vec2(wx * 1.2, z * 1.4)));
+          vec3 ground = mix(green, silver, water);
+          float haze = 1.0 - exp(-z * 0.09);
+          ground = mix(ground, base * 1.3, haze);
+          ground *= 0.42;
+          col = mix(col, ground, smoothstep(0.0, 2.0, dy));
+        }
+        col *= mix(1.0, 0.8, smoothstep(uDark - 0.06, uDark + 0.02, p.y));
         col *= 1.0 - 0.3 * smoothstep(0.45, 1.0, length((p - 0.5) * vec2(asp, 1.0) / max(asp, 1.0) * 1.6));
         col += (h21(px + 0.37) - 0.5) * 2.0 / 255.0;
         gl_FragColor = vec4(col, 1.0); }` })));
@@ -255,7 +286,7 @@ export async function create({ canvas, THREE, reduced }) {
     if (canvas.width !== w || canvas.height !== h) renderer.setSize(w, h, false); renderer.setViewport(0, 0, w, h);
     const t = clamp(time, 0, meta.seconds), o = h >= w ? 'port' : 'land', L = LAY[o], port = o === 'port';
     camera.left = 0; camera.right = L.W; camera.top = 0; camera.bottom = -L.H; camera.updateProjectionMatrix();
-    bgU.uRes.value.set(w, h); bgU.uCy.value = L.cy; bgU.uDark.value = L.dark; bgU.uWarm.value = ss(25, 26, t);
+    bgU.uRes.value.set(w, h); bgU.uCy.value = L.cy; bgU.uDark.value = L.dark; bgU.uWarm.value = ss(25, 26, t); bgU.uHor.value = L.hor * h; bgU.uT.value = t;
     makeOv(w, h); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, h); g.setTransform(w / L.W, 0, 0, h / L.H, 0, 0);
     for (const r of [...cards, ...pics, ...wall]) r.m.visible = false; for (const b of bars) b.m.visible = false; nb = 0; np = 0;
     const LBL = 36, CW = L.card.w, CH = L.card.h;
@@ -326,11 +357,11 @@ export async function create({ canvas, THREE, reduced }) {
       L.pics.forEach(([x, y], i) => text(port ? W.pics[i] : W.pics.join(' '), x, y, L.tpx, 600, C.paper, ss(9.2 + 0.3 * i, 9.8 + 0.3 * i, t) * o2));
       L.cols.forEach((cx, c) => {
         const tt = W.tokens[c], ty = 9.6 + 0.3 * c, n = Math.floor(tt.length * clamp((t - ty) / 0.7));
-        text(tt.slice(0, n), cx, L.tok, LBL, 600, AGC[c], o2);
+        text(tt.slice(0, n), cx, L.tok, LBL, 600, t > T.write + T.wstep * c - 0.3 && t < T.write + T.wstep * c + (c < 2 ? T.wstep - 0.3 : T.wdur) ? C.amber : C.paper, o2);
         const r = pics[c], fy = F.y - F.h / 2;
         placeRect(r, cx, F.y, F.w, F.h); r.u.uHasTex.value = 1; r.u.uA.value = tx('v0.3', PICS[c]); r.u.uB.value = r.u.uA.value; r.u.uWhich.value = 0;
         r.u.uEdge.value.set(...AG[c]); r.u.uLines.value = 0; r.u.uScan.value = -1; r.u.uDim.value = 1; r.u.uRad.value = 8;
-        const w0 = T.write + 0.25 * c, cp = clamp((t - w0) / T.wdur), im = clamp((t - T.img - 0.25 * c) / T.idur);
+        const w0 = T.write + T.wstep * c, cp = clamp((t - w0) / T.wdur), im = clamp((t - w0 - T.img) / T.idur);
         r.u.uCode.value = t > w0 ? Math.max(cp, 0.0001) : 0; r.u.uImg.value = im; r.u.uFillA.value = 0.55 * ss(9.6, 10.2, t);
         const tagHit = c === 0 ? [0] : c === 1 ? [1] : [2, 3], fl = tagHit.reduce((s, j) => s + Math.exp(-(((t - T.tags[j] - 0.2) / 0.3) ** 2)), 0);
         r.u.uEdgeI.value = (0.35 + 0.5 * ss(9.6, 10.2, t)) + 0.6 * fl; r.u.uFlash.value = 0.5 * fl; r.u.uOp.value = o2;

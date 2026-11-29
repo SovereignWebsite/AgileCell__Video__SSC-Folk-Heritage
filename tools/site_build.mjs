@@ -31,7 +31,7 @@ write('site/data/film.json', JSON.stringify(film, null, 1) + '\n');
 
 // ---------- derived data: the making-of ----------
 const { DATA: D } = await import('data:text/javascript;base64,' + Buffer.from(readFileSync('film2/data.js', 'utf8')).toString('base64'));
-const mk2 = J('film2/v0.1/scenes.json');
+const mk2 = J('film2/v0.2/scenes.json');
 const log = (dir, ref) => { try { return execFileSync('git', ['-C', dir, 'log', ref, '--format=%H%x1f%s'], { encoding: 'utf8' }).split('\n').filter(Boolean).map((l) => l.split('\x1f')); } catch { return []; } };
 const cellLog = log('.', 'origin/dev'); const studioLog = log('/home/user/Site__Agent__Studio', 'origin/work/c.productions-ssc');
 const commitUrl = (logRows, base, what) => { const m = logRows.find(([, s]) => s === what); return m ? `${base}/commit/${m[0]}` : ''; };
@@ -316,12 +316,12 @@ const makingPage = shell({
   <h2 id="mk-film" class="band-label">The films</h2>
   <div class="films">
     <figure class="film film--v">
-      <div class="film-frame">${video({ base: '/video/', f: { dir: 'making-of', file: 'how-one-film-was-made-v0.1.mp4', poster: 'poster.jpg' }, w: 540, h: 960, label: 'How one film was made, vertical v0.1', cls: 'film-video' })}</div>
-      ${filmMeta({ title: 'How one film was made', kind: 'Vertical, v0.1', len: '1 min 44 s', transcript: '#transcript' })}
+      <div class="film-frame">${video({ base: '/video/', f: { dir: 'making-of', file: 'how-one-film-was-made-v0.2.mp4', poster: 'poster.jpg' }, w: 540, h: 960, label: 'How one film was made, vertical v0.2', cls: 'film-video' })}</div>
+      ${filmMeta({ title: 'How one film was made', kind: 'Vertical, v0.2', len: '1 min 44 s', transcript: '#transcript' })}
     </figure>
     <figure class="film film--h">
-      <div class="film-frame">${video({ base: '/video/', f: { dir: 'making-of', file: 'how-one-film-was-made-v0.1-horizontal.mp4', poster: 'poster-horizontal.jpg' }, w: 960, h: 540, label: 'How one film was made, landscape v0.1', cls: 'film-video' })}</div>
-      ${filmMeta({ title: 'How one film was made', kind: 'Landscape, v0.1', len: '1 min 44 s', transcript: '#transcript' })}
+      <div class="film-frame">${video({ base: '/video/', f: { dir: 'making-of', file: 'how-one-film-was-made-v0.2-horizontal.mp4', poster: 'poster-horizontal.jpg' }, w: 960, h: 540, label: 'How one film was made, landscape v0.2', cls: 'film-video' })}</div>
+      ${filmMeta({ title: 'How one film was made', kind: 'Landscape, v0.2', len: '1 min 44 s', transcript: '#transcript' })}
     </figure>
   </div>
 </div>

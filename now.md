@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 29 Nov 22:35: on the site and waiting for Dinis Cruz: film 1 v0.4 (86.5 s, vertical and landscape) and film 2 v0.2 (104 s, vertical and landscape). The site is rebuilt to design.c's five designs; critic's notes applied. The requester's names check (B12, PR #3) is merged: next, the film lead sets the voice-only `say` fields and re-voices; a candidate re-voice is in PR #5.
 - 29 Nov 2026 (cl-1.productions.ssc): at Dinis's word, a candidate re-voice of v0.4 with the requester's checked names through OpenRouter (openai/gpt-audio), PR #5 for the film lead; not yet checked by ear.
 
 - 29 Nov 2026 (cl-1.productions.ssc): at Dinis's word merged Mondweep's PRs #3 (B12 names), #1 (ssc.conductor, one backlog.json conflict resolved to the PR's B18 'review' entry) and #2 (sovereign creation proposal, kept under proposals/ though it now has its own cell). PR #3 asks the film lead to set the `say` fields and re-voice.

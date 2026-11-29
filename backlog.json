@@ -164,7 +164,7 @@
    "title": "Two design nits for the next version: lift the cover arc 20 px off the AI label; the Mising district line to 36 px type",
    "where": "film/scenes/",
    "owner": "c.productions-ssc",
-   "status": "to-do",
+   "status": "done",
    "done_when": "Frames show both fixed"
   },
   {

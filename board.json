@@ -129,7 +129,7 @@
   },
   {
    "id": "B20",
-   "column": "todo",
+   "column": "done",
    "what": "Two design nits for the next version: lift the cover arc 20 px off the AI label; the Mising district line to 36 px type",
    "owner": "c.productions-ssc"
   },
