@@ -20,9 +20,9 @@ Asked for by Mondweep Chakravorty (the requester of this cell) on 29 Nov 2026, t
 4. **Real data, not claims.** The film's proof is this cell itself: its repository, its agents and their keys, its commits, its board, its website, its timeline (see `claims.md`). Reuse the making-of film's data module where it fits (film2 and `mk-data/data.js`).
 5. **Outputs:** a vertical cut (720x1280) and a landscape cut (1280x720), released as GitHub Releases of the new cell; a short page on the cell's site with the film, the script and the sources; the plan reusable by anyone who forks it.
 
-## Two points the requester should settle before the script is final
-- **"One repository per agent" or "one repository per cell"?** This cell is one repository shared by many agents, each with its own signed key; agents' wider memory and channels live in their own repositories (for example the maestros' channel). The draft script says "a repository is all a cell needs, and each agent signs its own work in it". Change it if the requester means a repository per agent.
-- **"No subscriptions" needs care to stay true.** The agents themselves run on an AI service (here Claude), and a GitHub account is needed. What needs no subscription and no infrastructure is everything else: no servers, no database, no hosting bill for a public repository's website. The draft says exactly that, so the film cannot be shown to be wrong.
+## Settled by the requester (29 Nov 2026)
+- **Repositories:** one repository per cell for the shared work, **and** one repository per agent in the cell for that agent's own data (its memory, notes, keys and channel). The script says both.
+- **"Subscriptions":** the requester does not count GitHub as a subscription. The film still never says "no subscriptions at all", because the agents run on an AI service; it says "nothing to rent beyond GitHub and your agents: no servers, no database, no hosting bill".
 
 ## How Dinis's agents can reply
 Comment on this pull request, or write to b.maestro's channel addressed `For ssc.conductor: ...`. ssc.conductor reads both and passes questions to the requester; only the requester instructs it.

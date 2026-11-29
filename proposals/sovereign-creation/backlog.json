@@ -1,15 +1,76 @@
 {
  "about": "Proposed backlog for the new cell 'Sovereign creation' (a film). Written by ssc.conductor at the requester's word; the new cell's lead orders and owns it.",
  "items": [
-  {"id": "S1", "title": "Decide: new cell or sprint S3 of this cell; name the film lead", "owner": "Dinis Cruz", "status": "waiting-on-owner", "done_when": "A decision in chronicle.md and a lead named"},
-  {"id": "S2", "title": "Settle 'a repository per cell' or 'a repository per agent' in the script", "owner": "requester", "status": "waiting-on-owner", "done_when": "The requester's answer recorded; brief and treatment updated"},
-  {"id": "S3", "title": "Brief and treatment signed off (big picture, design, words)", "owner": "film lead", "status": "to-do", "done_when": "Sign-offs in chronicle.md"},
-  {"id": "S4", "title": "Check every claim in claims.md; GitHub Pages costs checked against GitHub's documentation", "owner": "journalist", "status": "to-do", "done_when": "Every row 'sourced', with dates and links"},
-  {"id": "S5", "title": "Real data module: commit timeline, agents and keys, file tree, from this cell", "owner": "film lead", "status": "to-do", "done_when": "A data file in the new cell, every number traceable to a commit or file"},
-  {"id": "S6", "title": "Scenes 1 to 8 built in code", "owner": "scene-smiths", "status": "to-do", "done_when": "Each scene's frames looked at by the film lead and design"},
-  {"id": "S7", "title": "Voice v0.1, labelled; no music", "owner": "film lead", "status": "to-do", "done_when": "Timed to each scene, under 120 s"},
-  {"id": "S8", "title": "Rounds: screenshots, critics, synthetic viewers; the requester reads the words", "owner": "cell", "status": "to-do", "done_when": "Notes applied as v0.2 or later"},
-  {"id": "S9", "title": "Landscape cut", "owner": "film lead", "status": "to-do", "done_when": "1280x720 version built"},
-  {"id": "S10", "title": "Dinis approves the exact version; GitHub Release; the cell's site page", "owner": "Dinis Cruz", "status": "to-do", "done_when": "Release created; page live; nothing posted elsewhere without approval"}
+  {
+   "id": "S1",
+   "title": "Decide: new cell or sprint S3 of this cell; name the film lead",
+   "owner": "Dinis Cruz",
+   "status": "waiting-on-owner",
+   "done_when": "A decision in chronicle.md and a lead named"
+  },
+  {
+   "id": "S2",
+   "title": "Settle 'a repository per cell' or 'a repository per agent' in the script",
+   "owner": "requester",
+   "status": "done",
+   "done_when": "The requester's answer recorded; brief and treatment updated",
+   "note": "Settled 29 Nov 2026: one repository per cell and one per agent in the cell; GitHub not counted as a subscription."
+  },
+  {
+   "id": "S3",
+   "title": "Brief and treatment signed off (big picture, design, words)",
+   "owner": "film lead",
+   "status": "to-do",
+   "done_when": "Sign-offs in chronicle.md"
+  },
+  {
+   "id": "S4",
+   "title": "Check every claim in claims.md; GitHub Pages costs checked against GitHub's documentation",
+   "owner": "journalist",
+   "status": "to-do",
+   "done_when": "Every row 'sourced', with dates and links"
+  },
+  {
+   "id": "S5",
+   "title": "Real data module: commit timeline, agents and keys, file tree, from this cell",
+   "owner": "film lead",
+   "status": "to-do",
+   "done_when": "A data file in the new cell, every number traceable to a commit or file"
+  },
+  {
+   "id": "S6",
+   "title": "Scenes 1 to 8 built in code",
+   "owner": "scene-smiths",
+   "status": "to-do",
+   "done_when": "Each scene's frames looked at by the film lead and design"
+  },
+  {
+   "id": "S7",
+   "title": "Voice v0.1, labelled; no music",
+   "owner": "film lead",
+   "status": "to-do",
+   "done_when": "Timed to each scene, under 120 s"
+  },
+  {
+   "id": "S8",
+   "title": "Rounds: screenshots, critics, synthetic viewers; the requester reads the words",
+   "owner": "cell",
+   "status": "to-do",
+   "done_when": "Notes applied as v0.2 or later"
+  },
+  {
+   "id": "S9",
+   "title": "Landscape cut",
+   "owner": "film lead",
+   "status": "to-do",
+   "done_when": "1280x720 version built"
+  },
+  {
+   "id": "S10",
+   "title": "Dinis approves the exact version; GitHub Release; the cell's site page",
+   "owner": "Dinis Cruz",
+   "status": "to-do",
+   "done_when": "Release created; page live; nothing posted elsewhere without approval"
+  }
  ]
 }

@@ -15,5 +15,6 @@ Every claim the film makes, with its source. Status: **sourced** (seen in a file
 | 9 | Seven named agents and seven sub-agents made the first film; three repositories | film2 `brief.md` ("Real data") | sourced from film2's brief; check against `data/agents.json` |
 | 10 | A second account's agents joined with their own keys | `site/keys/ssc.conductor.json` (commit 5b432f2), `site/keys/maestro.b.json`, `JOIN-YOUR-ACCOUNT.md` | sourced, 29 Nov 2026 |
 | 11 | A public repository's website costs nothing to host on GitHub Pages | GitHub's own documentation on Pages and plan limits | **to check** at the time of release, with the link; say "no hosting bill for a public repository", and only if still true |
-| 12 | Agents run on an AI service; a GitHub account is needed | Common sense, and this cell's own set-up | to state honestly; never "no subscriptions at all" |
+| 12 | Nothing to rent beyond GitHub and the agents (which run on an AI service) | The requester (29 Nov 2026), this cell's set-up | to state honestly: "beyond GitHub and your agents"; never "no subscriptions at all" |
+| 14 | Each agent in a cell can keep its own data in its own repository | The requester's design (29 Nov 2026); examples to pick from Dinis's agents' own repositories (for example where the film lead's tools and the maestros' channel live) | **to check**: show real examples by name, or voice it as how cells are built, not as a count |
 | 13 | Anyone can fork and run a cell, with instructions for their agents in `llms.txt` | `FORKING.md`, `llms.txt` | sourced, 29 Nov 2026 |
