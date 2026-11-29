@@ -1,0 +1,1769 @@
+{
+ "date_read": "2026-11-29",
+ "note": "Schematic only. lat/lon are town or district points from Wikipedia for a simple diagram, not borders. Native forms are to be checked by a speaker. Source 'brief' marks edges from the film's own brief, not a public source.",
+ "nodes": [
+  {
+   "id": "kushan_gaan",
+   "type": "tradition",
+   "label": "Kushan Gaan (Kushan dance)",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "কুশান নৃত্য",
+    "source": "https://as.wikipedia.org/wiki/কুশান_নৃত্য",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Kushan dance'"
+   },
+   "note": "Folk drama based on the Krittivasi Ramayan"
+  },
+  {
+   "id": "oi_nitom",
+   "type": "tradition",
+   "label": "Oi Nitom",
+   "source": "https://en.wikipedia.org/wiki/Oi_Nitom",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "ঐনিতম",
+    "source": "https://en.wikipedia.org/wiki/Oi_Nitom",
+    "check": true,
+    "status": "to be checked by a speaker"
+   },
+   "note": "Mising love songs"
+  },
+  {
+   "id": "ali_aye_ligang",
+   "type": "festival",
+   "label": "Ali-Aye-Ligang (Ali A:yé Lígang)",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "আলি আঃয়ে লৃগাং",
+    "source": "https://as.wikipedia.org/wiki/আলি_আঃয়ে_লৃগাং",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Ali A:yé Lígang'"
+   },
+   "when": "First Wednesday of Gimur Polo, February; five days"
+  },
+  {
+   "id": "ahu_paddy",
+   "type": "crop",
+   "label": "Ahu paddy",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "id": "role_mool",
+   "type": "role",
+   "label": "Mool / geedal (lead singer-narrator)",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "id": "role_doari",
+   "type": "role",
+   "label": "Doari (jester, intermediary)",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "id": "koch_rajbongshi",
+   "type": "community",
+   "label": "Koch-Rajbongshi (Rajbanshi)",
+   "source": "https://en.wikipedia.org/wiki/Rajbanshi_people",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "কোচ ৰাজবংশী",
+    "source": "https://as.wikipedia.org/wiki/কোচ_ৰাজবংশী",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Rajbanshi people'"
+   }
+  },
+  {
+   "id": "mising",
+   "type": "community",
+   "label": "Mising",
+   "source": "https://en.wikipedia.org/wiki/Mising_people",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "মিচিং জনগোষ্ঠী",
+    "source": "https://as.wikipedia.org/wiki/মিচিং_জনগোষ্ঠী",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Mising people'"
+   }
+  },
+  {
+   "id": "lang_kamtapuri",
+   "type": "language",
+   "label": "Kamtapuri / Rangpuri (Rajbongshi)",
+   "source": "https://en.wikipedia.org/wiki/Rangpuri_language",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "কামতাপুৰী",
+    "source": "https://en.wikipedia.org/wiki/Rangpuri_language",
+    "check": true,
+    "status": "to be checked by a speaker"
+   }
+  },
+  {
+   "id": "lang_mising",
+   "type": "language",
+   "label": "Mising",
+   "source": "https://en.wikipedia.org/wiki/Mising_language",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "মিচিং ভাষা",
+    "source": "https://as.wikipedia.org/wiki/মিচিং_ভাষা",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Mising language'"
+   }
+  },
+  {
+   "id": "lang_assamese",
+   "type": "language",
+   "label": "Assamese",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "অসমীয়া",
+    "source": "https://en.wikipedia.org/wiki/Assamese_language",
+    "check": true,
+    "status": "to be checked by a speaker"
+   }
+  },
+  {
+   "id": "script_beng_assam",
+   "type": "script",
+   "label": "Bengali–Assamese script",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "id": "script_latin",
+   "type": "script",
+   "label": "Roman (Latin) script",
+   "source": "https://en.wikipedia.org/wiki/Mising_language"
+  },
+  {
+   "id": "assam",
+   "type": "state",
+   "label": "Assam",
+   "source": "https://en.wikipedia.org/wiki/Assam",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "অসম",
+    "source": "https://as.wikipedia.org/wiki/অসম",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Assam'"
+   },
+   "lat": 26.14,
+   "lon": 91.77,
+   "coord_note": "Wikipedia infobox coordinates for the state (Guwahati area)"
+  },
+  {
+   "id": "state_arunachal_pradesh",
+   "type": "state",
+   "label": "Arunachal Pradesh",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "id": "state_meghalaya",
+   "type": "state",
+   "label": "Meghalaya",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "id": "state_manipur",
+   "type": "state",
+   "label": "Manipur",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "id": "state_mizoram",
+   "type": "state",
+   "label": "Mizoram",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "id": "state_nagaland",
+   "type": "state",
+   "label": "Nagaland",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "id": "state_tripura",
+   "type": "state",
+   "label": "Tripura",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "id": "seven_sisters",
+   "type": "region",
+   "label": "Seven Sister States",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "id": "northeast_india",
+   "type": "region",
+   "label": "Northeast India (North Eastern Region)",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "উত্তৰ-পূব ভাৰত",
+    "source": "https://as.wikipedia.org/wiki/উত্তৰ-পূব_ভাৰত",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Northeast India'"
+   }
+  },
+  {
+   "id": "district_goalpara",
+   "type": "district",
+   "label": "Goalpara district",
+   "source": "https://en.wikipedia.org/wiki/Goalpara_district",
+   "state": "Assam",
+   "hq": "Goalpara",
+   "lat": 26.17,
+   "lon": 90.62,
+   "coord_source": "https://en.wikipedia.org/wiki/Goalpara",
+   "coord_note": "Coordinates of the headquarters town Goalpara (Wikipedia, rounded)",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "গোৱালপাৰা জিলা",
+    "source": "https://as.wikipedia.org/wiki/গোৱালপাৰা_জিলা",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Goalpara district'"
+   }
+  },
+  {
+   "id": "district_dhubri",
+   "type": "district",
+   "label": "Dhubri district",
+   "source": "https://en.wikipedia.org/wiki/Dhubri_district",
+   "state": "Assam",
+   "hq": "Dhubri",
+   "lat": 26.02,
+   "lon": 90.0,
+   "coord_source": "https://en.wikipedia.org/wiki/Dhubri",
+   "coord_note": "Coordinates of the headquarters town Dhubri (Wikipedia, rounded)",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "ধুবুৰী জিলা",
+    "source": "https://as.wikipedia.org/wiki/ধুবুৰী_জিলা",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Dhubri district'"
+   }
+  },
+  {
+   "id": "district_dhemaji",
+   "type": "district",
+   "label": "Dhemaji district",
+   "source": "https://en.wikipedia.org/wiki/Dhemaji_district",
+   "state": "Assam",
+   "hq": "Dhemaji",
+   "lat": 27.48,
+   "lon": 94.58,
+   "coord_source": "https://en.wikipedia.org/wiki/Dhemaji",
+   "coord_note": "Coordinates of the headquarters town Dhemaji (Wikipedia, rounded)",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "ধেমাজি জিলা",
+    "source": "https://as.wikipedia.org/wiki/ধেমাজি_জিলা",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Dhemaji district'"
+   }
+  },
+  {
+   "id": "district_lakhimpur",
+   "type": "district",
+   "label": "Lakhimpur district",
+   "source": "https://en.wikipedia.org/wiki/Lakhimpur_district",
+   "state": "Assam",
+   "hq": "North Lakhimpur",
+   "lat": 27.2414,
+   "lon": 94.1056,
+   "coord_source": "https://en.wikipedia.org/wiki/North_Lakhimpur",
+   "coord_note": "Coordinates of the headquarters town North Lakhimpur (Wikipedia, rounded)",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "লখিমপুৰ জিলা",
+    "source": "https://as.wikipedia.org/wiki/লখিমপুৰ_জিলা",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Lakhimpur district'"
+   }
+  },
+  {
+   "id": "district_majuli",
+   "type": "district",
+   "label": "Majuli district",
+   "source": "https://en.wikipedia.org/wiki/Majuli_district",
+   "state": "Assam",
+   "hq": "Garamur",
+   "lat": 26.95,
+   "lon": 94.1667,
+   "coord_source": "https://en.wikipedia.org/wiki/Majuli_district",
+   "coord_note": "Garamur (headquarters) has no coordinates on Wikipedia; these are the Majuli district article's own coordinates (26°57′N 94°10′E)",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "মাজুলী জিলা",
+    "source": "https://as.wikipedia.org/wiki/মাজুলী_জিলা",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Majuli district'"
+   }
+  },
+  {
+   "id": "guwahati",
+   "type": "city",
+   "label": "Guwahati",
+   "source": "https://en.wikipedia.org/wiki/Guwahati",
+   "state": "Assam",
+   "lat": 26.1722,
+   "lon": 91.7458,
+   "coord_source": "https://en.wikipedia.org/wiki/Guwahati",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "গুৱাহাটী",
+    "source": "https://as.wikipedia.org/wiki/গুৱাহাটী",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Guwahati'"
+   }
+  },
+  {
+   "id": "btr",
+   "type": "region",
+   "label": "Bodoland Territorial Region (BTC area)",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/",
+   "note": "Candidate 2027 venue: Kokrajhar, Chirang, Baksa, Udalguri or Tamulpur"
+  },
+  {
+   "id": "london",
+   "type": "city",
+   "label": "London, United Kingdom",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "id": "brahmaputra",
+   "type": "river",
+   "label": "Brahmaputra",
+   "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "ব্ৰহ্মপুত্ৰ নদ",
+    "source": "https://as.wikipedia.org/wiki/ব্ৰহ্মপুত্ৰ_নদ",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Brahmaputra River'"
+   }
+  },
+  {
+   "id": "kalakshetra",
+   "type": "venue",
+   "label": "Srimanta Sankardev Kalakshetra",
+   "source": "https://en.wikipedia.org/wiki/Srimanta_Sankardev_Kalakshetra",
+   "lat": 26.1306,
+   "lon": 91.8224,
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "শ্ৰীমন্ত শংকৰদেৱ কলাক্ষেত্ৰ",
+    "source": "https://as.wikipedia.org/wiki/শ্ৰীমন্ত_শংকৰদেৱ_কলাক্ষেত্ৰ",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Srimanta Sankardev Kalakshetra'"
+   }
+  },
+  {
+   "id": "bena",
+   "type": "instrument",
+   "label": "Bena",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance",
+   "note": "Wikipedia: 'an instrument made of bamboo'; the conservatoire site: 'a one-string bowed instrument'"
+  },
+  {
+   "id": "aar_banshi",
+   "type": "instrument",
+   "label": "Aar banshi (bamboo flute)",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "id": "mondira",
+   "type": "instrument",
+   "label": "Mondira",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "id": "sarinja",
+   "type": "instrument",
+   "label": "Sarinja",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "id": "akhrai",
+   "type": "instrument",
+   "label": "Akhrai",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "id": "violin",
+   "type": "instrument",
+   "label": "Violin",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "id": "harmonium",
+   "type": "instrument",
+   "label": "Harmonium",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "id": "khol",
+   "type": "instrument",
+   "label": "Khol (two-sided drum)",
+   "source": "https://en.wikipedia.org/wiki/Khol",
+   "native": {
+    "script": "Bengali–Assamese (Assamese)",
+    "text": "খোল",
+    "source": "https://as.wikipedia.org/wiki/খোল",
+    "check": true,
+    "status": "to be checked by a speaker",
+    "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Khol'"
+   }
+  },
+  {
+   "id": "dhul",
+   "type": "instrument",
+   "label": "Dhul (drum)",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "id": "taal",
+   "type": "instrument",
+   "label": "Taal (cymbals)",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "id": "gong",
+   "type": "instrument",
+   "label": "Gong",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "id": "gungang",
+   "type": "instrument",
+   "label": "Gungang (gagana)",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "id": "ssc",
+   "type": "organisation",
+   "label": "Seven Sisters Conservatoire",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "id": "bcb",
+   "type": "organisation",
+   "label": "BridgeConnectBiz Ltd",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "id": "bmg",
+   "type": "organisation",
+   "label": "Bernardi Music Group (UK)",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "id": "gaei",
+   "type": "organisation",
+   "label": "Global Assamese Engagement Initiative",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "id": "accb",
+   "type": "organisation",
+   "label": "Alliance for Community Capacity Building in NE India (UK charity 1106666)",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "id": "zgt",
+   "type": "organisation",
+   "label": "Zubeen Garg Trust",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "id": "fws",
+   "type": "organisation",
+   "label": "First World Solution",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "id": "trinity_cl",
+   "type": "organisation",
+   "label": "Trinity College London",
+   "source": "https://sevensistersconservatoire.org/universities/"
+  },
+  {
+   "id": "trinity_laban",
+   "type": "organisation",
+   "label": "Trinity Laban Conservatoire of Music and Dance",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "id": "ymschool",
+   "type": "organisation",
+   "label": "Yehudi Menuhin School",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "id": "dd_assam",
+   "type": "media",
+   "label": "DD Assam",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "id": "prag_news",
+   "type": "media",
+   "label": "Prag News",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "id": "news365",
+   "type": "media",
+   "label": "News 365",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "id": "assam_rising",
+   "type": "media",
+   "label": "The Assam Rising",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "id": "dainandin_barta",
+   "type": "media",
+   "label": "Dainandin Barta",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "id": "batori_kakot",
+   "type": "media",
+   "label": "Batori Kakot",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "id": "workshop_2026",
+   "type": "event",
+   "label": "Seven Sisters International Music Workshop 2026 (26–31 Oct 2026)",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "id": "workshop_2027",
+   "type": "event",
+   "label": "Second Seven Sisters International Music Workshop (31 May – 5 Jun 2027, planned, subject to sponsorship)",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "id": "london_2027",
+   "type": "event",
+   "label": "London showcase (September 2027, proposed, subject to sponsorship)",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "id": "broadcast_idea",
+   "type": "event",
+   "label": "Broadcast teaching event (idea, seeking partners)",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "id": "film",
+   "type": "work",
+   "label": "One string, many fields (short film)",
+   "source": "brief",
+   "note": "The film itself; no public source read"
+  },
+  {
+   "id": "src_1",
+   "type": "source",
+   "label": "Ali A:yé Lígang, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "id": "src_2",
+   "type": "source",
+   "label": "Assam, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Assam",
+   "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+   "id": "src_3",
+   "type": "source",
+   "label": "Assamese language, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Assamese_language",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "id": "src_4",
+   "type": "source",
+   "label": "Brahmaputra River, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+   "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+  },
+  {
+   "id": "src_5",
+   "type": "source",
+   "label": "Dhemaji, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dhemaji",
+   "source": "https://en.wikipedia.org/wiki/Dhemaji"
+  },
+  {
+   "id": "src_6",
+   "type": "source",
+   "label": "Dhemaji district, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dhemaji_district",
+   "source": "https://en.wikipedia.org/wiki/Dhemaji_district"
+  },
+  {
+   "id": "src_7",
+   "type": "source",
+   "label": "Dhubri, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dhubri",
+   "source": "https://en.wikipedia.org/wiki/Dhubri"
+  },
+  {
+   "id": "src_8",
+   "type": "source",
+   "label": "Dhubri district, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dhubri_district",
+   "source": "https://en.wikipedia.org/wiki/Dhubri_district"
+  },
+  {
+   "id": "src_9",
+   "type": "source",
+   "label": "Goalpara, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Goalpara",
+   "source": "https://en.wikipedia.org/wiki/Goalpara"
+  },
+  {
+   "id": "src_10",
+   "type": "source",
+   "label": "Goalpara district, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Goalpara_district",
+   "source": "https://en.wikipedia.org/wiki/Goalpara_district"
+  },
+  {
+   "id": "src_11",
+   "type": "source",
+   "label": "Guwahati, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Guwahati",
+   "source": "https://en.wikipedia.org/wiki/Guwahati"
+  },
+  {
+   "id": "src_12",
+   "type": "source",
+   "label": "Khol, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Khol",
+   "source": "https://en.wikipedia.org/wiki/Khol"
+  },
+  {
+   "id": "src_13",
+   "type": "source",
+   "label": "Kushan dance, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kushan_dance",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "id": "src_14",
+   "type": "source",
+   "label": "Lakhimpur district, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lakhimpur_district",
+   "source": "https://en.wikipedia.org/wiki/Lakhimpur_district"
+  },
+  {
+   "id": "src_15",
+   "type": "source",
+   "label": "Majuli, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Majuli",
+   "source": "https://en.wikipedia.org/wiki/Majuli"
+  },
+  {
+   "id": "src_16",
+   "type": "source",
+   "label": "Majuli district, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Majuli_district",
+   "source": "https://en.wikipedia.org/wiki/Majuli_district"
+  },
+  {
+   "id": "src_17",
+   "type": "source",
+   "label": "Mising language, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mising_language",
+   "source": "https://en.wikipedia.org/wiki/Mising_language"
+  },
+  {
+   "id": "src_18",
+   "type": "source",
+   "label": "Mising people, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mising_people",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "id": "src_19",
+   "type": "source",
+   "label": "North Lakhimpur, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/North_Lakhimpur",
+   "source": "https://en.wikipedia.org/wiki/North_Lakhimpur"
+  },
+  {
+   "id": "src_20",
+   "type": "source",
+   "label": "Northeast India (target of redirect 'Seven Sister States'), English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Northeast_India",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "id": "src_21",
+   "type": "source",
+   "label": "Oi Nitom, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oi_Nitom",
+   "source": "https://en.wikipedia.org/wiki/Oi_Nitom"
+  },
+  {
+   "id": "src_22",
+   "type": "source",
+   "label": "Rajbanshi people (target of redirect 'Koch Rajbongshi people'), English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rajbanshi_people",
+   "source": "https://en.wikipedia.org/wiki/Rajbanshi_people"
+  },
+  {
+   "id": "src_23",
+   "type": "source",
+   "label": "Rangpuri language (target of redirects 'Kamtapuri language' and 'Rajbongshi language'), English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rangpuri_language",
+   "source": "https://en.wikipedia.org/wiki/Rangpuri_language"
+  },
+  {
+   "id": "src_24",
+   "type": "source",
+   "label": "Srimanta Sankardev Kalakshetra, English Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Srimanta_Sankardev_Kalakshetra",
+   "source": "https://en.wikipedia.org/wiki/Srimanta_Sankardev_Kalakshetra"
+  },
+  {
+   "id": "src_25",
+   "type": "source",
+   "label": "Seven Sisters Conservatoire: home (About, Programme, Faculty, Pathways, FAQ, What's Next, Who We Are)",
+   "url": "https://sevensistersconservatoire.org/",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "id": "src_26",
+   "type": "source",
+   "label": "2027 Events & Collaboration, Seven Sisters Conservatoire",
+   "url": "https://sevensistersconservatoire.org/get-involved/",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "id": "src_27",
+   "type": "source",
+   "label": "Road to May 2027, Seven Sisters Conservatoire (last updated 29 November 2026)",
+   "url": "https://sevensistersconservatoire.org/get-involved/preparations/",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/"
+  },
+  {
+   "id": "src_28",
+   "type": "source",
+   "label": "Music Legends of Assam (Two Voices of Assam), faculty briefing",
+   "url": "https://sevensistersconservatoire.org/music-legends/",
+   "source": "https://sevensistersconservatoire.org/music-legends/"
+  },
+  {
+   "id": "src_29",
+   "type": "source",
+   "label": "Universities & Curriculum, Seven Sisters Conservatoire",
+   "url": "https://sevensistersconservatoire.org/universities/",
+   "source": "https://sevensistersconservatoire.org/universities/"
+  },
+  {
+   "id": "src_30",
+   "type": "source",
+   "label": "Workshop 2026, Seven Sisters International Music Workshop",
+   "url": "https://sevensistersconservatoire.org/workshop-2026/",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "id": "src_31",
+   "type": "source",
+   "label": "Highlights & Media, Seven Sisters International Music Workshop 2026",
+   "url": "https://sevensistersconservatoire.org/workshop-2026/highlights/",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "id": "pails",
+   "type": "role",
+   "label": "Pails (chorus singers)",
+   "source": "https://arghadeepbarua.blogspot.com/2015/05/different-styles-of-folk-drama-of.html"
+  }
+ ],
+ "edges": [
+  {
+   "from": "kushan_gaan",
+   "to": "koch_rajbongshi",
+   "relation": "performed by",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "kushan_gaan",
+   "to": "lang_kamtapuri",
+   "relation": "sung in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "kushan_gaan",
+   "to": "district_goalpara",
+   "relation": "located in",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/"
+  },
+  {
+   "from": "kushan_gaan",
+   "to": "district_dhubri",
+   "relation": "located in",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/"
+  },
+  {
+   "from": "role_mool",
+   "to": "kushan_gaan",
+   "relation": "role in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "role_doari",
+   "to": "kushan_gaan",
+   "relation": "role in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "role_mool",
+   "to": "bena",
+   "relation": "plays (reported: 'is said to play')",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/"
+  },
+  {
+   "from": "bena",
+   "to": "kushan_gaan",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "aar_banshi",
+   "to": "kushan_gaan",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "mondira",
+   "to": "kushan_gaan",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "sarinja",
+   "to": "kushan_gaan",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "akhrai",
+   "to": "kushan_gaan",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "violin",
+   "to": "kushan_gaan",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "harmonium",
+   "to": "kushan_gaan",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "khol",
+   "to": "koch_rajbongshi",
+   "relation": "used in music of",
+   "source": "https://en.wikipedia.org/wiki/Rajbanshi_people"
+  },
+  {
+   "from": "bena",
+   "to": "koch_rajbongshi",
+   "relation": "used in music of",
+   "source": "https://en.wikipedia.org/wiki/Rajbanshi_people"
+  },
+  {
+   "from": "oi_nitom",
+   "to": "mising",
+   "relation": "sung by",
+   "source": "https://en.wikipedia.org/wiki/Oi_Nitom"
+  },
+  {
+   "from": "oi_nitom",
+   "to": "lang_mising",
+   "relation": "sung in",
+   "source": "https://en.wikipedia.org/wiki/Oi_Nitom"
+  },
+  {
+   "from": "oi_nitom",
+   "to": "ali_aye_ligang",
+   "relation": "danced at",
+   "source": "https://en.wikipedia.org/wiki/Oi_Nitom"
+  },
+  {
+   "from": "ali_aye_ligang",
+   "to": "mising",
+   "relation": "celebrated by",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "ali_aye_ligang",
+   "to": "ahu_paddy",
+   "relation": "opens sowing of",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "dhul",
+   "to": "ali_aye_ligang",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "taal",
+   "to": "ali_aye_ligang",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "gong",
+   "to": "ali_aye_ligang",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "gungang",
+   "to": "ali_aye_ligang",
+   "relation": "used in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "mising",
+   "to": "district_dhemaji",
+   "relation": "concentrated in",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "from": "mising",
+   "to": "district_lakhimpur",
+   "relation": "concentrated in",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "from": "mising",
+   "to": "district_majuli",
+   "relation": "concentrated in",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "from": "mising",
+   "to": "brahmaputra",
+   "relation": "lives on northern banks of",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "from": "mising",
+   "to": "lang_mising",
+   "relation": "speaks",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "from": "mising",
+   "to": "lang_assamese",
+   "relation": "also speaks",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "from": "koch_rajbongshi",
+   "to": "lang_kamtapuri",
+   "relation": "speaks",
+   "source": "https://en.wikipedia.org/wiki/Rajbanshi_people"
+  },
+  {
+   "from": "koch_rajbongshi",
+   "to": "assam",
+   "relation": "lives in (Lower Assam)",
+   "source": "https://en.wikipedia.org/wiki/Rajbanshi_people"
+  },
+  {
+   "from": "lang_kamtapuri",
+   "to": "district_goalpara",
+   "relation": "spoken in (western Goalpara)",
+   "source": "https://en.wikipedia.org/wiki/Rangpuri_language"
+  },
+  {
+   "from": "lang_kamtapuri",
+   "to": "script_beng_assam",
+   "relation": "written in",
+   "source": "https://en.wikipedia.org/wiki/Rangpuri_language"
+  },
+  {
+   "from": "lang_assamese",
+   "to": "script_beng_assam",
+   "relation": "written in",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "from": "lang_assamese",
+   "to": "assam",
+   "relation": "official language of",
+   "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+   "from": "lang_mising",
+   "to": "script_latin",
+   "relation": "written in",
+   "source": "https://en.wikipedia.org/wiki/Mising_language"
+  },
+  {
+   "from": "lang_mising",
+   "to": "district_dhemaji",
+   "relation": "spoken in",
+   "source": "https://en.wikipedia.org/wiki/Mising_language"
+  },
+  {
+   "from": "lang_mising",
+   "to": "district_lakhimpur",
+   "relation": "spoken in",
+   "source": "https://en.wikipedia.org/wiki/Mising_language"
+  },
+  {
+   "from": "lang_mising",
+   "to": "district_majuli",
+   "relation": "spoken in",
+   "source": "https://en.wikipedia.org/wiki/Mising_language"
+  },
+  {
+   "from": "district_goalpara",
+   "to": "assam",
+   "relation": "located in",
+   "source": "https://en.wikipedia.org/wiki/Goalpara_district"
+  },
+  {
+   "from": "district_dhubri",
+   "to": "assam",
+   "relation": "located in",
+   "source": "https://en.wikipedia.org/wiki/Dhubri_district"
+  },
+  {
+   "from": "district_dhemaji",
+   "to": "assam",
+   "relation": "located in",
+   "source": "https://en.wikipedia.org/wiki/Dhemaji_district"
+  },
+  {
+   "from": "district_lakhimpur",
+   "to": "assam",
+   "relation": "located in",
+   "source": "https://en.wikipedia.org/wiki/Lakhimpur_district"
+  },
+  {
+   "from": "district_majuli",
+   "to": "assam",
+   "relation": "located in",
+   "source": "https://en.wikipedia.org/wiki/Majuli_district"
+  },
+  {
+   "from": "guwahati",
+   "to": "assam",
+   "relation": "located in",
+   "source": "https://en.wikipedia.org/wiki/Guwahati"
+  },
+  {
+   "from": "btr",
+   "to": "assam",
+   "relation": "located in",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/"
+  },
+  {
+   "from": "district_dhubri",
+   "to": "brahmaputra",
+   "relation": "on the bank of (Dhubri town)",
+   "source": "https://en.wikipedia.org/wiki/Dhubri"
+  },
+  {
+   "from": "district_dhemaji",
+   "to": "brahmaputra",
+   "relation": "on the north bank of (Dhemaji town)",
+   "source": "https://en.wikipedia.org/wiki/Dhemaji"
+  },
+  {
+   "from": "district_majuli",
+   "to": "brahmaputra",
+   "relation": "river island bordered by",
+   "source": "https://en.wikipedia.org/wiki/Majuli"
+  },
+  {
+   "from": "guwahati",
+   "to": "brahmaputra",
+   "relation": "on the south bank of",
+   "source": "https://sevensistersconservatoire.org/music-legends/"
+  },
+  {
+   "from": "assam",
+   "to": "seven_sisters",
+   "relation": "one of",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_arunachal_pradesh",
+   "to": "seven_sisters",
+   "relation": "one of",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_meghalaya",
+   "to": "seven_sisters",
+   "relation": "one of",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_manipur",
+   "to": "seven_sisters",
+   "relation": "one of",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_mizoram",
+   "to": "seven_sisters",
+   "relation": "one of",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_nagaland",
+   "to": "seven_sisters",
+   "relation": "one of",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_tripura",
+   "to": "seven_sisters",
+   "relation": "one of",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "seven_sisters",
+   "to": "northeast_india",
+   "relation": "part of",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "kalakshetra",
+   "to": "guwahati",
+   "relation": "located in",
+   "source": "https://en.wikipedia.org/wiki/Srimanta_Sankardev_Kalakshetra"
+  },
+  {
+   "from": "bcb",
+   "to": "ssc",
+   "relation": "organises and operates",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "bmg",
+   "to": "ssc",
+   "relation": "creative partner of",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "gaei",
+   "to": "ssc",
+   "relation": "local partner of",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "accb",
+   "to": "ssc",
+   "relation": "UK charity partner of",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "zgt",
+   "to": "workshop_2026",
+   "relation": "engaged with",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "fws",
+   "to": "workshop_2026",
+   "relation": "sponsorship partner of",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "ssc",
+   "to": "workshop_2026",
+   "relation": "organises",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "from": "bmg",
+   "to": "workshop_2026",
+   "relation": "anchored",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "from": "gaei",
+   "to": "workshop_2026",
+   "relation": "collaborated on",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "from": "accb",
+   "to": "workshop_2026",
+   "relation": "collaborated on",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "from": "workshop_2026",
+   "to": "kalakshetra",
+   "relation": "held in",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "from": "ssc",
+   "to": "workshop_2027",
+   "relation": "plans",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "from": "ssc",
+   "to": "london_2027",
+   "relation": "proposes",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "from": "ssc",
+   "to": "broadcast_idea",
+   "relation": "proposes",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "from": "workshop_2027",
+   "to": "guwahati",
+   "relation": "planned in",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "from": "workshop_2027",
+   "to": "btr",
+   "relation": "alternative venue under consideration",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/"
+  },
+  {
+   "from": "london_2027",
+   "to": "london",
+   "relation": "proposed in",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "from": "workshop_2027",
+   "to": "kushan_gaan",
+   "relation": "exploring tradition",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/"
+  },
+  {
+   "from": "workshop_2027",
+   "to": "ali_aye_ligang",
+   "relation": "exploring tradition",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/"
+  },
+  {
+   "from": "ssc",
+   "to": "trinity_cl",
+   "relation": "benchmarks curriculum to",
+   "source": "https://sevensistersconservatoire.org/universities/"
+  },
+  {
+   "from": "ssc",
+   "to": "trinity_laban",
+   "relation": "aims for pathway to",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "workshop_2026",
+   "to": "trinity_laban",
+   "relation": "aims at academic links with",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "from": "workshop_2026",
+   "to": "ymschool",
+   "relation": "aims at academic links with",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "from": "dd_assam",
+   "to": "workshop_2026",
+   "relation": "covered",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "prag_news",
+   "to": "workshop_2026",
+   "relation": "covered",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "news365",
+   "to": "workshop_2026",
+   "relation": "covered",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "assam_rising",
+   "to": "workshop_2026",
+   "relation": "covered",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "dainandin_barta",
+   "to": "workshop_2026",
+   "relation": "covered",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "batori_kakot",
+   "to": "workshop_2026",
+   "relation": "covered",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "film",
+   "to": "kushan_gaan",
+   "relation": "tells",
+   "source": "brief"
+  },
+  {
+   "from": "film",
+   "to": "oi_nitom",
+   "relation": "tells",
+   "source": "brief"
+  },
+  {
+   "from": "film",
+   "to": "workshop_2027",
+   "relation": "ends on",
+   "source": "brief"
+  },
+  {
+   "from": "kushan_gaan",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "oi_nitom",
+   "to": "src_21",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Oi_Nitom"
+  },
+  {
+   "from": "ali_aye_ligang",
+   "to": "src_1",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "ahu_paddy",
+   "to": "src_1",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "role_mool",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "role_doari",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "koch_rajbongshi",
+   "to": "src_22",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Rajbanshi_people"
+  },
+  {
+   "from": "mising",
+   "to": "src_18",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "from": "lang_kamtapuri",
+   "to": "src_23",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Rangpuri_language"
+  },
+  {
+   "from": "lang_mising",
+   "to": "src_17",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Mising_language"
+  },
+  {
+   "from": "lang_assamese",
+   "to": "src_3",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "from": "script_beng_assam",
+   "to": "src_3",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  },
+  {
+   "from": "script_latin",
+   "to": "src_17",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Mising_language"
+  },
+  {
+   "from": "assam",
+   "to": "src_2",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Assam"
+  },
+  {
+   "from": "state_arunachal_pradesh",
+   "to": "src_20",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_meghalaya",
+   "to": "src_20",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_manipur",
+   "to": "src_20",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_mizoram",
+   "to": "src_20",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_nagaland",
+   "to": "src_20",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "state_tripura",
+   "to": "src_20",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "seven_sisters",
+   "to": "src_20",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "northeast_india",
+   "to": "src_20",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Northeast_India"
+  },
+  {
+   "from": "district_goalpara",
+   "to": "src_10",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Goalpara_district"
+  },
+  {
+   "from": "district_dhubri",
+   "to": "src_8",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Dhubri_district"
+  },
+  {
+   "from": "district_dhemaji",
+   "to": "src_6",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Dhemaji_district"
+  },
+  {
+   "from": "district_lakhimpur",
+   "to": "src_14",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Lakhimpur_district"
+  },
+  {
+   "from": "district_majuli",
+   "to": "src_16",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Majuli_district"
+  },
+  {
+   "from": "guwahati",
+   "to": "src_11",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Guwahati"
+  },
+  {
+   "from": "btr",
+   "to": "src_27",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/get-involved/preparations/"
+  },
+  {
+   "from": "london",
+   "to": "src_26",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "from": "brahmaputra",
+   "to": "src_4",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+  },
+  {
+   "from": "kalakshetra",
+   "to": "src_24",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Srimanta_Sankardev_Kalakshetra"
+  },
+  {
+   "from": "bena",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "aar_banshi",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "mondira",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "sarinja",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "akhrai",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "violin",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "harmonium",
+   "to": "src_13",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  },
+  {
+   "from": "khol",
+   "to": "src_12",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Khol"
+  },
+  {
+   "from": "dhul",
+   "to": "src_1",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "taal",
+   "to": "src_1",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "gong",
+   "to": "src_1",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "gungang",
+   "to": "src_1",
+   "relation": "described in",
+   "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+  },
+  {
+   "from": "ssc",
+   "to": "src_25",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "bcb",
+   "to": "src_25",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "bmg",
+   "to": "src_25",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "gaei",
+   "to": "src_25",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "accb",
+   "to": "src_25",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "zgt",
+   "to": "src_25",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "fws",
+   "to": "src_25",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "trinity_cl",
+   "to": "src_29",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/universities/"
+  },
+  {
+   "from": "trinity_laban",
+   "to": "src_25",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/"
+  },
+  {
+   "from": "ymschool",
+   "to": "src_30",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "from": "dd_assam",
+   "to": "src_31",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "prag_news",
+   "to": "src_31",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "news365",
+   "to": "src_31",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "assam_rising",
+   "to": "src_31",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "dainandin_barta",
+   "to": "src_31",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "batori_kakot",
+   "to": "src_31",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/highlights/"
+  },
+  {
+   "from": "workshop_2026",
+   "to": "src_30",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/workshop-2026/"
+  },
+  {
+   "from": "workshop_2027",
+   "to": "src_26",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "from": "london_2027",
+   "to": "src_26",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "from": "broadcast_idea",
+   "to": "src_26",
+   "relation": "described in",
+   "source": "https://sevensistersconservatoire.org/get-involved/"
+  },
+  {
+   "from": "bena",
+   "to": "kushan_gaan",
+   "relation": "one-stringed bowed instrument carried by the Mul in",
+   "source": "https://arghadeepbarua.blogspot.com/2015/05/different-styles-of-folk-drama-of.html"
+  },
+  {
+   "from": "pails",
+   "to": "kushan_gaan",
+   "relation": "repeat the refrain in",
+   "source": "https://arghadeepbarua.blogspot.com/2015/05/different-styles-of-folk-drama-of.html"
+  }
+ ]
+}

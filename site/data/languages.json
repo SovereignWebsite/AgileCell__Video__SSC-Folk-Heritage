@@ -1,0 +1,432 @@
+{
+ "date_read": "2026-11-29",
+ "caution": "Every native-script form below is copied from the cited page, not transliterated or guessed, and is to be checked by a speaker.",
+ "languages": [
+  {
+   "id": "lang_kamtapuri",
+   "name": "Rangpuri, known in India as Kamtapuri (also Rajbanshi, Koch-Rajbongshi, Kamta)",
+   "community": "Koch-Rajbongshi",
+   "family": "Indo-European > Indo-Iranian > Indo-Aryan > Eastern > Odia–Bengali–Assamese > Bengali–Assamese > Kamrupa > Kamta > Central–Eastern Kamta",
+   "script": "Bengali-Assamese script",
+   "speakers": "about 10 million (2007, figure for Rangpuri as a whole, from Ethnologue via Wikipedia)",
+   "where": "Rangpur Division (Bangladesh), northern West Bengal and western Goalpara of Assam",
+   "quote": "also known in India as Kamtapuri ... is an eastern Indo-Aryan language of the Bengali-Assamese branch, spoken in Rangpur Division in Bangladesh, northern West Bengal and western Goalpara of Assam in India.",
+   "native": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "রংপুরী, কোচ-ৰাজবংশী, কামতা, কামতাপুৰী",
+     "source": "https://en.wikipedia.org/wiki/Rangpuri_language",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Infobox 'nativename'. Mixes Bengali র and Assamese ৰ as printed."
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "কামতাপুৰী",
+     "source": "https://en.wikipedia.org/wiki/Rangpuri_language",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Lead: Kamtapuri"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "ৰাজবংশী ভাষা",
+     "source": "https://as.wikipedia.org/wiki/ৰাজবংশী_ভাষা",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Rangpuri language'"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Rangpuri_language",
+   "redirects": [
+    "Kamtapuri language",
+    "Rajbongshi language"
+   ]
+  },
+  {
+   "id": "lang_mising",
+   "name": "Mising (Plains Miri; Mising–Padam–Minyong)",
+   "community": "Mising",
+   "family": "Sino-Tibetan > Tani > East Tani (Adi)",
+   "script": "Roman (Latin) script; no script of its own",
+   "speakers": "629,954 (Census of India 2011)",
+   "where": "mostly Dhemaji, Lakhimpur, Sonitpur, Dibrugarh, Sibsagar, Jorhat, Majuli, Golaghat, Tinsukia districts of Assam, and parts of Arunachal Pradesh",
+   "status": "Classified as Definitely Endangered by UNESCO (Wikipedia infobox map caption)",
+   "quote": "Mising is one such language which has a rich literary tradition though it does not have its own script but has adapted the Roman script.",
+   "quote_note": "Quoted in Wikipedia from a Sahitya Akademi official, via The Telegraph",
+   "native": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "মিচিং ভাষা",
+     "source": "https://as.wikipedia.org/wiki/মিচিং_ভাষা",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Mising language'"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mising_language"
+  },
+  {
+   "id": "lang_assamese",
+   "name": "Assamese (Asamiya, Oxomiya)",
+   "community": "state language of Assam",
+   "family": "Indo-European > Indo-Iranian > Indo-Aryan > Eastern > Bengali–Assamese",
+   "script": "Bengali–Assamese script (Assamese alphabet), current; the older Assamese (Kamarupi) script in decline",
+   "speakers": "L1 about 15 million; L2 about 8.3 million; total about 24 million (2011)",
+   "official": "Official language of Assam, with Boro and Bengali (Barak Valley); official script Bengali–Assamese for Assamese and Bengali (Wikipedia 'Assam' infobox)",
+   "quote": "is an Indo-European language of the Indo-Aryan branch spoken mainly in the north-eastern Indian state of Assam, where it is an official language.",
+   "extra": "Designated a classical Indian language by the Government of India on 3 October 2024 (Wikipedia).",
+   "native": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "অসমীয়া",
+     "source": "https://en.wikipedia.org/wiki/Assamese_language",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Endonym in the lead"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "অসমীয়া ভাষা",
+     "source": "https://as.wikipedia.org/wiki/অসমীয়া_ভাষা",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Assamese language'"
+    }
+   ],
+   "source": "https://en.wikipedia.org/wiki/Assamese_language"
+  }
+ ],
+ "community_language_use": [
+  {
+   "community": "Mising",
+   "quote": "Educated Misings are bilingual in Assamese and Mising, but some speak only Assamese and a minority speak only Mising.",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "community": "Mising",
+   "quote": "Christian missionaries wrote the Mising language in the Roman alphabet.",
+   "source": "https://en.wikipedia.org/wiki/Mising_people"
+  },
+  {
+   "community": "Koch-Rajbongshi",
+   "quote": "Koch-Rajbanshi people speak Kamatapuri, an Indo-Aryan language.",
+   "source": "https://en.wikipedia.org/wiki/Rajbanshi_people"
+  },
+  {
+   "community": "Koch-Rajbongshi",
+   "quote": "Many Rangpuri or Kamta speakers are bilingual in Bengali and Assamese in their respective regions.",
+   "source": "https://en.wikipedia.org/wiki/Rangpuri_language"
+  },
+  {
+   "tradition": "Kushan Gaan",
+   "quote": "The artistes narrate the story of Ramayan in Kamtapuri or Rajbongshi language through musical verses.",
+   "source": "https://en.wikipedia.org/wiki/Kushan_dance"
+  }
+ ],
+ "names": [
+  {
+   "name": "Oi Nitom",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "ঐনিতম",
+     "source": "https://en.wikipedia.org/wiki/Oi_Nitom",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Labelled 'Assamese' in the lead"
+    },
+    {
+     "script": "Latin (Mising)",
+     "text": "Oi Ni:tom",
+     "source": "https://en.wikipedia.org/wiki/Oi_Nitom",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Labelled 'Mising' in the lead"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "ঐনিতম",
+     "source": "https://as.wikipedia.org/wiki/ঐনিতম",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Oi Nitom'"
+    }
+   ],
+   "meaning": {
+    "quote": "The term Oi Nitom literally means \"song of the dear one\" in the Mising language.",
+    "source": "https://en.wikipedia.org/wiki/Oi_Nitom"
+   }
+  },
+  {
+   "name": "Kushan Gaan (Kushan dance, kushan nritya)",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "কুশান নৃত্য",
+     "source": "https://as.wikipedia.org/wiki/কুশান_নৃত্য",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Kushan dance'"
+    }
+   ],
+   "note": "No Kamtapuri-script form found in a source read."
+  },
+  {
+   "name": "Ali-Aye-Ligang (Ali A:yé Lígang)",
+   "forms": [
+    {
+     "script": "Latin (Mising)",
+     "text": "Ali A:yé Lígang",
+     "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Article title"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "আলি আঃয়ে লৃগাং",
+     "source": "https://as.wikipedia.org/wiki/আলি_আঃয়ে_লৃগাং",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Ali A:yé Lígang'"
+    }
+   ],
+   "meaning": {
+    "quote": "\"ali\" means legumes, \"a:yé\" - seed, and \"lígang\" means to sow.",
+    "source": "https://en.wikipedia.org/wiki/Ali_A:y%C3%A9_L%C3%ADgang"
+   }
+  },
+  {
+   "name": "Mising people",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "মিচিং জনগোষ্ঠী",
+     "source": "https://as.wikipedia.org/wiki/মিচিং_জনগোষ্ঠী",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Mising people'"
+    }
+   ],
+   "note": "A file name on the English 'Mising language' page spells মিছিং (with ছ); the Assamese Wikipedia title spells মিচিং (with চ). A speaker should confirm."
+  },
+  {
+   "name": "Koch-Rajbongshi people",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "কোচ ৰাজবংশী",
+     "source": "https://as.wikipedia.org/wiki/কোচ_ৰাজবংশী",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Rajbanshi people'"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "কোচ-ৰাজবংশী",
+     "source": "https://en.wikipedia.org/wiki/Rangpuri_language",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "As a language name in the Rangpuri infobox"
+    }
+   ]
+  },
+  {
+   "name": "Assam",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "অসম",
+     "source": "https://as.wikipedia.org/wiki/অসম",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Assam'"
+    }
+   ]
+  },
+  {
+   "name": "Brahmaputra River",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "ব্ৰহ্মপুত্ৰ নদ",
+     "source": "https://as.wikipedia.org/wiki/ব্ৰহ্মপুত্ৰ_নদ",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Brahmaputra River'"
+    }
+   ]
+  },
+  {
+   "name": "Guwahati",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "গুৱাহাটী",
+     "source": "https://as.wikipedia.org/wiki/গুৱাহাটী",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Guwahati'"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "গুৱা + হাটী",
+     "source": "https://en.wikipedia.org/wiki/Guwahati",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Two etymology words shown separately in the article: 'Guwa' (areca nut) and 'Hati' (rows)"
+    }
+   ]
+  },
+  {
+   "name": "Goalpara (town / district)",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "গোৱালপাৰা",
+     "source": "https://as.wikipedia.org/wiki/গোৱালপাৰা",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Goalpara'"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "গোৱালপাৰা জিলা",
+     "source": "https://as.wikipedia.org/wiki/গোৱালপাৰা_জিলা",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Goalpara district'"
+    }
+   ]
+  },
+  {
+   "name": "Dhubri (town / district)",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "ধুবুৰী",
+     "source": "https://as.wikipedia.org/wiki/ধুবুৰী",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Dhubri'"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "ধুবুৰী জিলা",
+     "source": "https://as.wikipedia.org/wiki/ধুবুৰী_জিলা",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Dhubri district'"
+    }
+   ]
+  },
+  {
+   "name": "Dhemaji (town / district)",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "ধেমাজি",
+     "source": "https://as.wikipedia.org/wiki/ধেমাজি",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Dhemaji'"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "ধেমাজি জিলা",
+     "source": "https://as.wikipedia.org/wiki/ধেমাজি_জিলা",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Dhemaji district'"
+    }
+   ]
+  },
+  {
+   "name": "Majuli (island / district)",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "মাজুলী",
+     "source": "https://as.wikipedia.org/wiki/মাজুলী",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Majuli'"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "মাজুলী জিলা",
+     "source": "https://as.wikipedia.org/wiki/মাজুলী_জিলা",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Majuli district'"
+    }
+   ]
+  },
+  {
+   "name": "Lakhimpur district / North Lakhimpur",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "লখিমপুৰ জিলা",
+     "source": "https://as.wikipedia.org/wiki/লখিমপুৰ_জিলা",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Lakhimpur district'"
+    },
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "উত্তৰ লখিমপুৰ",
+     "source": "https://as.wikipedia.org/wiki/উত্তৰ_লখিমপুৰ",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'North Lakhimpur'"
+    }
+   ]
+  },
+  {
+   "name": "Srimanta Sankardev Kalakshetra",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "শ্ৰীমন্ত শংকৰদেৱ কলাক্ষেত্ৰ",
+     "source": "https://as.wikipedia.org/wiki/শ্ৰীমন্ত_শংকৰদেৱ_কলাক্ষেত্ৰ",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Srimanta Sankardev Kalakshetra'"
+    }
+   ]
+  },
+  {
+   "name": "Northeast India",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "উত্তৰ-পূব ভাৰত",
+     "source": "https://as.wikipedia.org/wiki/উত্তৰ-পূব_ভাৰত",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Northeast India'"
+    }
+   ]
+  },
+  {
+   "name": "khol",
+   "forms": [
+    {
+     "script": "Bengali–Assamese (Assamese)",
+     "text": "খোল",
+     "source": "https://as.wikipedia.org/wiki/খোল",
+     "check": true,
+     "status": "to be checked by a speaker",
+     "note": "Title of the Assamese Wikipedia article linked from English Wikipedia 'Khol'"
+    }
+   ]
+  }
+ ],
+ "not_found": [
+  "bena (no Wikipedia article; no native-script form found)",
+  "Mul / mool, Dowari / doari, Pails (no native-script forms found)",
+  "Ahu paddy (no article found)"
+ ]
+}
