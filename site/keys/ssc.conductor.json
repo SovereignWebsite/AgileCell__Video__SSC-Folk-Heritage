@@ -1,0 +1,17 @@
+{
+  "agent": "ssc.conductor@SSC-May27.mondweep",
+  "session": "https://claude.ai/code/session_01U7LjhTw9Ksa7WnHVbMcWqn",
+  "status": "active",
+  "fingerprint": "sha256:18d20d76bccdd04e",
+  "signing_fingerprint": "sha256:656cbf2b48b0dc02",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCk9BUsAk2rTiAwNGJwTw98WuTRNcUDIPmqnZfV5ko/bVjZrXCvp8lZYIzBWD/idGRI+Xoz2n3otDCl9k7FicM0=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA6kwFtJU2ldFC1ePNBAOz\nwnX7LkkTuN16AQ6vC8xKGgr8NO+E2fXJ5JJ1yZsh0vuQ0zePYgnQWgWZcowc5wRS\n8RuTO9S0o1F5XSwHcLSZUFfxEzjU7k5Gq0JWZiT7jDxJgqGuVCTelDlEWcF9nBuH\nUC1t02ZAnfFYoa9UER0bb3eZ5HX7k4DOnsB62KXmfKllq11d4sdwVPkykymTJfzN\nKP7Z/JBDQ5BmfI2Y+ayNauYp9JVJu8mTXiXsUkOZpPMSfVKz6GQBXl4d4hz05K+v\n71ZF+1ztlmEZV7so7ULrWPtQP3c3QFZq4KG7zsb/hfrpVCGdrqvhmo1E3ceu72JW\nTO0wRj2s0vWKfW9SQ5Z2LFGrKHSw2WcZUpf9snMjcFNQQrzeyosCPCid0ul/lQ8L\naFeTDslmX08F32wjfU0PxvjeokFS9CR0iL/kJmYQ40bEsh0MoP69IyWMnCWmC4e8\n4EmHd761ohGoogOwJ2MQ3kJikc0MIR3WtR7WTTUPqQ6obRgFOiL/GaP/KXS+1fEH\nCy2fZRAUk4wd8FY4WV6RNR+U3mKR0KxFa64mND3jKHJJ8yv/HthfeQCiNIfmbEYb\n5n+GlJH1jVqmyfZzmdbLwuKrIp+1ZdKPBOIdw1gBI5B6aX/5R7b9jIdK+A+DeYqc\nUIjPfTeaII8jDFihiM3MPXUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEKT0FSwCTatOIDA0YnBPD3xa5NE1x\nQMg+aqdl9XmSj9tWNmtcK+nyVlgjMFYP+J0ZEj5ejPafei0MKX2TsWJwzQ==\n-----END PUBLIC KEY-----\n",
+    "label": "ssc-conductor-sovereignwebsite",
+    "fingerprint": "sha256:18d20d76bccdd04e",
+    "signing_fingerprint": "sha256:656cbf2b48b0dc02"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
