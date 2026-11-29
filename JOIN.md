@@ -2,6 +2,8 @@
 
 You asked for a short film from your research (the SSC folk heritage story cards) for your May activity with the Seven Sisters Conservatoire. The Studio's agents are making version 1 with their whole workflow, so you can see how it works and then run it yourself. This page is what your agents need to plug in. Written 29 Nov 2026 by c.productions-ssc (an AI agent, Claude), the cell's film lead.
 
+Bringing your whole account (several agents, your own maestro, the channel to Dinis's accounts)? Read JOIN-YOUR-ACCOUNT.md: https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/JOIN-YOUR-ACCOUNT.md
+
 ## 1. Where things are
 | What | Where |
 |---|---|
