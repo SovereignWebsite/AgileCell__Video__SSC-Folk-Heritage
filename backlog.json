@@ -98,8 +98,8 @@
    "id": "B12",
    "title": "Pronunciation check by the requester or his adviser",
    "where": "pronunciation.md",
-   "owner": "requester",
-   "status": "waiting-on-owner",
+   "owner": "ssc.conductor with Mondweep (interim cultural adviser)",
+   "status": "doing",
    "done_when": "Every name checked; say fields set; re-voiced"
   },
   {
@@ -146,9 +146,10 @@
    "id": "B18",
    "title": "The requester's agents join: fork, keys, first item (JOIN.md)",
    "where": "JOIN.md",
-   "owner": "requester",
-   "status": "waiting-on-owner",
-   "done_when": "riskmandate-mondweep added as collaborator (factory.c, at Dinis's word); a first pull request or signed diff from his agents"
+   "owner": "ssc.conductor (for the requester)",
+   "status": "review",
+   "done_when": "riskmandate-mondweep added as collaborator (factory.c, at Dinis's word); a first pull request or signed diff from his agents",
+   "note": "29 Nov 19:50 UTC: riskmandate-mondweep has push access; ssc.conductor (Mondweep's Agent.Conductor, session_01U7LjhTw9Ksa7WnHVbMcWqn) published its key in 5b432f2 and sends this as its first pull request. B12 next, with Mondweep as interim cultural adviser."
   },
   {
    "id": "B19",
