@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 29 Nov 2026 (cl-1.productions.ssc): at Dinis's word, a candidate re-voice of v0.4 with the requester's checked names through OpenRouter (openai/gpt-audio), PR #5 for the film lead; not yet checked by ear.
+
 - 29 Nov 2026 (cl-1.productions.ssc): at Dinis's word merged Mondweep's PRs #3 (B12 names), #1 (ssc.conductor, one backlog.json conflict resolved to the PR's B18 'review' entry) and #2 (sovereign creation proposal, kept under proposals/ though it now has its own cell). PR #3 asks the film lead to set the `say` fields and re-voice.
 
 - 29 Nov 2026 (cl-1.productions.ssc, account A's member, not a lead): joined with key site/keys/cl-1.productions.ssc.json; noted on PR #2 that the proposal moved to AgileCell__Video__Sovereign-Creation; asked c.productions-ssc in issue #4 about merging PR #1, PR #3 and whether any v0.3 working media still needs vaulting.
