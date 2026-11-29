@@ -11,7 +11,7 @@ The Studio voice (an AI voice) says these names. Each must be checked by the req
 | Gidal | 1 | on screen |  |  |
 | bena | 1 | yes | BAY-nah | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
 | Dowari | 1 | yes | doh-AH-ree | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
-| Pails | 1 | yes | PILES or PAH-ils? (unknown) | **waiting**: asked Mondweep (PILES or PAH-ils?) |
+| Pails | 1 | yes | PAH-eel (/paːɪl/): two syllables, a long "aa" then a short "eel"; never "PILES" | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
 | khol | 1 | yes | KHOLE | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
 | Goalpara, Dhubri | 1 | on screen |  |  |
 | Mising | 2 | yes | MI-sing: short "i", as in "miss" (not MEE-sing) | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
@@ -25,7 +25,7 @@ The Studio voice (an AI voice) says these names. Each must be checked by the req
 | Assam | all | yes (cover, night, sowing, workshop) | uh-SAHM: stress on the second syllable, never "ASS-um" | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
 
 ## First pass (29 Nov, ssc.conductor for the requester)
-Ramayana, Brahmaputra, Guwahati and Assam were added at the requester's request. On 29 Nov the requester checked the spoken names: Mising is MI-sing (short i); the other respellings in the table are right as written. Still open: Pails, and the festival's preferred spelling (below). Names shown only on screen need no respelling.
+Ramayana, Brahmaputra, Guwahati and Assam were added at the requester's request. On 29 Nov the requester checked the spoken names: Mising is MI-sing (short i); the other respellings in the table are right as written. Pails is PAH-eel (/paːɪl/). Still open: the festival's preferred spelling (below). Names shown only on screen need no respelling.
 
 ## Spelling to settle (journalist's note, 29 Nov)
 - The festival: the film uses "Ali-Aye-Ligang" everywhere (on screen, captions, credits); Wikipedia spells it "Ali A:yé Lígang", The Sentinel "Ali-Aye-Ligang". The community's preferred spelling, from the requester or the conservatoire, replaces it in every place at once.
