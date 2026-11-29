@@ -52,7 +52,7 @@ const making = {
   ],
   timeline_studio: D.timeline_studio.map((r) => ({ t: r.t, who: who(r.who), what: r.what, url: commitUrl(studioLog, STUDIO, r.what) })),
   timeline_cell: D.timeline_cell.map((r) => ({ t: r.t, who: who(r.who), what: r.what, url: commitUrl(cellLog, REPO, r.what) })),
-  voice_line: `The real voice lines of v0.3, drawn from their sound files: ${D.voice.format}, ${D.voice.lead_s} s before each line and ${D.voice.tail_s} s after.`,
+  voice_line: `The real voice lines of v0.4, drawn from their sound files: ${D.voice.format}, ${D.voice.lead_s} s before each line and ${D.voice.tail_s} s after.`,
   voice_src: { url: blob('film2/data.js'), label: 'film2/data.js' },
   waves: D.waves.map((w) => ({ scene: w.scene, seconds: w.seconds, words: w.words, text: w.text, env: down(w.env) })),
   // The transcript is the film's own captions file, so it matches the cut that plays.
@@ -94,7 +94,7 @@ const FAMILY = `<details class="family-credit">
   </ul>
 </details>`;
 const CORRECTIONS = `<footer>
-<p class="corrections"><span class="corrections-mark" aria-hidden="true"></span>If you are from the Koch-Rajbongshi or Mising communities and something here is wrong, please <a href="${ISSUES}">tell us</a>. Corrections from the communities come first.</p>
+<p class="corrections"><span class="corrections-mark" aria-hidden="true"></span>If you are from the Koch-Rajbongshi or Mising communities and something here is wrong, please <a href="${ISSUES}">tell us on GitHub</a>, or without an account through the conservatoire's public <a href="https://sevensistersconservatoire.org/get-involved/">get-involved form</a> (read 29 November 2026). Corrections from the communities come first.</p>
 </footer>`;
 function shell({ id, path, title, desc, body, scripts = [] }) {
   const full = id === 'home' ? 'One string, many fields: two folk traditions of Assam' : `${title}: One string, many fields`;

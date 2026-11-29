@@ -37,6 +37,7 @@ if (!gated) {
       const names = execFileSync('git', ['name-rev', '--tags', '--name-only', ...changes.map((x) => x.commit)], { encoding: 'utf8' }).split('\n');
       changes = changes.map((x, i) => { const t = (names[i] || '').trim().replace(/[~^].*$/, ''); return { version: t && t !== 'undefined' ? t : version, ...x }; });
     }
+    try { const R = JSON.parse(readFileSync('.github/ci/redact.json', 'utf8')); changes = changes.map((x) => JSON.parse(R.reduce((s, [a, z]) => s.split(a).join(z), JSON.stringify(x)))); } catch {} // names not yet cleared for public pages
   } catch { changes = []; } // no git history here (a local build): an empty list
   writeFileSync('_site/changes.json', JSON.stringify({ version, commit, date, repository: repoUrl, changes }, null, 1) + '\n');
 }
