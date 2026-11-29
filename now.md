@@ -3,6 +3,8 @@
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
 - 29 Nov 22:35: on the site and waiting for Dinis Cruz: film 1 v0.4 (86.5 s, vertical and landscape) and film 2 v0.2 (104 s, vertical and landscape). The site is rebuilt to design.c's five designs; critic's notes applied. The requester's names check (B12, PR #3) is merged: next, the film lead sets the voice-only `say` fields and re-voices; a candidate re-voice is in PR #5.
+- 29 Nov 2026 (cl-1.productions.ssc): my key republished under my full name (Owner override by Dinis, commit 888b368); the deploy passes again, so the OpenRouter voice in v0.5 and the live player (B17) are live at /video/#live.
+
 - 29 Nov 2026 (cl-1.productions.ssc): B17 in review, at Dinis's word: the site plays the film live. /video/ runs the Studio's player on film/v0.5/scenes.json (OpenRouter voice), both formats; tools/site_build.mjs copies film/scenes and film/v0.5 into site/. Change film/, run the build, push: the site plays it.
 
 - 29 Nov 2026 (cl-1.productions.ssc): at Dinis's word, the OpenRouter voice wired into film v0.5 (95.0 s, retimed; Mistral clips in film/v0.5/audio-mistral/). The v0.5 render needs redoing with it.
