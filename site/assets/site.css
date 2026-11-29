@@ -119,7 +119,7 @@ img, video, svg { max-width: 100%; }
   .site-nav a { padding: 0 .55rem; }
   .brand-text { font-size: 1rem; }
 }
-@media (max-width: 420px) { .brand { gap: .5rem; } .brand-mark { width: 1.3rem; } .brand-text { font-size: .95rem; } .design-switch summary { padding: 0 .6rem; } .family-credit summary { font-size: 0; gap: 0; padding: 0 .25rem; justify-content: center; } .family-credit summary::before { content: "More"; font-size: 1rem; } .family-credit summary::after { display: none; } .ds-k { display: none; } }
+@media (max-width: 420px) { .brand { gap: .5rem; } .brand-mark { width: 1.3rem; } .brand-text { font-size: .95rem; } .design-switch summary { padding: 0 .6rem; } .family-credit summary { font-size: 0; gap: 0; padding: 0 .25rem; justify-content: center; } .family-credit summary::before { content: "More"; font-size: 1rem; } .family-credit summary::after { display: none; } .brand { flex: 1 1 0; min-width: 0; } .brand-text { line-height: 1.15; } .design-switch summary { gap: .35rem; } }
 
 /* ---------- bands and columns ---------- */
 .band { padding: clamp(2.5rem, 6vw, 5rem) 0; position: relative; }
@@ -165,7 +165,7 @@ html[data-design="dawn"] .hero h1 { font-style: italic; }
 html[data-design="dawn"] .band-label { font-size: 1.15rem; letter-spacing: .1em; }
 
 /* Scripts: a strong grid with heavy rules. */
-html[data-design="scripts"] main > .band + .band, html[data-design="scripts"] .stage > .band + .band, html[data-design="scripts"] .stage + .band { border-top: 3px solid var(--rule); }
+html[data-design="scripts"] main > .band + .band, html[data-design="scripts"] .stage > .band + .band, html[data-design="scripts"] .stage + .band { border-top: 1px solid var(--rule); }
 html[data-design="scripts"] .hero h1 { font-size: clamp(3rem, 11vw, 8rem); line-height: .95; }
 
 /* ---------- films ---------- */
@@ -207,7 +207,7 @@ html[data-design="scripts"] .traditions { gap: 0; grid-template-columns: repeat(
 html[data-design="scripts"] .tradition { background: transparent; border-top: 0; border-radius: 0; padding: 2rem 2rem 2rem 0; }
 html[data-design="scripts"] .tradition + .tradition { border-left: 1px solid var(--line); padding-left: 2rem; }
 @media (max-width: 960px) { html[data-design="scripts"] .tradition + .tradition { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; } }
-html[data-design="scripts"] .trad-native .native-text { font-size: clamp(3rem, 12vw, 9rem); line-height: 1.1; }
+
 
 /* ---------- native script and its check mark ---------- */
 .native { display: inline; }
@@ -381,7 +381,7 @@ html:is([data-design="river"], [data-design="scripts"], [data-design="atlas"]) :
 .name-srcs, .name-meaning, .name-note { display: block; color: var(--muted); font-size: 1rem; margin-top: .35rem; }
 html[data-design="scripts"] .name-grid { gap: 0; grid-template-columns: minmax(0, 1fr); border-top: 3px solid var(--rule); }
 html[data-design="scripts"] .name-card { background: transparent; border-radius: 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 2rem; align-items: center; padding: 2rem 0; }
-html[data-design="scripts"] .name-forms .native--big .native-text { font-size: clamp(3rem, 12vw, 9rem); line-height: 1.15; }
+
 @media (max-width: 760px) { html[data-design="scripts"] .name-card { grid-template-columns: minmax(0, 1fr); gap: .5rem; } }
 html[data-design="dawn"] .name-card, html[data-design="dawn"] .lang-table tr { background: transparent; border: 1px solid var(--line); }
 .quote-list { padding-left: 1.2rem; }
@@ -460,5 +460,19 @@ main > footer { width: min(100% - 2rem, var(--wide)); margin: 0 auto; padding: 2
 .graph { overflow: hidden; }
 .lang-table a, .src-list a, .conn a { overflow-wrap: break-word; word-break: normal; }
 .lang-table td[data-label="Source"] { min-width: 8.5rem; }
-@media (max-width: 599px) { .graph .is-near:not(.is-key) .label, .graph .node:hover:not(.is-selected):not(.is-key) .label { display: none; } }
 html[data-design="river"] main > .band:nth-child(even) :is(.card, .tradition, .mini-map, .graph-list > li, .name-card, .map-canvas, .map-panel, .fig), html[data-design="river"] .stage > .band:nth-child(odd) :is(.card, .mini-map) { background: var(--bg); }
+
+/* Scripts: each form in its own script on its own line, at clamp(2rem, 8vw, 4rem), its check mark under it (design.c). */
+html[data-design="scripts"] :is(.page-languages, .page-home) .native { display: block; margin: 0 0 1rem; }
+html[data-design="scripts"] :is(.page-languages, .page-home) .native .native-text { display: block; font-size: clamp(2rem, 8vw, 4rem); line-height: 1.2; }
+html[data-design="scripts"] :is(.page-languages, .page-home) .native .check { margin-top: .35rem; }
+/* The data map on phones: the text list comes first; the diagram opens on request, at a readable size, and pans. */
+.map-show { margin-bottom: 1rem; }
+@media (max-width: 699px) {
+  .map-band.is-collapsed .map-body, .map-band.is-collapsed .map-panel { display: none; }
+  .map-band.is-collapsed { padding-bottom: 0; }
+  .map-canvas.is-panning { overflow-x: auto; }
+  .map-canvas.is-panning .graph { width: auto; max-width: none; }
+}
+.graph .node-orggroup .label { font-weight: 600; }
+html[data-design="scripts"] .lang-table td[data-label="In its own script"] { width: 38%; }

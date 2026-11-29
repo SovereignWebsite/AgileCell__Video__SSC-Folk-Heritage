@@ -69,21 +69,40 @@ function layout(nodes, edges, W, H, boxW) {
 const KEY = new Set(['tradition', 'community', 'language']);
 const SHAPE = Object.fromEntries(R.CLASSES.map((c) => [c.id, c.shape]));
 
-function drawSvg(g, { W, H, showSources, interactive, labels }) {
-  const nodes = g.nodes.filter((d) => showSources || d.type !== 'source');
-  const ids = new Set(nodes.map((d) => d.id));
-  const edges = g.edges.filter((e) => ids.has(e.from) && ids.has(e.to));
-  const showsLabel = (d) => { const c = R.classOf(d.type); return labels === 'all' || (labels === 'key' && KEY.has(c)) || (labels === 'core' && (c === 'tradition' || c === 'community')); };
+// Organisations and media fold into one point until it is chosen (design.c: keep the diagram about the traditions).
+const GROUPED = new Set(['organisation', 'media']);
+const GROUP_ID = '__orgs';
+function view(g, { showSources, expanded }) {
+  let nodes = g.nodes.filter((d) => showSources || d.type !== 'source');
+  const members = nodes.filter((d) => GROUPED.has(d.type));
+  const map = {};
+  if (!expanded && members.length) {
+    for (const m of members) map[m.id] = GROUP_ID;
+    nodes = nodes.filter((d) => !GROUPED.has(d.type)).concat([{ id: GROUP_ID, type: 'organisations', label: `Organisations (${members.length})` }]);
+  }
+  const ids = new Set(nodes.map((d) => d.id)); const seen = new Set(); const edges = [];
+  for (const e of g.edges) {
+    const from = map[e.from] || e.from, to = map[e.to] || e.to;
+    if (from === to || !ids.has(from) || !ids.has(to)) continue;
+    const k = from + '|' + to; if (seen.has(k)) continue; seen.add(k); edges.push({ ...e, from, to });
+  }
+  return { nodes, edges, members };
+}
+const LABELLED = new Set(['tradition', 'community', 'language', 'place']);
+function drawSvg(g, { W, H, showSources, interactive, labels, expanded = false }) {
+  const { nodes, edges } = view(g, { showSources, expanded });
+  const deg = {}; for (const e of edges) { deg[e.from] = (deg[e.from] || 0) + 1; deg[e.to] = (deg[e.to] || 0) + 1; }
+  const showsLabel = (d) => { const c = R.classOf(d.type); return d.id === GROUP_ID || (labels === 'default' && LABELLED.has(c)) || (labels === 'core' && (c === 'tradition' || c === 'community')); };
   const boxW = nodes.map((d) => 28 + (showsLabel(d) ? 6 + R.shortLabel(d.label).length * 8.6 : 0));
   const pos = layout(nodes, edges, W, H, boxW); const at = Object.fromEntries(nodes.map((d, i) => [d.id, pos[i]]));
   const lines = edges.map((e) => `<line class="edge" data-a="${R.esc(e.from)}" data-b="${R.esc(e.to)}" x1="${at[e.from].x.toFixed(1)}" y1="${at[e.from].y.toFixed(1)}" x2="${at[e.to].x.toFixed(1)}" y2="${at[e.to].y.toFixed(1)}"/>`).join('');
   const order = [...nodes].sort((a, b) => ORDER.indexOf(R.classOf(a.type)) - ORDER.indexOf(R.classOf(b.type)) || a.label.localeCompare(b.label));
   const items = order.map((d) => {
-    const c = R.classOf(d.type), p = at[d.id], r = KEY.has(c) ? 11 : c === 'source' ? 6 : 8;
-    const conn = g.links[d.id].length;
+    const c = R.classOf(d.type), p = at[d.id], r = KEY.has(c) || d.id === GROUP_ID ? 11 : c === 'source' ? 6 : 8;
+    const conn = deg[d.id] || 0;
     const show = showsLabel(d);
-    const a11y = interactive ? ` tabindex="0" role="button" aria-pressed="false" aria-label="${R.esc(R.shortLabel(d.label))}, ${R.esc(d.type)}, ${conn} connection${conn === 1 ? '' : 's'}"` : '';
-    return `<g class="node node-${c}${show ? ' show-label' : ''}${KEY.has(c) ? ' is-key' : ''}" data-id="${R.esc(d.id)}" transform="translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})"${a11y}>${interactive ? '<circle class="hit" r="22"/>' : ''}${R.shapePath(SHAPE[c], r, `shape n-${c}`)}<text class="label" x="${r + 6}" y="5">${R.esc(R.shortLabel(d.label))}</text></g>`;
+    const a11y = interactive ? ` tabindex="0" role="button" aria-pressed="false" aria-label="${d.id === GROUP_ID ? `${R.esc(d.label)}: choose to show each one` : `${R.esc(R.shortLabel(d.label))}, ${R.esc(d.type)}, ${conn} connection${conn === 1 ? '' : 's'}`}"` : '';
+    return `<g class="node node-${c}${d.id === GROUP_ID ? ' node-orggroup' : ''}${show ? ' show-label' : ''}${KEY.has(c) ? ' is-key' : ''}" data-id="${R.esc(d.id)}" transform="translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})"${a11y}>${interactive ? '<circle class="hit" r="22"/>' : ''}${R.shapePath(SHAPE[c], r, `shape n-${c}`)}<text class="label" x="${r + 6}" y="5">${R.esc(d.id === GROUP_ID ? d.label : R.shortLabel(d.label))}</text></g>`;
   }).join('');
   return `<svg class="graph" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"${interactive ? ' role="group" aria-label="Data map: use Tab to move between points, Enter to choose one"' : ` role="img" aria-label="A small view of the data map: ${nodes.length} points and ${edges.length} connections. The data map page has the full, accessible version."`}><g class="edges">${lines}</g><g class="nodes">${items}</g></svg>`;
 }
@@ -91,38 +110,62 @@ function drawSvg(g, { W, H, showSources, interactive, labels }) {
 // ---------- the data map page ----------
 const mapEl = document.querySelector('[data-map]');
 if (mapEl) {
+  const band = mapEl.closest('.map-band');
   const panel = document.querySelector('[data-map-panel]');
   const tools = document.querySelector('[data-map-tools]');
   const toggle = document.querySelector('[data-show-sources]');
-  let g = null, selected = null, lastW = 0;
+  const showBtn = document.querySelector('[data-map-show]');
+  const phone = matchMedia('(max-width: 699px)');
+  const EMPTY = '<p class="panel-empty">Choose a point on the diagram, or use Tab to move between points and Enter to choose one.</p>';
+  let g = null, selected = null, expanded = false, lastW = 0, open = !phone.matches;
+  const groupPanel = () => {
+    const members = g.nodes.filter((d) => d.type === 'organisation' || d.type === 'media').sort((a, b) => a.label.localeCompare(b.label));
+    return `<div class="node-detail"><p class="node-type"><span class="sw sw-org" aria-hidden="true"></span>group</p><h3 class="node-title">Organisations (${members.length})</h3><p class="node-note">The conservatoire, its partners and supporters, the institutions it names, and the media that covered the 2026 workshop. They are now shown on the diagram; choose one for its connections and sources.</p><ul class="conn">${members.map((m) => `<li><button type="button" class="node-link" data-node="${R.esc(m.id)}">${R.esc(R.shortLabel(m.label))}</button> <span class="via">${R.esc(m.type)}</span></li>`).join('')}</ul></div>`;
+  };
   const select = (id, focus = false) => {
-    selected = id;
-    const svg = mapEl.querySelector('svg');
-    if (svg) {
-      svg.classList.toggle('has-selection', !!id);
-      const near = new Set(id ? g.links[id].map((l) => l.other) : []);
-      for (const n of svg.querySelectorAll('.node')) { const on = n.dataset.id === id; n.classList.toggle('is-selected', on); n.classList.toggle('is-near', near.has(n.dataset.id)); n.setAttribute('aria-pressed', String(on)); }
-      for (const e of svg.querySelectorAll('.edge')) e.classList.toggle('is-on', !!id && (e.dataset.a === id || e.dataset.b === id));
-      if (focus) svg.querySelector(`.node[data-id="${CSS.escape(id)}"]`)?.focus();
-    }
-    panel.innerHTML = id ? R.nodeDetail(g, id, { buttons: true }) : '<p class="panel-empty">Choose a point on the diagram, or use Tab to move between points and Enter to choose one.</p>';
+    if (id === GROUP_ID) { if (!expanded) { expanded = true; draw(); } selected = null; mark(null); panel.innerHTML = groupPanel(); return; }
+    selected = id; mark(id, focus);
+    panel.innerHTML = id ? R.nodeDetail(g, id, { buttons: true }) : EMPTY;
   };
-  const draw = () => {
-    const W = Math.round(mapEl.clientWidth); if (!W) return; lastW = W;
-    const H = Math.round(W < 600 ? W * 1.5 : Math.max(W * 0.95, 760));
-    mapEl.innerHTML = drawSvg(g, { W, H, showSources: toggle.checked, interactive: true, labels: W >= 760 ? 'all' : 'key' });
-    if (selected) select(selected);
+  const mark = (id, focus) => {
+    const svg = mapEl.querySelector('svg'); if (!svg) return;
+    svg.classList.toggle('has-selection', !!id);
+    const near = new Set(id ? g.links[id].map((l) => (expanded || !['organisation', 'media'].includes(g.byId[l.other].type) ? l.other : GROUP_ID)) : []);
+    for (const n of svg.querySelectorAll('.node')) { const on = n.dataset.id === id; n.classList.toggle('is-selected', on); n.classList.toggle('is-near', near.has(n.dataset.id)); n.setAttribute('aria-pressed', String(on)); }
+    for (const e of svg.querySelectorAll('.edge')) e.classList.toggle('is-on', !!id && (e.dataset.a === id || e.dataset.b === id));
+    if (focus && id) svg.querySelector(`.node[data-id="${CSS.escape(id)}"]`)?.focus();
   };
+  function draw() {
+    if (!g || !open) return;
+    const avail = Math.round(mapEl.clientWidth); if (!avail) return; lastW = avail;
+    // On a phone the diagram keeps a readable size and pans sideways, instead of shrinking into the screen.
+    const W = phone.matches ? 760 : avail;
+    mapEl.classList.toggle('is-panning', phone.matches);
+    const H = Math.round(Math.max(W * (phone.matches ? 1.1 : 0.95), 640));
+    mapEl.innerHTML = drawSvg(g, { W, H, showSources: toggle.checked, interactive: true, labels: 'default', expanded });
+    if (selected && mapEl.querySelector(`.node[data-id="${CSS.escape(selected)}"]`)) mark(selected);
+  }
+  const setOpen = (v) => { open = v; band.classList.toggle('is-collapsed', !v); showBtn.setAttribute('aria-expanded', String(v)); showBtn.textContent = v ? 'Hide the diagram' : 'Show the diagram'; if (v) draw(); };
   load('graph').then((G) => {
     if (!G) return;
-    g = R.prepareGraph(G); tools.hidden = false; draw();
-    mapEl.addEventListener('click', (e) => { const n = e.target.closest('.node'); if (n) select(n.dataset.id); });
-    mapEl.addEventListener('keydown', (e) => { const n = e.target.closest('.node'); if (n && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); select(n.dataset.id); } });
-    panel.addEventListener('click', (e) => { const b = e.target.closest('[data-node]'); if (b) { const id = b.dataset.node; if (g.byId[id]?.type === 'source' && !toggle.checked) { toggle.checked = true; draw(); } select(id, true); } });
+    g = R.prepareGraph(G); tools.hidden = false;
+    if (phone.matches) { showBtn.hidden = false; setOpen(false); } else draw();
+    showBtn.addEventListener('click', () => setOpen(!open));
+    mapEl.addEventListener('click', (e) => { const n = e.target.closest('.node'); if (n) select(n.dataset.id, n.dataset.id === GROUP_ID); });
+    mapEl.addEventListener('keydown', (e) => { const n = e.target.closest('.node'); if (n && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); select(n.dataset.id, true); } });
+    panel.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-node]'); if (!b) return;
+      const id = b.dataset.node; const t = g.byId[id]?.type;
+      if (t === 'source' && !toggle.checked) { toggle.checked = true; draw(); }
+      if ((t === 'organisation' || t === 'media') && !expanded) { expanded = true; draw(); }
+      if (!open) setOpen(true);
+      select(id, true);
+    });
     toggle.addEventListener('change', () => { if (!toggle.checked && g.byId[selected]?.type === 'source') selected = null; draw(); });
-    document.querySelector('[data-map-reset]').addEventListener('click', () => select(null));
-    let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { if (Math.abs(mapEl.clientWidth - lastW) > 40) draw(); }, 200); });
-    document.addEventListener('designchange', () => setTimeout(() => { if (Math.abs(mapEl.clientWidth - lastW) > 40) draw(); }, 50));
+    document.querySelector('[data-map-reset]').addEventListener('click', () => { selected = null; const was = expanded; expanded = false; if (was) draw(); select(null); });
+    phone.addEventListener('change', () => { showBtn.hidden = !phone.matches; setOpen(!phone.matches); });
+    let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { if (!phone.matches && Math.abs(mapEl.clientWidth - lastW) > 40) draw(); }, 200); });
+    document.addEventListener('designchange', () => setTimeout(() => { if (!phone.matches && Math.abs(mapEl.clientWidth - lastW) > 40) draw(); }, 50));
   });
 }
 

@@ -138,7 +138,7 @@ ${scripts.map((s) => `<script type="module" src="${s}"></script>`).join('\n')}
   </nav>
   <div class="design-switch" data-design-switch hidden>
     <details>
-      <summary><span class="ds-k">Design</span> <span class="ds-v" data-design-name>Night</span></summary>
+      <summary><span class="ds-k">Design<span class="visually-hidden">:</span></span> <span class="ds-v" data-design-name>Night</span></summary>
       <fieldset class="ds-panel">
         <legend>Design</legend>
 ${DESIGNS.map(([v, n, idea]) => `        <label class="ds-opt"><input type="radio" name="design" value="${v}"${v === 'night' ? ' checked' : ''}><span class="ds-name">${n}</span><span class="ds-idea">${idea}</span></label>`).join('\n')}
@@ -405,12 +405,15 @@ const mapPage = shell({
   <h2 id="map-h" class="visually-hidden">The diagram</h2>
   <div class="map-layout">
     <div class="map-wrap">
+      <button type="button" class="button button--quiet map-show" data-map-show aria-expanded="false" aria-controls="map-body" hidden>Show the diagram</button>
+      <div id="map-body" class="map-body">
       <div class="map-tools" data-map-tools hidden>
         <label class="toggle"><input type="checkbox" data-show-sources> Show the sources as points</label>
         <button type="button" class="button button--quiet" data-map-reset>Clear the choice</button>
       </div>
       <div class="map-canvas" data-map><p class="mini-fallback">The diagram needs JavaScript; the full text version below holds the same data.</p></div>
       ${R.renderLegend()}
+      </div>
     </div>
     <div class="map-panel" role="region" aria-label="Chosen point">
       <div data-map-panel aria-live="polite">
