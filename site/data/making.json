@@ -1,0 +1,1031 @@
+{
+ "about": "Derived from film2/data.js (the real project data) by tools/site_build.mjs; each figure links to its source file or commit.",
+ "workflow": [
+  {
+   "title": "The ask",
+   "text": "It began with a request: research for the Seven Sisters Conservatoire from the requester, and Dinis Cruz's word to make a film from it here, with the whole workflow. The brief sets the point, the audience, the rules and the length.",
+   "figures": [
+    {
+     "n": "1",
+     "label": "brief",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/brief.md"
+    },
+    {
+     "n": "1",
+     "label": "treatment",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/treatment.md"
+    }
+   ]
+  },
+  {
+   "title": "The cell",
+   "text": "An Agile Cell is a small team of agents with one person thinking across it. Each agent keeps to its lane; the film lead calls on sub-agents for the scenes, the critique and the synthetic viewers.",
+   "figures": [
+    {
+     "n": "7",
+     "label": "agents",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film2/data.js"
+    },
+    {
+     "n": "7",
+     "label": "sub-agents",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film2/data.js"
+    }
+   ],
+   "list": [
+    {
+     "name": "c.maestro",
+     "what": "big picture: signs off the brief, the words and each version"
+    },
+    {
+     "name": "conductor.c",
+     "what": "roster and claims: who works where"
+    },
+    {
+     "name": "factory.c",
+     "what": "infrastructure: made the cell's repository and website"
+    },
+    {
+     "name": "design.c",
+     "what": "design: palette, type, a pass on every round"
+    },
+    {
+     "name": "journalist@newsroom",
+     "what": "words: tone, clarity, respect"
+    },
+    {
+     "name": "c.productions",
+     "what": "the studio's player and pipeline"
+    },
+    {
+     "name": "c.productions-ssc",
+     "what": "film lead: runs the sprint, writes the brief, joins the scenes"
+    }
+   ]
+  },
+  {
+   "title": "Three repositories",
+   "text": "The factory made the cell's repository and website, the studio holds the player and tools, and the cell keeps every version.",
+   "figures": [
+    {
+     "n": "3",
+     "label": "repositories",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film2/data.js"
+    }
+   ],
+   "list": [
+    {
+     "name": "SovereignWebsite__IaC",
+     "what": "the factory: creates cells, their repositories and websites",
+     "url": "https://github.com/SovereignWebsite/SovereignWebsite__IaC"
+    },
+    {
+     "name": "Site__Agent__Studio",
+     "what": "the studio: the player, the scene lab, the voice and render scripts",
+     "url": "https://github.com/SovereignWebsite/Site__Agent__Studio"
+    },
+    {
+     "name": "AgileCell__Video__SSC-Folk-Heritage",
+     "what": "the cell: brief, backlog, board, versions, website",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage"
+    }
+   ]
+  },
+  {
+   "title": "The rules",
+   "text": "Every fact came from a public source. The sacred card was left out, card 2 keeps to the songs and the sowing festival, and every mention of the workshop says subject to suitable sponsorship.",
+   "figures": [
+    {
+     "n": "0",
+     "label": "sacred material",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/brief.md"
+    }
+   ]
+  },
+  {
+   "title": "The pictures",
+   "text": "Three scene-builder agents drew every frame in code: no photographs, no people. Only light, line, land and water; performers are lights.",
+   "figures": [
+    {
+     "n": "3",
+     "label": "scenes drawn in code",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/v0.3/scenes.json"
+    },
+    {
+     "n": "0",
+     "label": "photographs",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/brief.md"
+    }
+   ]
+  },
+  {
+   "title": "The sound",
+   "text": "The voice is made by AI, and says so: Mistral voxtral-mini-tts-3, a stock preset, one pace (atempo 1.25), one loudness (loudnorm I=-18 LUFS), timed to each scene. Music: none, by rule. No machine should imitate songs that belong to living communities.",
+   "figures": [
+    {
+     "n": "-18",
+     "label": "LUFS, every line",
+     "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/work/c.productions-ssc/site/productions/_build/voice.py"
+    },
+    {
+     "n": "0",
+     "label": "music",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/brief.md"
+    }
+   ]
+  },
+  {
+   "title": "The render",
+   "text": "Headless Chromium steps the player frame by frame at 30 fps; ffmpeg joins the frames and the voice (H.264, AAC).",
+   "figures": [
+    {
+     "n": "30",
+     "label": "frames a second",
+     "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/work/c.productions-ssc/site/productions/_build/render.js"
+    }
+   ]
+  },
+  {
+   "title": "The rounds",
+   "text": "Thirty frames per version went to design.c, critic, synthetic viewers, c.maestro, journalist. Three versions in one afternoon, every note answered in the open.",
+   "figures": [
+    {
+     "n": "30",
+     "label": "review frames a version",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/tree/dev/film/v0.3/review-frames"
+    },
+    {
+     "n": "5",
+     "label": "reviewers",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/tree/dev/film/v0.1/reviews"
+    },
+    {
+     "n": "3",
+     "label": "versions",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/tree/dev/film"
+    }
+   ],
+   "list": [
+    {
+     "name": "v0.1, 81.5 s",
+     "what": "first build",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/v0.1/scenes.json"
+    },
+    {
+     "name": "v0.2, 83.4 s",
+     "what": "full bleed, the bridge line, 12 design notes",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/v0.2/scenes.json"
+    },
+    {
+     "name": "v0.3, 83.4 s",
+     "what": "5 design notes, critic's notes; signed off",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/v0.3/scenes.json"
+    }
+   ]
+  },
+  {
+   "title": "The yes",
+   "text": "Nothing is published until the owner approves the exact version. And the cell is made to be forked, so the requester's own agents can take it from here.",
+   "figures": [
+    {
+     "n": "1",
+     "label": "owner's yes per version",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/RELEASES.md"
+    },
+    {
+     "n": "1",
+     "label": "fork guide",
+     "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/FORKING.md"
+    }
+   ]
+  }
+ ],
+ "timeline_studio": [
+  {
+   "t": "16:25",
+   "who": "c.productions-ssc",
+   "what": "keys: c.productions-ssc's public signing key",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/208d8d2342a8643aec2e4036e6fc4392781f5a46"
+  },
+  {
+   "t": "16:26",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage: brief, backlog, board and state for sprint S1",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/9373372a99d4a3ae231e07e4cd3d5f35100ceafa"
+  },
+  {
+   "t": "16:31",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage: treatment v1, v0.1 scene list and voice (87 s), lab entries",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/872206635915fbe72e9ae21fd56b7ecec4f2cbd8"
+  },
+  {
+   "t": "16:31",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage: FORKING.md draft, board and state updated",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/c72d1fa3d0f6522de1235d334bc06a5af1df577f"
+  },
+  {
+   "t": "16:33",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage: treatment v1.1 from the cell's notes; v0.1 re-voiced at 81 s",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/bb25ef7e1dc906b2591d50481106c0b9b1cfe14f"
+  },
+  {
+   "t": "16:34",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage: journalist's notes applied, board columns per the operating model",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/b9673b3de7e0479f01ae0e74bc4a38b1242dd07e"
+  },
+  {
+   "t": "16:35",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage: now.md records the cell repository blocker",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/5c18b6873169162a3c9473200e73b9d445aced5e"
+  },
+  {
+   "t": "16:38",
+   "who": "c.productions-ssc",
+   "what": "lab/ssc-open: cover, workshop, get involved and credits (scene-smith, three rounds; frames checked by the film lead)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/fc8a490d63eab0ecc2cd86cf2c4fed2029878cb8"
+  },
+  {
+   "t": "16:40",
+   "who": "c.productions-ssc",
+   "what": "lab/ssc-fields: Oi Nitom across the fields (scene-smith, six rounds; frames checked by the film lead)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/0c3999b6aaeb4e5e559f780e33559b3922e06be2"
+  },
+  {
+   "t": "16:42",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage v0.1: assembled, built, 30 review frames (480 px)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/e2b227193a4b22386d6c0a89842c67dc52f29597"
+  },
+  {
+   "t": "16:42",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage: JOIN.md, a debrief for the requester to wire up his agents",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/77d1b97aa82429a209d06181e1b06482b3c086f7"
+  },
+  {
+   "t": "17:04",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage: now.md points to the cell repository",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/26abeb79cfd0e153e7fb1993c249f36cf85e046a"
+  },
+  {
+   "t": "17:10",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage v0.2: scene list, full bleed, workshop bridge and page words, re-voiced (83.6 s)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/08055c523b6ff4c819bc3e86f167e97ecdf0affe"
+  },
+  {
+   "t": "17:11",
+   "who": "c.productions-ssc",
+   "what": "lab/ssc-bena: v0.2 fixes (sizes, word timing, troupe framing, amber khol); frames checked by the film lead",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/4814bccf631e870d216ee78985aab4635e905c54"
+  },
+  {
+   "t": "17:14",
+   "who": "c.productions-ssc",
+   "what": "lab/ssc-fields: v0.2 fixes (lower camera, near song threads, readable districts, month after heading); frames checked by the film lead",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/99466c89cbaccfac2d99733c510cdbda609f7282"
+  },
+  {
+   "t": "17:16",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage v0.2: built, 30 review frames",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/5c867ce9acfe26dc3a05794b38ed25868a6ed91a"
+  },
+  {
+   "t": "17:17",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage v0.2: 'part of the music of the North East' (c.maestro), re-voiced (83.4 s)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/9c3ee5ed296b8fcde491260996eb417be73e66b2"
+  },
+  {
+   "t": "17:21",
+   "who": "c.productions-ssc",
+   "what": "lab/ssc-bena: v0.3 round (26 px capitals, 'the Mul: lead singer', pill band kept dark)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/9396014bce9b0850028a2042b0428acd97cf3c56"
+  },
+  {
+   "t": "17:24",
+   "who": "c.productions-ssc",
+   "what": "ssc-folk-heritage v0.3: built, 30 review frames",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/commit/28aaa486d7714816b77623a5430587d10cbf6eec"
+  }
+ ],
+ "timeline_cell": [
+  {
+   "t": "16:30",
+   "who": "agenticcells-site-factory[bot]",
+   "what": "Initial commit",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/fb2505d74f0f8d0fa980880d3d9dce394e548c2d"
+  },
+  {
+   "t": "16:31",
+   "who": "agenticcells-site-factory[bot]",
+   "what": "Seed 33 files from SovereignWebsite__IaC (org-apply)",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/e38c1986254aa09c41d092613e555207ab3570a3"
+  },
+  {
+   "t": "17:02",
+   "who": "c.productions-ssc",
+   "what": "keys: c.productions-ssc's public signing key",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/4114222d07a83adeb58aa6dbb31e8e40f1e4f8f7"
+  },
+  {
+   "t": "17:03",
+   "who": "c.productions-ssc",
+   "what": "Move the cell here: brief, treatment, backlog, board, v0.1 and its scenes; JOIN.md for the requester's agents",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/c47cfee3accca51d628e3952f1d0660333fce5b8"
+  },
+  {
+   "t": "17:05",
+   "who": "c.productions-ssc",
+   "what": "site/join: the JOIN.md debrief as a page, linked from the home and video pages (tools/join_page.py)",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/783cba8c6a753610128131f7be8efc5aeb504340"
+  },
+  {
+   "t": "17:08",
+   "who": "c.productions-ssc",
+   "what": "v0.1 reviews: synthetic viewers; backlog B19 (real recordings), B18 (collaborator asked)",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/297e42b5b70493195ae732192c21527ac8592e99"
+  },
+  {
+   "t": "17:08",
+   "who": "c.productions-ssc",
+   "what": "v0.1 reviews: critic",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/ad0e53cc95b372a1891e69c1b9a5632a4c9af964"
+  },
+  {
+   "t": "17:16",
+   "who": "c.productions-ssc",
+   "what": "v0.2: scene list, voice, review frames and updated scenes; board",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/54124dd528b71f34e1fc56f15332982a02f442c7"
+  },
+  {
+   "t": "17:17",
+   "who": "c.productions-ssc",
+   "what": "v0.2: c.maestro's word change, re-voiced",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/06cd7853f8375332e9c14b9ecda17634c80fc1e9"
+  },
+  {
+   "t": "17:23",
+   "who": "c.productions-ssc",
+   "what": "video page: v0.1 draft playable (1.7 MB, captions track), at Dinis's request",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/850ebe1578f9880a9d7955fba84edfba1a847896"
+  },
+  {
+   "t": "17:24",
+   "who": "c.productions-ssc",
+   "what": "v0.3: scene list, voice, review frames, scenes",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/bebee0a6f7775aa81182c97255c6582e63300138"
+  },
+  {
+   "t": "17:25",
+   "who": "c.productions-ssc",
+   "what": "v0.3 signed off by the cell; board, now, chronicle",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/5289cae33556a2c9a59c18dbfdc52fbd9fcb5f60"
+  },
+  {
+   "t": "17:43",
+   "who": "c.productions-ssc",
+   "what": "video page: v0.3 draft playable (signed off by the cell, waiting for Dinis)",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/ec1df8a7cb6547ab1d89b051a512ec72e90aceeb"
+  },
+  {
+   "t": "17:45",
+   "who": "c.productions-ssc",
+   "what": "now.md: where v0.3's full render is and how to remake it",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commit/a75583691dac7fe4c8cfef9da25ec3bc4d19fcfd"
+  }
+ ],
+ "voice_line": "The real voice lines of v0.3, drawn from their sound files: MP3 96 kbps mono, 0.25 s before each line and 0.7 s after.",
+ "voice_src": {
+  "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film2/data.js",
+  "label": "film2/data.js"
+ },
+ "waves": [
+  {
+   "scene": "cover",
+   "seconds": 6.92,
+   "words": 17,
+   "text": "One string that carries an epic. Love songs sung across the fields. Two folk traditions from Assam.",
+   "env": [
+    0.144,
+    0.739,
+    0.656,
+    0.379,
+    0.115,
+    0.756,
+    0.449,
+    0.522,
+    0.137,
+    0.751,
+    0.597,
+    0.432,
+    0.499,
+    0.131,
+    0.07,
+    0.017,
+    0,
+    0,
+    0,
+    0.001,
+    0.756,
+    0.698,
+    0.046,
+    0.651,
+    0.326,
+    0.119,
+    0.594,
+    0.681,
+    0.472,
+    0.75,
+    0.344,
+    0.254,
+    0.339,
+    0.337,
+    0.07,
+    0.016,
+    0.011,
+    0,
+    0,
+    0,
+    0,
+    0.001,
+    0.523,
+    0.367,
+    0.732,
+    0.739,
+    0.511,
+    0.481,
+    0.258,
+    0.259,
+    0.037,
+    0.006,
+    0,
+    0.008,
+    0.742,
+    0.393,
+    0.293,
+    0.751,
+    0.261,
+    0.026
+   ]
+  },
+  {
+   "scene": "night",
+   "seconds": 9.59,
+   "words": 25,
+   "text": "In western Assam, the Ramayana is not only read. In Kushan Gaan, a folk drama of the Koch-Rajbongshi people, it is sung, danced and acted.",
+   "env": [
+    0.683,
+    0.758,
+    0.414,
+    0.467,
+    0.514,
+    0.605,
+    0.275,
+    0.002,
+    0.344,
+    0.753,
+    0.56,
+    0.618,
+    0.388,
+    0.234,
+    0.587,
+    0.358,
+    0.364,
+    0.624,
+    0.04,
+    0,
+    0,
+    0.186,
+    0.242,
+    0.415,
+    0.484,
+    0.749,
+    0.523,
+    0.1,
+    0,
+    0.603,
+    0.752,
+    0.555,
+    0.584,
+    0.282,
+    0.407,
+    0.225,
+    0.659,
+    0.729,
+    0.486,
+    0.658,
+    0.243,
+    0.344,
+    0.345,
+    0.157,
+    0,
+    0.285,
+    0.36,
+    0.017,
+    0.744,
+    0.311,
+    0,
+    0.026,
+    0.76,
+    0.411,
+    0.012,
+    0.526,
+    0.551,
+    0.647,
+    0.174,
+    0.012
+   ]
+  },
+  {
+   "scene": "string",
+   "seconds": 10.66,
+   "words": 26,
+   "text": "At its centre, the lead singer, the Mul, plays the bena: a small bowed instrument with a single string. With it, the Mul leads the story.",
+   "env": [
+    0.705,
+    0.056,
+    0.725,
+    0.342,
+    0.005,
+    0,
+    0,
+    0.001,
+    0.002,
+    0.666,
+    0.744,
+    0.132,
+    0.764,
+    0.09,
+    0,
+    0,
+    0.032,
+    0.506,
+    0.756,
+    0.09,
+    0.001,
+    0.672,
+    0.538,
+    0.601,
+    0.512,
+    0.051,
+    0,
+    0,
+    0.014,
+    0.384,
+    0.741,
+    0.531,
+    0.753,
+    0.481,
+    0.677,
+    0.304,
+    0.013,
+    0.377,
+    0.328,
+    0.591,
+    0.368,
+    0.393,
+    0.092,
+    0,
+    0,
+    0,
+    0.733,
+    0.752,
+    0.011,
+    0,
+    0,
+    0.539,
+    0.756,
+    0.251,
+    0.188,
+    0.747,
+    0.305,
+    0.323,
+    0.526,
+    0.057
+   ]
+  },
+  {
+   "scene": "troupe",
+   "seconds": 6.4,
+   "words": 19,
+   "text": "A comic assistant, the Dowari, answers back. The Pails sing the chorus, and drummers keep time on the khol.",
+   "env": [
+    0.647,
+    0.162,
+    0.757,
+    0.539,
+    0.509,
+    0.574,
+    0.563,
+    0.279,
+    0.08,
+    0.001,
+    0.281,
+    0.337,
+    0.755,
+    0.647,
+    0.551,
+    0.319,
+    0.093,
+    0.528,
+    0.728,
+    0.399,
+    0.256,
+    0.72,
+    0.766,
+    0.021,
+    0.002,
+    0,
+    0,
+    0,
+    0.068,
+    0.211,
+    0.753,
+    0.607,
+    0.402,
+    0.017,
+    0.495,
+    0.406,
+    0.13,
+    0.748,
+    0.724,
+    0.021,
+    0.035,
+    0,
+    0,
+    0.074,
+    0.52,
+    0.696,
+    0.741,
+    0.568,
+    0.061,
+    0.333,
+    0.312,
+    0.752,
+    0.589,
+    0.54,
+    0.584,
+    0.533,
+    0.741,
+    0.598,
+    0.029,
+    0
+   ]
+  },
+  {
+   "scene": "river",
+   "seconds": 11,
+   "words": 24,
+   "text": "Far to the east, along the Brahmaputra, the Mising people sing love songs, laments and lullabies. Best known are the love songs, Oi Nitom.",
+   "env": [
+    0.753,
+    0.428,
+    0.417,
+    0.258,
+    0.019,
+    0.001,
+    0.344,
+    0.749,
+    0.745,
+    0.74,
+    0.215,
+    0.143,
+    0.003,
+    0,
+    0.128,
+    0.593,
+    0.508,
+    0.426,
+    0.362,
+    0.441,
+    0.294,
+    0.502,
+    0.243,
+    0.05,
+    0.73,
+    0.3,
+    0.302,
+    0.021,
+    0.004,
+    0,
+    0,
+    0.125,
+    0.648,
+    0.613,
+    0.011,
+    0,
+    0,
+    0.528,
+    0.731,
+    0.448,
+    0.21,
+    0.005,
+    0,
+    0,
+    0,
+    0.023,
+    0.759,
+    0.597,
+    0.56,
+    0.711,
+    0.747,
+    0.362,
+    0.076,
+    0.004,
+    0,
+    0,
+    0.7,
+    0.636,
+    0.64,
+    0.098
+   ]
+  },
+  {
+   "scene": "sowing",
+   "seconds": 8.23,
+   "words": 27,
+   "text": "Young people sing them as they work in the fields, and dance to them at Ali-Aye-Ligang, the festival that opens the sowing of Ahu paddy each February.",
+   "env": [
+    0.759,
+    0.721,
+    0.449,
+    0.441,
+    0.203,
+    0.655,
+    0.504,
+    0.263,
+    0.484,
+    0.52,
+    0.558,
+    0.453,
+    0.395,
+    0.501,
+    0.295,
+    0.008,
+    0,
+    0.001,
+    0.42,
+    0.755,
+    0.613,
+    0.454,
+    0.615,
+    0.45,
+    0.64,
+    0.754,
+    0.546,
+    0.7,
+    0.726,
+    0.416,
+    0.623,
+    0.443,
+    0.031,
+    0,
+    0.013,
+    0.205,
+    0.734,
+    0.522,
+    0.588,
+    0.562,
+    0.735,
+    0.415,
+    0.42,
+    0.338,
+    0.63,
+    0.474,
+    0.414,
+    0.711,
+    0.74,
+    0.392,
+    0.593,
+    0.645,
+    0.231,
+    0.196,
+    0.342,
+    0.163,
+    0.496,
+    0.241,
+    0.218,
+    0.082
+   ]
+  },
+  {
+   "scene": "workshop",
+   "seconds": 11.49,
+   "words": 39,
+   "text": "Traditions like these are part of the music of the North East. The Seven Sisters Conservatoire plans its second International Music Workshop in Guwahati, from the thirty-first of May to the fifth of June 2027, subject to suitable sponsorship.",
+   "env": [
+    0.569,
+    0.604,
+    0.724,
+    0.423,
+    0.507,
+    0.75,
+    0.567,
+    0.562,
+    0.342,
+    0.53,
+    0.283,
+    0.011,
+    0.001,
+    0.001,
+    0.331,
+    0.736,
+    0.491,
+    0.43,
+    0.607,
+    0.534,
+    0.492,
+    0.545,
+    0.447,
+    0.702,
+    0.566,
+    0.492,
+    0.694,
+    0.471,
+    0.405,
+    0.739,
+    0.612,
+    0.288,
+    0.739,
+    0.716,
+    0.174,
+    0.001,
+    0.333,
+    0.544,
+    0.594,
+    0.504,
+    0.615,
+    0.532,
+    0.001,
+    0.285,
+    0.504,
+    0.498,
+    0.6,
+    0.453,
+    0.451,
+    0.443,
+    0.512,
+    0.07,
+    0.001,
+    0.642,
+    0.763,
+    0.158,
+    0.366,
+    0.339,
+    0.515,
+    0.13
+   ]
+  },
+  {
+   "scene": "involved",
+   "seconds": 5.9,
+   "words": 18,
+   "text": "Its page asks for ideas and offers of help. To get involved, visit seven sisters conservatoire dot org.",
+   "env": [
+    0.326,
+    0.27,
+    0.141,
+    0.72,
+    0.563,
+    0.741,
+    0.347,
+    0.587,
+    0.708,
+    0.548,
+    0.409,
+    0.421,
+    0.41,
+    0.516,
+    0.663,
+    0.388,
+    0.275,
+    0.571,
+    0.486,
+    0.009,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.042,
+    0.394,
+    0.696,
+    0.508,
+    0.753,
+    0.626,
+    0.487,
+    0.016,
+    0.001,
+    0.001,
+    0.093,
+    0.659,
+    0.463,
+    0.055,
+    0.09,
+    0.524,
+    0.379,
+    0.262,
+    0.269,
+    0.336,
+    0.077,
+    0.342,
+    0.548,
+    0.561,
+    0.374,
+    0.496,
+    0.565,
+    0.387,
+    0.003,
+    0.393,
+    0.753,
+    0.519,
+    0.515,
+    0.509,
+    0.222,
+    0.006
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "title": "00:00",
+   "narration": "Three versions in one afternoon. Seven agents and their helpers, three repositories, and one owner who decides. Here is how one film was made."
+  },
+  {
+   "title": "00:10",
+   "narration": "It began with research for the Seven Sisters Conservatoire, and Dinis Cruz's word to make a film from it, with the whole workflow in the open."
+  },
+  {
+   "title": "00:18",
+   "narration": "An Agile Cell is a small team of agents with one person thinking across it. Each agent keeps to its lane: the big picture, the design, the words, the sprint. Helpers are started for single jobs."
+  },
+  {
+   "title": "00:30",
+   "narration": "Three repositories hold the work. Our factory agent made the cell's repository and website, the studio holds the player and tools, and the cell keeps every version."
+  },
+  {
+   "title": "00:39",
+   "narration": "Every fact came from a public source. One research card, about a sacred tradition, was left out on purpose, and every mention of the workshop says subject to suitable sponsorship."
+  },
+  {
+   "title": "00:51",
+   "narration": "Three scene-builder agents drew every frame in code. No photographs, no people. Only light, line, land and water."
+  },
+  {
+   "title": "01:03",
+   "narration": "The voice is made by AI, and says so. A stock voice reads each line at one steady pace and one loudness, timed to its scene. There is no music. We chose not to have a machine imitate songs that belong to living communities."
+  },
+  {
+   "title": "01:18",
+   "narration": "Then the rounds. Thirty frames per version went to the designer, a critic and synthetic viewers. Three versions in one afternoon, every note answered in the open."
+  },
+  {
+   "title": "01:28",
+   "narration": "Nothing is published until Dinis Cruz approves the exact version, and nothing is shown more widely until the names are checked. The cell is made to be forked, so the requester's own agents can take it from here."
+  }
+ ],
+ "files": [
+  {
+   "title": "film2/data.js: the real project data (agents, lanes, repositories, timelines, voice)",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film2/data.js",
+   "read": "generated 29 November 2026"
+  },
+  {
+   "title": "film2/brief.md and film2/treatment.md: the making-of brief and script",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film2/treatment.md",
+   "read": "29 November 2026"
+  },
+  {
+   "title": "film/brief.md: the first film's brief and its rules",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film/brief.md",
+   "read": "29 November 2026"
+  },
+  {
+   "title": "film/v0.1/reviews: the critic and the synthetic viewers",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/tree/dev/film/v0.1/reviews",
+   "read": "29 November 2026"
+  },
+  {
+   "title": "_build/voice.py: the voice pipeline (the studio)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/work/c.productions-ssc/site/productions/_build/voice.py",
+   "read": "29 November 2026"
+  },
+  {
+   "title": "_build/render.js: the frame-by-frame render (the studio)",
+   "url": "https://github.com/SovereignWebsite/Site__Agent__Studio/blob/work/c.productions-ssc/site/productions/_build/render.js",
+   "read": "29 November 2026"
+  },
+  {
+   "title": "The cell repository's history",
+   "url": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/commits/dev",
+   "read": "29 November 2026"
+  }
+ ]
+}

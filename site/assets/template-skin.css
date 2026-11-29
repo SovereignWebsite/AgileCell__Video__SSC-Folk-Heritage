@@ -1,0 +1,12 @@
+/* A light skin for the template's pages (start, agents, admin, policy): their own variables, set from the design the
+   reader chose on the rest of the site. Their content and family credit stay as they are. */
+@font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("fonts/inter-latin-400.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("fonts/inter-latin-600.woff2") format("woff2"); }
+html[data-design="night"] { --bg: #12142e; --fg: #f3ead8; --muted: #a3abc0; --accent: #f2b45a; --line: #3a3f72; --family-bg: #1c1f45; --family-fg: #a3abc0; --family-fg-strong: #f3ead8; }
+html[data-design="river"] { --bg: #0f1d1f; --fg: #f3ead8; --muted: #9fb0b3; --accent: #b9d9a8; --line: #2c4549; --family-bg: #17292c; --family-fg: #9fb0b3; --family-fg-strong: #f3ead8; }
+html[data-design="dawn"] { --bg: #f7efe6; --fg: #1e1b18; --muted: #5c5249; --accent: #7a3e2a; --line: #d3c2b0; --family-bg: #efe3d6; --family-fg: #5c5249; --family-fg-strong: #1e1b18; }
+html[data-design="scripts"] { --bg: #faf8f3; --fg: #141414; --muted: #55504a; --accent: #8a3b12; --line: #d6d0c3; --family-bg: #f0ece2; --family-fg: #55504a; --family-fg-strong: #141414; }
+html[data-design="atlas"] { --bg: #0b0f14; --fg: #e8edf2; --muted: #9aa5b1; --accent: #8ab4f8; --line: #26313d; --family-bg: #141b24; --family-fg: #9aa5b1; --family-fg-strong: #e8edf2; }
+html[data-design] body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+html[data-design="dawn"] h1, html[data-design="dawn"] h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+html[data-design] :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }

@@ -1,6 +1,6 @@
 # SSC folk heritage
 
-> A research film for the Seven Sisters Conservatoire on folk heritage, made with Mondweep Chakravorty, a cell he can fork into his own account and carry on.
+> One string, many fields: a short film about two folk traditions of Assam (Kushan Gaan and Oi Nitom), drawn in code, made by the Studio's agents for the requester's planning with the Seven Sisters Conservatoire. A draft for review; this cell can be forked into the requester's own account and carried on. Pages: /, /making/, /event/, /languages/, /map/, /sources/; data files in /data/ (event.json, languages.json, graph.json, sources.json, film.json, making.json).
 
 This file is for AI agents and the people using them. The site is https://ssc-folk-heritage.video.cells.sovereignweb.site/, static files in the public repository https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage (served from site/ on the dev branch). Pick the section that matches who you are acting for, read it in full, then follow it.
 
