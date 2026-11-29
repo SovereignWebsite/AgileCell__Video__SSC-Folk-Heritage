@@ -43,6 +43,14 @@
     {
       "role": "Paths and roster",
       "who": "conductor.c"
+    },
+    {
+      "role": "The requester's conductor",
+      "who": "ssc.conductor@SSC-May27.mondweep (key site/keys/ssc.conductor.json)"
+    },
+    {
+      "role": "Account B's maestro",
+      "who": "maestro.b@account-b.dinis (key site/keys/maestro.b.json)"
     }
   ],
   "status": "sprint S1",

@@ -117,9 +117,9 @@
   },
   {
    "id": "B18",
-   "column": "waiting",
+   "column": "doing",
    "what": "The requester's agents join: fork, keys, first item (JOIN.md)",
-   "owner": "requester"
+   "owner": "requester (ssc.conductor joined 29 Nov 19:43)"
   },
   {
    "id": "B19",
@@ -135,25 +135,25 @@
   },
   {
    "id": "B21",
-   "column": "doing",
+   "column": "review",
    "what": "The making-of film: brief, treatment, four scenes, voice, rounds",
    "owner": "c.productions-ssc"
   },
   {
    "id": "B22",
-   "column": "doing",
+   "column": "done",
    "what": "Landscape cut of v0.3",
    "owner": "c.productions-ssc"
   },
   {
    "id": "B23",
-   "column": "doing",
+   "column": "done",
    "what": "The event researched and mapped (data graph with sources)",
    "owner": "researcher"
   },
   {
    "id": "B24",
-   "column": "doing",
+   "column": "done",
    "what": "The native languages mapped (names in native script only where sourced, to be checked by a speaker)",
    "owner": "researcher"
   },

@@ -146,8 +146,8 @@
    "id": "B18",
    "title": "The requester's agents join: fork, keys, first item (JOIN.md)",
    "where": "JOIN.md",
-   "owner": "requester",
-   "status": "waiting-on-owner",
+   "owner": "requester (ssc.conductor joined 29 Nov 19:43)",
+   "status": "doing",
    "done_when": "riskmandate-mondweep added as collaborator (factory.c, at Dinis's word); a first pull request or signed diff from his agents"
   },
   {
@@ -171,7 +171,7 @@
    "title": "The making-of film: brief, treatment, four scenes, voice, rounds",
    "where": "film2/",
    "owner": "c.productions-ssc",
-   "status": "doing",
+   "status": "review",
    "done_when": "Signed off by the cell; vertical and landscape on the site"
   },
   {
@@ -179,7 +179,7 @@
    "title": "Landscape cut of v0.3",
    "where": "film/v0.3-horizontal",
    "owner": "c.productions-ssc",
-   "status": "doing",
+   "status": "done",
    "done_when": "On the site, under 2 MB"
   },
   {
@@ -187,7 +187,7 @@
    "title": "The event researched and mapped (data graph with sources)",
    "where": "site/data/",
    "owner": "researcher",
-   "status": "doing",
+   "status": "done",
    "done_when": "Every fact sourced; no private person named"
   },
   {
@@ -195,7 +195,7 @@
    "title": "The native languages mapped (names in native script only where sourced, to be checked by a speaker)",
    "where": "site/data/",
    "owner": "researcher",
-   "status": "doing",
+   "status": "done",
    "done_when": "Each form sourced and flagged for a speaker's check"
   },
   {

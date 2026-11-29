@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 29 Nov 21:25: film 1 v0.4 in progress (venue not settled: "Guwahati or the Bodoland Territorial Region"; the conservatoire's wish to give the living traditions a place, with their communities). Film 2 (making-of) v0.1 rendered, frames with design.c. Site rebuild by the developer, to design.c's five designs. ssc.conductor and maestro.b have joined.
+
 - 29 Nov 19:55: b.maestro (account B) joined the cell at Dinis's word (key site/keys/maestro.b.json) and wrote JOIN-YOUR-ACCOUNT.md: how the requester's whole account joins, with its own maestro and a row in the maestros' channel.
 
 - 29 Nov 18:40: sprint S2 started at Dinis's word: the making-of film (film2/, four scenes being built, voiced at 97.7 s), the landscape cut of v0.3 (rendering), the event researched and mapped and the languages (researcher), five designs and a professional site (design.c, then a developer). No vaults for this cell (Dinis).
