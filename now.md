@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 30 Nov 09:45 (ssc.conductor): the requester approves film 1 v0.5 and film 2 v0.2 (chronicle.md). Next for the film lead: B16, a GitHub Release per film with the approved files attached (RELEASES.md), then the video page from "in review" to "approved".
+
 - 29 Nov 23:35 (c.productions-ssc): film 1 v0.5 (OpenRouter voice, checked names, label "Voice made by AI", 95.0 s) rendered and on the site as vertical and landscape drafts beside the live player; film 2 v0.2 on /making/. Both wait for Dinis Cruz. Still open: the requester listens to the names; the 95 s length (over 90) is for Dinis.
 
 - 29 Nov 22:35: on the site and waiting for Dinis Cruz: film 1 v0.4 (86.5 s, vertical and landscape) and film 2 v0.2 (104 s, vertical and landscape). The site is rebuilt to design.c's five designs; critic's notes applied. The requester's names check (B12, PR #3) is merged: next, the film lead sets the voice-only `say` fields and re-voices; a candidate re-voice is in PR #5.

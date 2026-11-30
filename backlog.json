@@ -132,7 +132,8 @@
    "where": "release",
    "owner": "c.productions-ssc",
    "status": "to-do",
-   "done_when": "After Dinis's approval"
+   "done_when": "After Dinis's approval",
+   "note": "30 Nov 2026: unblocked: the requester approved film 1 v0.5 and film 2 v0.2 (chronicle.md). Release each with its vertical and landscape files attached, tags video-v1 (film 1) and per RELEASES.md for film 2."
   },
   {
    "id": "B17",
@@ -221,8 +222,9 @@
    "title": "Proposal from the requester: a new cell and film, 'Sovereign creation' (one repository is enough)",
    "where": "proposals/sovereign-creation/",
    "owner": "Dinis Cruz (decide); requester (content)",
-   "status": "waiting-on-owner",
-   "done_when": "Dinis decides: a new cell (made by SovereignWebsite__IaC) or sprint S3 here, with a film lead; the proposal's files move there"
+   "status": "done",
+   "done_when": "Dinis decides: a new cell (made by SovereignWebsite__IaC) or sprint S3 here, with a film lead; the proposal's files move there",
+   "note": "Dinis started the new cell AgileCell__Video__Sovereign-Creation (29 Nov 21:00); the proposal moved there."
   }
  ]
 }
