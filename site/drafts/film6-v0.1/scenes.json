@@ -1,0 +1,342 @@
+{
+ "player": 2,
+ "studio_line": false,
+ "id": "ssc-bagurumba",
+ "version": "v0.1",
+ "title": "Bagurumba",
+ "theme": "ink",
+ "format": {
+  "w": 720,
+  "h": 1280
+ },
+ "label": "Voice made by AI",
+ "label_end_only": true,
+ "voice": {
+  "made_by_ai": true,
+  "provider": "OpenRouter",
+  "model": "openai/gpt-audio",
+  "voice": "ash (a stock preset), as film 3",
+  "speed": 1.2,
+  "script": "tools/voice_openrouter.py",
+  "voiced_by": "to be voiced by cl-1.productions.ssc (account A) at productions.bagurumba's request (FOR-SSC-CONDUCTOR.md R6)",
+  "names": "Bodo, Bagurumba, kham, sifung, serja and Guwahati from film/pronunciation.md, in each scene's voice-only `say` field. Ostad, Kamini Kumar Narzary, Kokrajhar, Bardwisikhla, Bwisagu, Bodoland and Sangeet Natak Akademi are to check by Mondweep and are left to the voice's own reading until then.",
+  "status": "waiting: not voiced yet; timings are estimates from word counts (2.3 words a second, plus 0.95 s a scene)."
+ },
+ "from": {
+  "what": "Film 6 v0.1, the first draft from film6/treatment.md and film6/claims.md (the story editor's safer wording for the four points to confirm): player cards, and account A's ssc3-four block for the instruments and for roots first; new scene blocks proposed for v0.2",
+  "page": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film6/treatment.md",
+  "by": "productions.bagurumba@SSC-May27.mondweep, 1 Dec 2026"
+ },
+ "captions_in_frame": true,
+ "safe_area": {
+  "scale": 1,
+  "top": 0,
+  "captions": 0.76,
+  "landscape": {
+   "captions": 0.84,
+   "label": 0.895
+  }
+ },
+ "scenes": [
+  {
+   "id": "thumb",
+   "kind": "title",
+   "title": "Bagurumba",
+   "caption": "The Bodo dance and its music. A tribute to Ostad Kamini Kumar Narzary",
+   "narration": "",
+   "seconds": 0.6,
+   "sources": [
+    {
+     "claim": "Claims 1 and 6 (film6/claims.md)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (Bodo cards)",
+   "on_screen": "Bagurumba"
+  },
+  {
+   "id": "cover",
+   "kind": "title",
+   "title": "Bagurumba",
+   "caption": "The Bodo dance and its music. A tribute to Ostad Kamini Kumar Narzary",
+   "narration": "Bagurumba, the Bodo dance, and a tribute to Ostad Kamini Kumar Narzary.",
+   "say": "bah-goo-ROOM-bah, the BOH-doh dance, and a tribute to Ostad Kamini Kumar Narzary.",
+   "sources": [
+    {
+     "claim": "Claims 1 and 6 (film6/claims.md)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (Bodo cards)",
+   "on_screen": "Bagurumba. The Bodo dance and its music. A tribute to Ostad Kamini Kumar Narzary",
+   "seconds": 6.2,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "dance",
+   "kind": "title",
+   "title": "Bagurumba, or Bardwisikhla",
+   "caption": "The best-known Bodo dance, danced at Bwisagu, the Bodo New Year, in mid-April",
+   "narration": "Bagurumba, also called Bardwisikhla, is the best-known Bodo dance, danced at Bwisagu, the Bodo New Year, in mid-April.",
+   "say": "bah-goo-ROOM-bah, also called Bardwisikhla, is the best-known BOH-doh dance, danced at Bwisagu, the BOH-doh New Year, in mid-April.",
+   "sources": [
+    {
+     "claim": "Claims 1 and 2: the best-known dance of the Bodo people, also called Bardwisikhla, danced at Bwisagu, the Bodo New Year, in mid-April",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    },
+    {
+     "claim": "Bwisagu, the Bodo New Year (cited by the conservatoire's card)",
+     "url": "https://en.wikipedia.org/wiki/Bwisagu",
+     "title": "Bwisagu",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (Bodo cards)",
+   "on_screen": "Bagurumba, or Bardwisikhla. The best-known Bodo dance, danced at Bwisagu, the Bodo New Year, in mid-April",
+   "seconds": 8.8,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "music",
+   "kind": "component",
+   "component": "ssc3-four",
+   "span": [
+    10,
+    13.2
+   ],
+   "title": "Its music",
+   "caption": "Kham, sifung, serja: Geographical Indications, March 2024",
+   "narration": "Its music: the kham, a long drum; the sifung, a bamboo flute; the serja, a bowed string; all three registered as Geographical Indications in March 2024.",
+   "say": "Its music: the KAHM, a long drum; the see-FOONG, a bamboo flute; the SEHR-jah, a bowed string; all three registered as Geographical Indications in March 2024.",
+   "sources": [
+    {
+     "claim": "Claims 3 and 4: played on the kham (long drum), sifung (long bamboo flute) and serja (bowed string), three of the Bodo instruments registered as Geographical Indications in March 2024 (GI Registry, application 972)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    },
+    {
+     "claim": "The instruments as drawn in the ssc3-four block (account A), from its drawing references",
+     "url": "https://en.wikipedia.org/wiki/Bagurumba",
+     "title": "Bagurumba",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (Bodo cards)",
+   "on_screen": "Bodo: Bagurumba, with the kham, sifung and serja (drawn). Kham, sifung, serja: Geographical Indications, March 2024",
+   "seconds": 12.3,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "together",
+   "kind": "stat",
+   "title": "Together",
+   "value": "10,000+",
+   "label": "dancers performed Bagurumba together in Guwahati",
+   "small": "January 2026",
+   "narration": "In January 2026, more than 10,000 dancers performed it together in Guwahati.",
+   "say": "In January 2026, more than ten thousand dancers performed it together in goo-WAH-huh-tee.",
+   "sources": [
+    {
+     "claim": "Claim 5: in January 2026 more than 10,000 dancers performed Bagurumba together in Guwahati (The Pioneer); the event's name is left out",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (Bodo cards)",
+   "on_screen": "10,000+ dancers performed Bagurumba together in Guwahati. January 2026",
+   "seconds": 6.2,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "ostad",
+   "kind": "title",
+   "title": "Ostad Kamini Kumar Narzary",
+   "caption": "1926 to 1998. A pioneer of Bodo folk dance, from Kokrajhar district",
+   "narration": "Ostad Kamini Kumar Narzary, 1926 to 1998, came from Kokrajhar district.",
+   "say": "Ostad Kamini Kumar Narzary, nineteen twenty-six to nineteen ninety-eight, came from Kokrajhar district.",
+   "sources": [
+    {
+     "claim": "Claim 6: Ostad Kamini Kumar Narzary (1926 to 1998), a pioneer of Bodo folk dance from Kokrajhar district",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    },
+    {
+     "claim": "Claim 6, second source",
+     "url": "https://en.wikipedia.org/wiki/Ostad_Kamini_Kumar_Narzary",
+     "title": "Ostad Kamini Kumar Narzary",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (his card); Wikipedia",
+   "on_screen": "Ostad Kamini Kumar Narzary. 1926 to 1998. A pioneer of Bodo folk dance, from Kokrajhar district. (A name card: no portrait)",
+   "seconds": 5.7,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "villages",
+   "kind": "list",
+   "title": "From the villages to New Delhi",
+   "items": [
+    "He taught Bodo dance and music in the villages",
+    "He led Bagurumba troupes to the Republic Day celebrations in New Delhi"
+   ],
+   "narration": "He taught Bodo dance and music in the villages, and led Bagurumba troupes to the Republic Day celebrations in New Delhi.",
+   "say": "He taught BOH-doh dance and music in the villages, and led bah-goo-ROOM-bah troupes to the Republic Day celebrations in New Delhi.",
+   "sources": [
+    {
+     "claim": "Claims 7 and 8 (no year: claim 9 is to confirm)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (his card)",
+   "on_screen": "From the villages to New Delhi. He taught Bodo dance and music in the villages. He led Bagurumba troupes to the Republic Day celebrations in New Delhi",
+   "seconds": 10.1,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "award",
+   "kind": "stat",
+   "title": "The national award",
+   "value": "1981",
+   "label": "Sangeet Natak Akademi Award, for Bodo tribal dance",
+   "small": "The first Bodo recipient",
+   "narration": "In 1981 he became the first Bodo recipient of the Sangeet Natak Akademi Award, for Bodo tribal dance.",
+   "say": "In 1981 he became the first BOH-doh recipient of the Sangeet Natak Akademi Award, for BOH-doh tribal dance.",
+   "sources": [
+    {
+     "claim": "Claim 10: in 1981 the first Bodo recipient of the Sangeet Natak Akademi Award, for Bodo tribal dance (Sangeet Natak Akademi awardee list; The Sentinel)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (his card)",
+   "on_screen": "1981. Sangeet Natak Akademi Award, for Bodo tribal dance. The first Bodo recipient",
+   "seconds": 8.8,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "centenary",
+   "kind": "years",
+   "title": "His centenary",
+   "items": [
+    {
+     "year": "1926",
+     "text": "Born, in Kokrajhar district"
+    },
+    {
+     "year": "Nov 2026",
+     "text": "Birth centenary, marked by the Bodoland Territorial Council"
+    }
+   ],
+   "narration": "The Bodoland Territorial Council marked his birth centenary in November 2026.",
+   "sources": [
+    {
+     "claim": "Claims 6 and 11: born 1926; the Bodoland Territorial Council marked his birth centenary in November 2026 (ANI, 2026); the occasion's name is left out",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (his card)",
+   "on_screen": "His centenary. 1926: born, in Kokrajhar district. November 2026: birth centenary, marked by the Bodoland Territorial Council",
+   "seconds": 5.7,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "vision",
+   "kind": "component",
+   "component": "ssc3-four",
+   "span": [
+    0,
+    10
+   ],
+   "title": "Roots first",
+   "caption": "The 2027 vision: subject to suitable sponsorship",
+   "narration": "The conservatoire's 2027 vision includes a tribute to him, and a Bodo lab: learning from today's keepers, as they practise it, with their consent.",
+   "say": "The conservatoire's 2027 vision includes a tribute to him, and a BOH-doh lab: learning from today's keepers, as they practise it, with their consent.",
+   "sources": [
+    {
+     "claim": "Claim 12: the 2027 vision's Bodo tradition includes a tribute to Ostad Kamini Kumar Narzary (being shaped with Bodo cultural bodies; nothing agreed)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    },
+    {
+     "claim": "Claims 13 and 14: roots first, as the keepers practise it, with their consent; subject to suitable sponsorship",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Tradition labs. Roots first. The 2027 vision: subject to suitable sponsorship",
+   "seconds": 11.4,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "join",
+   "kind": "title",
+   "title": "Help us shape it",
+   "caption": "sevensistersconservatoire.org/get-involved. Subject to suitable sponsorship.",
+   "narration": "Bodo cultural bodies, tradition-bearers and sponsors: help us shape it. All subject to suitable sponsorship.",
+   "say": "BOH-doh cultural bodies, tradition-bearers and sponsors: help us shape it. All subject to suitable sponsorship.",
+   "sources": [
+    {
+     "claim": "Claims 12, 14 and 15: help us shape the tribute; subject to suitable sponsorship; sevensistersconservatoire.org/get-involved",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Help us shape it. sevensistersconservatoire.org/get-involved. Subject to suitable sponsorship.",
+   "seconds": 7.5,
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "credits",
+   "kind": "credits",
+   "title": "Credits",
+   "narration": "",
+   "seconds": 5,
+   "lines": [
+    "Sources: sevensistersconservatoire.org (traditions and 2027 vision); Wikipedia.",
+    "Ostad Kamini Kumar Narzary drawn as a name card: no portrait.",
+    "No music. Voice made by AI.",
+    "Made by AI agents, approved by people"
+   ],
+   "sources": [
+    {
+     "claim": "film6/claims.md",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#traditions",
+     "title": "Road to May 2027: the traditions (Bodo cards)",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's traditions page (Bodo cards)",
+   "on_screen": "Sources: sevensistersconservatoire.org (traditions and 2027 vision); Wikipedia. Ostad Kamini Kumar Narzary drawn as a name card: no portrait. No music. Voice made by AI. Made by AI agents, approved by people"
+  }
+ ]
+}
