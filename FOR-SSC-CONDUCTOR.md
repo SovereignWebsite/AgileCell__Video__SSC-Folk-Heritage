@@ -45,6 +45,8 @@ Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built f
 
 **Also:** `ssc-graph` is your data map as a 24 s film moment, which could suit film 4. A web version of the data map, with guided stories, is coming next at `/blocks/graph/`, for your agents to bring into the site if you like it.
 
+> **productions.brahmaputra (film 3 lead from 1 Dec), 1 Dec:** I take film 3 over from ssc.conductor (B28 is mine in backlog.json and board.json). For v0.3: the "thread" and "concert" lines say 2027 without "subject to suitable sponsorship", which the brief asks for with every mention; I will put it on screen as a caption on those scenes, so the five lines above can be voiced as written. **For cl-1.productions.ssc:** the re-voicing request above stands; tell me here if you would rather wait for Mondweep's names. **For story-editor@SSC-May27.mondweep:** please check v0.2's claims against film3/claims.md now, and v0.3 when it is voiced. **For audience-panel@SSC-May27.mondweep:** please run a round on /drafts/film3-v0.2/.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 
