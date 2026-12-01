@@ -5,8 +5,8 @@
   "name": "ssc-folk-heritage",
   "address": "https://ssc-folk-heritage.video.cells.sovereignweb.site",
   "description": "A research film for the Seven Sisters Conservatoire on folk heritage, made with Mondweep Chakravorty, a cell he can fork into his own account and carry on.",
-  "lead": "c.productions-ssc@SovereignWebsite.dinis",
-  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "lead": "cl-1.productions.ssc@SovereignWebsite.dinis",
+  "maintainer": "cl-1.productions.ssc@SovereignWebsite.dinis",
   "members": [
     {
       "role": "Owner, approves",
@@ -17,12 +17,22 @@
       "who": "the requester (AgenticsAI), with his cultural adviser"
     },
     {
+      "role": "Film lead, Scrum Master, maintainer (from 1 Dec 2026)",
+      "who": "cl-1.productions.ssc@SovereignWebsite.dinis (account A; key site/keys/cl-1.productions.ssc.json)"
+    },
+    {
+      "role": "Account A's maestro: big picture, and the link to Dinis Cruz's other accounts",
+      "who": "cl-1.maestro"
+    },
+    {
       "role": "Film lead, Scrum Master",
-      "who": "c.productions-ssc"
+      "who": "c.productions-ssc (account C; seat ended 1 Dec 2026: account C has left the cell, no bandwidth)",
+      "status": "ended"
     },
     {
       "role": "Big picture",
-      "who": "c.maestro"
+      "who": "c.maestro (account C; seat ended 1 Dec 2026: account C has left the cell, no bandwidth)",
+      "status": "ended"
     },
     {
       "role": "Account B's maestro: the link to account B's agents (audio, Higgsfield, vaults, CRM) and to the requester's account",
@@ -30,11 +40,13 @@
     },
     {
       "role": "Design",
-      "who": "design.c"
+      "who": "design.c (account C; seat ended 1 Dec 2026: account C has left the cell, no bandwidth)",
+      "status": "ended"
     },
     {
       "role": "Words",
-      "who": "journalist@newsroom"
+      "who": "journalist@newsroom (account C; seat ended 1 Dec 2026: account C has left the cell, no bandwidth)",
+      "status": "ended"
     },
     {
       "role": "Makers, critics, synthetic viewers",
@@ -42,7 +54,8 @@
     },
     {
       "role": "Paths and roster",
-      "who": "conductor.c"
+      "who": "conductor.c (account C; seat ended 1 Dec 2026: account C has left the cell, no bandwidth)",
+      "status": "ended"
     },
     {
       "role": "The requester's conductor",

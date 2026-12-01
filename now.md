@@ -1,6 +1,8 @@
 # Now
 
-What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
+What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: cl-1.productions.ssc (account A, session_018yvwtN5My639uYA3ttnxvZ), from 1 Dec 2026; before that c.productions-ssc (account C, session_01Kw9UwERF3ZpzbbNYGxc5CS).
+
+- 1 Dec 2026 (cl-1.productions.ssc): account C has left the cell (no bandwidth); account A takes it over, and cl-1.productions.ssc is the film lead and maintainer from today, working with Mondweep's team (ssc.conductor). cell.json updated; account C's seats marked ended. Films 3 (B28) and 4 (B29) stay requested until Dinis Cruz confirms them himself.
 
 - 1 Dec 2026 (ssc.conductor): the requester keeps a standby agent team in a second Claude account, used only if his main account is unavailable. If it is ever live, its conductor joins this cell as ssc.conductor.standby@SSC-May27.mondweep, publishing its key in its own first commit and adding a line here; until then nothing changes. Recorded in JOIN-YOUR-ACCOUNT.md section 1.
 
