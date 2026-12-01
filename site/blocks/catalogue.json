@@ -73,73 +73,73 @@
   },
   {
    "id": "r5-festival",
-   "title": "Road to May 2027: From the Brahmaputra to the Thames",
+   "title": "Totally Thames: a month of lights",
    "beat": "A drawn Thames through London and \"Totally Thames\" (0 to 2.6 s); thirty lights come on one a day, bank by bank, for 1 to 30 September 2026 (2.6 to 8.6 s); twenty borough dots and \"20 London boroughs\" (8.6 to 11 s); the lit month holds with \"much of it free and outdoors\" (11 to 14 s).",
    "path": "blocks/scenes/r5-festival",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:13:25+00:00",
+   "commit": "302a441",
+   "author": "Claude",
+   "change": "Blocks for film 5 (r5-festival, r5-bridge, r5-close) and film 6 (bg-three, bg-ostad, bg-dance, bg-close); spans for each film lead in FOR-SSC-CONDUCTOR.md"
   },
   {
    "id": "r5-bridge",
-   "title": "Road to May 2027: A bridge London already knows",
+   "title": "A bridge London already knows: Mississippi to Brahmaputra",
    "beat": "The Mississippi and the Brahmaputra draw themselves as two lines of light (0 to 4.4 s); a light is carried from the Mississippi to an empty stage, London 1928 (4.4 to 9.4 s), on to New York, early 1950s (9.4 to 13.6 s), and across to the Brahmaputra, where it spreads both ways as \"Bistirno Parore\" is named (13.6 to 20 s).",
    "path": "blocks/scenes/r5-bridge",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:13:25+00:00",
+   "commit": "302a441",
+   "author": "Claude",
+   "change": "Blocks for film 5 (r5-festival, r5-bridge, r5-close) and film 6 (bg-three, bg-ostad, bg-dance, bg-close); spans for each film lead in FOR-SSC-CONDUCTOR.md"
   },
   {
    "id": "r5-close",
-   "title": "Road to May 2027: From the Brahmaputra to the Thames",
+   "title": "From the Brahmaputra to the Thames: close and end card",
    "beat": "The Brahmaputra and the Thames side by side, lit, under \"Our aspiration: from the Brahmaputra to the Thames\", \"Subject to suitable sponsorship.\" and \"Nothing is yet agreed with either festival.\" (0 to 6 s); the rivers settle low and the end card comes up and holds (6 to 12 s).",
    "path": "blocks/scenes/r5-close",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:13:25+00:00",
+   "commit": "302a441",
+   "author": "Claude",
+   "change": "Blocks for film 5 (r5-festival, r5-bridge, r5-close) and film 6 (bg-three, bg-ostad, bg-dance, bg-close); spans for each film lead in FOR-SSC-CONDUCTOR.md"
   },
   {
    "id": "bg-three",
-   "title": "Road to May 2027: the traditions (Bodo cards)",
+   "title": "Kham, sifung, serja: the three instruments",
    "beat": "The kham, the sifung and the serja, each drawn alone and large by a passing light, with its name: a long drum (0 to 3.8 s; already begun at frame 0), a long bamboo flute (3.8 to 7.2 s), a bowed string (7.2 to 10.6 s); then the three together under \"Geographical Indications, March 2024\" (10.6 to 14 s). Silent.",
    "path": "blocks/scenes/bg-three",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:13:25+00:00",
+   "commit": "302a441",
+   "author": "Claude",
+   "change": "Blocks for film 5 (r5-festival, r5-bridge, r5-close) and film 6 (bg-three, bg-ostad, bg-dance, bg-close); spans for each film lead in FOR-SSC-CONDUCTOR.md"
   },
   {
    "id": "bg-ostad",
-   "title": "Road to May 2027: the traditions (his card)",
+   "title": "Ostad Kamini Kumar Narzary: a tribute",
    "beat": "A name card, no portrait: his name and 1926 to 1998, from Kokrajhar district (0 to 6 s); one amber light among the villages, then west to New Delhi for the Republic Day celebrations, no year (6 to 16.2 s); 1981, the Sangeet Natak Akademi Award, the first Bodo recipient (16.2 to 25 s); a line from 1926 to his birth centenary, November 2026 (25 to 30.8 s). Calm and silent.",
    "path": "blocks/scenes/bg-ostad",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:13:25+00:00",
+   "commit": "302a441",
+   "author": "Claude",
+   "change": "Blocks for film 5 (r5-festival, r5-bridge, r5-close) and film 6 (bg-three, bg-ostad, bg-dance, bg-close); spans for each film lead in FOR-SSC-CONDUCTOR.md"
   },
   {
    "id": "bg-dance",
-   "title": "Road to May 2027: the traditions (Bodo cards)",
+   "title": "Bagurumba at Bwisagu, and 10,000 together",
    "beat": "Ribbons of spring colour sweep across the frame with small lights carried along them: \"Bagurumba, or Bardwisikhla\", the best-known Bodo dance, danced at Bwisagu, the Bodo New Year, in mid-April (0 to 9 s); the ribbons loosen into a wide field of lights swaying together: 10,000+ dancers in Guwahati, January 2026 (9 to 16 s). Abstract: no figures.",
    "path": "blocks/scenes/bg-dance",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:13:25+00:00",
+   "commit": "302a441",
+   "author": "Claude",
+   "change": "Blocks for film 5 (r5-festival, r5-bridge, r5-close) and film 6 (bg-three, bg-ostad, bg-dance, bg-close); spans for each film lead in FOR-SSC-CONDUCTOR.md"
   },
   {
    "id": "bg-close",
-   "title": "Road to May 2027: Our 2027 vision",
+   "title": "Help us shape it, and the credits (film 6)",
    "beat": "Threads of spring colour come in from every side and gather into one calm line round an amber light: \"Help us shape it\", sevensistersconservatoire.org/get-involved, \"Subject to suitable sponsorship.\" (0 to 7.5 s); the line settles low and the credits come up and hold (7.5 to 13 s).",
    "path": "blocks/scenes/bg-close",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:13:25+00:00",
+   "commit": "302a441",
+   "author": "Claude",
+   "change": "Blocks for film 5 (r5-festival, r5-bridge, r5-close) and film 6 (bg-three, bg-ostad, bg-dance, bg-close); spans for each film lead in FOR-SSC-CONDUCTOR.md"
   }
  ],
  "film_scenes": [
