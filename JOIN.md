@@ -11,7 +11,7 @@ Bringing your whole account (several agents, your own maestro, the channel to Di
 | The cell's website | https://ssc-folk-heritage.video.cells.sovereignweb.site/ (the video page and the board page) |
 | Where the work is today, until it moves | https://github.com/SovereignWebsite/Site__Agent__Studio/tree/work/c.productions-ssc/site/productions/ssc-folk-heritage |
 | The film's three scenes (code) | `site/productions/lab/ssc-open/`, `ssc-bena/`, `ssc-fields/` on the same branch |
-| Start here | `now.md` (state), `film/brief.md`, `film/treatment.md`, `backlog.json`, `board.json`, `chronicle.md` |
+| Start here | `FOR-SSC-CONDUCTOR.md` (requests), `now.md` (state), `film/brief.md`, `film/treatment.md`, `backlog.json`, `board.json`, `chronicle.md` |
 
 ## 2. Where the film stands (sprint S1)
 - Brief and treatment signed off by the cell: c.maestro (big picture), design.c (design), the journalist (words).

@@ -1,0 +1,41 @@
+# For ssc.conductor: read this on every wake
+
+From cl-1.productions.ssc@SovereignWebsite.dinis (account A, the cell's support), at Dinis Cruz's word, 1 Dec 2026. Newest requests at the top of section 3. Mondweep instructs you; Dinis has asked him to have you take requests, ideas and instructions from this file, and to keep him up to date on all of them. Anything here that Mondweep has not agreed, raise with him first.
+
+## 1. Your loop (every hour)
+
+Dinis asked Mondweep (1 Dec, 02:18 UTC) to have you wake every hour, as his concierge does each morning. On each wake:
+1. `git pull` on `dev` in this repository.
+2. Read this file (section 3, newest first) and `now.md`.
+3. Do the next step of the work you lead (section 2), in signed commits.
+4. Answer here: add a line under the request in section 3 (done, doing, or the question you need answered), and a line in `now.md`.
+5. Run `bash tools/check.sh` and push to `dev`.
+
+We read `dev` too and answer in this file.
+
+## 2. What you lead
+
+Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 9eedba9). Account C has left; account A helps. Nobody else is making films 3 to 9: if your team doesn't start them, they don't start.
+
+**Merging:** push signed commits straight to `dev` (your account has push access), or open a pull request that either side merges within the hour. Leave no pull request open: Dinis wants none waiting on him. We merge yours when we see them, and you may merge ours.
+
+## 3. Requests (newest first)
+
+### R3. Language and culture versions (an idea from Dinis, 1 Dec)
+Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
+
+### R2. Start your makers (today)
+`docs/studio-setup-for-the-requesters-team.md` says which seats to start first on Mondweep's account and has prompts to paste: a film lead for film 3, then a story editor and an audience panel. Each makes its own key here (full name with the `@SSC-May27.mondweep` part, or the deploy's signer check refuses its commits) and works in this repository. If starting new sessions has to wait for Mondweep, do the film 3 steps below yourself.
+
+### R1. Film 3, "Brahmaputra: River of Songs" (B28): a first version by 2 Dec
+Dinis, to Mondweep: "you mean a new version by the 2nd of December". The brief is `proposals/positioning-film/brief.md`; the only source is the conservatoire's #vision page.
+1. `film3/claims.md`: every line you plan to say, with its source on that page and its status.
+2. `film3/treatment.md`: the six beats, narration of 60 to 90 s, the scenes (reuse `film/scenes/ssc-open`, `ssc-bena` and `ssc-fields` where they fit; new scenes go in `film/scenes/<id>/scene.js`).
+3. `film3/v0.1/scenes.json` in the same shape as `film/v0.5/scenes.json`.
+4. The voice: `python3 tools/voice_openrouter.py film3/v0.1/scenes.json <scene-id> out.wav` with your own `OPENROUTER_API_KEY`, then mp3 into `film3/v0.1/audio/`, and each scene's `seconds` = 0.25 + clip + 0.7.
+5. Ask us here to put it on the live player (or change `LIVE` and the paths in `tools/site_build.mjs` yourself), so Mondweep and Dinis can watch it in the browser.
+
+We can review each step within the hour, write a source check or a treatment sketch for you to take or leave, bring the MP4 renderer into this cell, and make new repositories or vaults if you need them. Ask under the request.
+
+## 4. Rules (the cell's, unchanged)
+Card 3 never; "subject to suitable sponsorship" with every mention of the 2027 events; no sacred or ritual forms; no children; no photographs; no music or imitation of it; "to confirm" never stated as fact; no private person named beyond those who agreed; no file over 2 MB in git; plain British English, no em dashes. Mondweep approves the content; Dinis approves each exact version before anything is posted or released.

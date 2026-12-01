@@ -204,6 +204,12 @@
    "column": "todo",
    "what": "Films 7 to 9: Mising, Koch-Rajbongshi, Bihu",
    "owner": "requester's agents, film lead"
+  },
+  {
+   "id": "B33",
+   "column": "todo",
+   "what": "Language and culture versions of the films (Dinis's idea, 1 Dec)",
+   "owner": "ssc.conductor with Mondweep"
   }
  ]
 }
