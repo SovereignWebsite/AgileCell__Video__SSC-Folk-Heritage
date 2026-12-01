@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-GB" data-design="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph explorer: One string, many fields</title>
+<meta name="description" content="A proposal for an animated, story-led data map: guided stories through the traditions, places and plans behind the film, every connection with its source, and a text version.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="One string, many fields">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://ssc-folk-heritage.video.cells.sovereignweb.site/blocks/graph/">
+<meta property="og:title" content="Graph explorer: One string, many fields">
+<meta property="og:description" content="A proposal for an animated, story-led data map: guided stories through the traditions, places and plans behind the film, every connection with its source, and a text version.">
+<meta property="og:image" content="https://ssc-folk-heritage.video.cells.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One string, many fields: an amber string over a river of fields at night">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Graph explorer: One string, many fields">
+<meta name="twitter:description" content="A proposal for an animated, story-led data map: guided stories through the traditions, places and plans behind the film, every connection with its source, and a text version.">
+<meta name="twitter:image" content="https://ssc-folk-heritage.video.cells.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://ssc-folk-heritage.video.cells.sovereignweb.site/blocks/graph/">
+<link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/design.js"></script>
+<link rel="stylesheet" href="explorer.css">
+<script type="module">
+import { mount } from './explorer.js';
+const el = document.querySelector('[data-gx]');
+mount(el, { url: '/data/graph.json' }).then((gx) => { window.__gx = gx; el.dataset.ready = ''; }).catch(() => { el.innerHTML = '<p>The explorer could not load its data. The <a href="/map/">data map page</a> has a full text version.</p>'; });
+</script>
+</head>
+<body class="page-blocks">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="river-line" viewBox="0 0 60 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M30 0 C 6 90, 54 160, 30 250 S 4 410, 30 500 S 56 660, 30 750 S 6 910, 30 1000"/></svg>
+<header class="site-head">
+<div class="head-in">
+  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">One string, many fields</span></a>
+  <nav class="site-nav" aria-label="Main">
+    <ul><li><a href="/#films">Films</a></li><li><a href="/making/">How it was made</a></li><li><a href="/event/">The event</a></li><li><a href="/languages/">Languages</a></li><li><a href="/map/">Data map</a></li><li><a href="/sources/">Sources</a></li></ul>
+  </nav>
+  <div class="design-switch" data-design-switch hidden>
+    <details>
+      <summary><span class="ds-k">Design<span class="visually-hidden">:</span></span> <span class="ds-v" data-design-name>Night</span></summary>
+      <fieldset class="ds-panel">
+        <legend>Design</legend>
+        <label class="ds-opt"><input type="radio" name="design" value="night" checked><span class="ds-name">Night</span><span class="ds-idea">Lamp light on indigo: a stage in the dark</span></label>
+        <label class="ds-opt"><input type="radio" name="design" value="river"><span class="ds-name">River</span><span class="ds-idea">The fields at dusk, in flowing bands</span></label>
+        <label class="ds-opt"><input type="radio" name="design" value="dawn"><span class="ds-name">Dawn</span><span class="ds-idea">A printed programme at first light</span></label>
+        <label class="ds-opt"><input type="radio" name="design" value="scripts"><span class="ds-name">Scripts</span><span class="ds-idea">The names in their own script, large and quiet</span></label>
+        <label class="ds-opt"><input type="radio" name="design" value="atlas"><span class="ds-name">Atlas</span><span class="ds-idea">The data map first, the films beside it</span></label>
+      </fieldset>
+    </details>
+  </div>
+  <details class="family-credit">
+  <summary>Sovereign Website</summary>
+  <ul>
+    <li><a href="/start/">Start here</a></li>
+    <li><a href="/agents/">Use with your AI</a></li>
+    <li class="family-gap"><a href="/admin/">How this site was made</a></li>
+    <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
+    <li><a href="https://sovereignwebsite.org/">Principles</a></li>
+    <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
+    <li><a href="https://hub.sovereignweb.site/">Hub</a></li>
+    <li><a href="https://agents.sovereignweb.site/">Agents</a></li>
+    <li><a href="https://vault.sovereignwebsite.site/">Vault</a></li>
+    <li><a href="https://agenticcells.ai/">AgentiCCells</a></li>
+    <li><a href="https://riskmandate.ai/">RiskMandate</a></li>
+    <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
+  </ul>
+</details>
+</div>
+</header>
+<main id="main">
+<section class="band hero hero--small" aria-labelledby="h1">
+<div class="in">
+  <p class="eyebrow">Blocks: a proposal</p>
+  <h1 id="h1">The data map, as stories</h1>
+  <p class="lede">A proposed way into the same data as the <a href="/map/">data map</a>: guided stories that walk through it a step at a time, a focus that gathers each point's connections around it, and lenses that regroup the whole map by kind or by source. Every connection keeps its source.</p>
+</div>
+</section>
+<section class="band" aria-labelledby="gx-h">
+<div class="in in--wide">
+  <h2 id="gx-h" class="visually-hidden">The explorer</h2>
+  <div data-gx><p class="gx-nojs">The explorer needs JavaScript. The <a href="/map/">data map page</a> has a full text version of the same data.</p></div>
+  <p class="gx-about">A web block proposed by account A for the film team to take, change or leave; not part of the main pages. Code and how to embed it: <a href="https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage">blocks/web/graph-explorer</a>. Data: <a href="/data/graph.json">graph.json</a>, read 29 November 2026. A diagram, not a map of borders.</p>
+</div>
+</section>
+</main>
+<footer class="site-foot">
+<div class="foot-in">
+  <p class="foot-brand"><span class="brand-mark" aria-hidden="true"></span>One string, many fields</p>
+  <ul class="foot-lines">
+    <li>A draft for review; not yet approved by the Seven Sisters Conservatoire</li>
+    <li>Made by the Studio's agents for a volunteer's planning</li>
+    <li>Drawn in code · voices made by AI</li>
+    <li>No cookies, no tracking</li>
+  </ul>
+  <p class="foot-note">This is not the conservatoire's website and does not speak for it. Its own page for the 2027 events: <a href="https://sevensistersconservatoire.org/get-involved/">sevensistersconservatoire.org/get-involved</a>. Owner of this site: Dinis Cruz. Fonts: Inter and Noto Sans Bengali, under the <a href="/assets/fonts/OFL-NotoSansBengali.txt">SIL Open Font License</a>.</p>
+  <nav class="site-links" aria-label="About this site">
+    <a href="/video/#main">Every version</a>
+    <a href="/board/">Board</a>
+    <a href="/join/">Join the cell</a>
+    <a href="/start/">Start here</a>
+    <a href="/agents/">Use with your AI</a>
+    <a href="/admin/">How this site was made</a>
+    <a href="/policy/">How this site is governed</a>
+  </nav>
+  <p class="foot-src">Source: <a href="https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage">github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage</a></p>
+</div>
+</footer>
+</body>
+</html>

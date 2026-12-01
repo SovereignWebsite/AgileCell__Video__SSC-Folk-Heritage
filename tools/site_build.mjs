@@ -374,6 +374,10 @@ for (const [dir, ver, slug] of DRAFTS) {
 // and is linked from nowhere in the main navigation: the requester's agents choose what to bring into the films and pages.
 cpSync('blocks/scenes', 'site/lab', { recursive: true });
 cpSync('blocks/lab/harness.js', 'site/lab/harness.js');
+// the graph explorer (a web block): an animated, story-led proposal for the data map, at /blocks/graph/
+mkdirSync('site/blocks/graph', { recursive: true });
+cpSync('blocks/web/graph-explorer/demo.html', 'site/blocks/graph/index.html');
+for (const f of ['explorer.js', 'explorer.css']) cpSync(`blocks/web/graph-explorer/${f}`, `site/blocks/graph/${f}`);
 const labList = [...J('blocks/scenes/scenes.json').scenes, ...J('blocks/lab/film-scenes.json').scenes];
 write('site/lab/scenes.json', JSON.stringify({ about: 'Built by tools/site_build.mjs from blocks/scenes/scenes.json and blocks/lab/film-scenes.json.', scenes: labList }, null, 1) + '\n');
 write('site/blocks/index.html', shell({
@@ -383,6 +387,9 @@ write('site/blocks/index.html', shell({
 <div class="mark">Blocks: ideas for the film team</div>
 <h1>Blocks</h1>
 <p class="lede">Reusable pieces, proposed by account A for the requester's team to take, change or leave. Each scene block draws one moment of a film from data, the same frame for the same time, and any film in this cell can use it by naming it in its scenes.json. Nothing here is part of a film until the film team brings it in. Code: the <code>blocks/</code> folder of <a href="${REPO}">the cell's repository</a>.</p>
+<h2 id="web">Web blocks</h2>
+<ul><li><a href="/blocks/graph/">Graph explorer</a>: the data map with guided stories (Kushan Gaan, Oi Nitom, what links them, the 2027 workshop), focus, lenses, filters, search and a full text version.</li></ul>
+<h2 id="scenes">Scene blocks</h2>
 <section class="player" data-lab aria-label="Scene lab">
 <h2 data-role="title">Loading a scene</h2>
 <p data-role="beat"></p>
