@@ -1,6 +1,5 @@
 {
  "about": "Built by tools/site_build.mjs: the blocks (account A's proposals) and the films' drafts, for the /blocks/ page.",
- "built": "2026-12-01T12:11:56.940Z",
  "scene_blocks": [
   {
    "id": "ssc3-open",
@@ -57,20 +56,20 @@
    "title": "The first team, and the line it never crosses",
    "beat": "Eighteen agent lights gather round a conductor light, each with its own job card, and the three named roles light (0 to 8 s); then a wall of glass: the team reaches for an envelope, a notice, a pen and a coin and is stopped each time, and one amber person-light takes all four (8 to 16 s).",
    "path": "blocks/scenes/tw-team",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:12:14+00:00",
+   "commit": "6a0a542",
+   "author": "Claude",
+   "change": "Blocks tw-team and tw-week for film 4: the team of 18 round a conductor and the four things agents never do; the five-step week (ask, work, answer, decide, report), placeholders labelled"
   },
   {
    "id": "tw-week",
    "title": "How a week runs: ask, work, answer, decide, report",
    "beat": "A person asks in a redrawn chat (placeholder, labelled) and the concierge picks it up within the hour (0 to 6.4 s); an agent works within its written rules in one tracker and one folder (6.4 to 11 s); it answers in the thread with links and logs its run (11 to 14.6 s); a person approves, changes or drops it and merges a reviewed pull request (14.6 to 18.8 s); every Friday a one-page status (18.8 to 24 s).",
    "path": "blocks/scenes/tw-week",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:12:14+00:00",
+   "commit": "6a0a542",
+   "author": "Claude",
+   "change": "Blocks tw-team and tw-week for film 4: the team of 18 round a conductor and the four things agents never do; the five-step week (ask, work, answer, decide, report), placeholders labelled"
   }
  ],
  "film_scenes": [
@@ -180,19 +179,19 @@
    "title": "Brahmaputra: River of Songs",
    "version": "v0.3",
    "url": "/drafts/film3-v0.3/",
-   "seconds": 88.2,
+   "seconds": 84.3,
    "components": [
     "ssc3-open",
     "ssc3-river",
     "ssc3-four",
     "ssc3-suite"
    ],
-   "voiced": false,
+   "voiced": true,
    "path": "film3/v0.3",
-   "changed": "2026-12-01T10:53:06+00:00",
-   "commit": "46a0025",
-   "author": "productions.brahmaputra",
-   "change": "Film 3 v0.3: say fields from the requester's respellings; all eight lines to be voiced (R4)"
+   "changed": "2026-12-01T12:08:04+00:00",
+   "commit": "e793d0b",
+   "author": "voice",
+   "change": "Film 3 v0.3 voiced in Mondweep's voice: eight lines, 84.3 s (R4)"
   },
   {
    "id": "film4-v0.1",
@@ -205,10 +204,10 @@
    ],
    "voiced": false,
    "path": "film4/v0.1",
-   "changed": "2026-12-01T11:59:56+00:00",
-   "commit": "af672e3",
+   "changed": "2026-12-01T12:03:33+00:00",
+   "commit": "c7a0942",
    "author": "productions.two-teams",
-   "change": "Film 4: say fields follow the new call to action; voice@ asked to voice in Mondweep's voice (R8)"
+   "change": "Film 4: checked names in the say fields; voice label with Mondweep's consent"
   },
   {
    "id": "film4-elevator-v0.1",
@@ -219,10 +218,10 @@
    "components": [],
    "voiced": false,
    "path": "film4/elevator/v0.1",
-   "changed": "2026-12-01T11:59:56+00:00",
-   "commit": "af672e3",
+   "changed": "2026-12-01T12:03:33+00:00",
+   "commit": "c7a0942",
    "author": "productions.two-teams",
-   "change": "Film 4: say fields follow the new call to action; voice@ asked to voice in Mondweep's voice (R8)"
+   "change": "Film 4: checked names in the say fields; voice label with Mondweep's consent"
   },
   {
    "id": "film6-v0.1",

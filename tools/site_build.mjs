@@ -414,7 +414,6 @@ const lastChange = (p) => { try { return execFileSync('git', ['log', '-1', '--fo
 const withGit = (o, p) => { const [date, commit, author, subject] = lastChange(p); return { ...o, path: p, changed: date || null, commit: commit || null, author: author || null, change: subject || null }; };
 const catalogue = {
   about: 'Built by tools/site_build.mjs: the blocks (account A\'s proposals) and the films\' drafts, for the /blocks/ page.',
-  built: new Date().toISOString(),
   scene_blocks: J('blocks/scenes/scenes.json').scenes.map((x) => withGit(x, `blocks/scenes/${x.id}`)),
   film_scenes: J('blocks/lab/film-scenes.json').scenes.map((x) => withGit(x, `film/scenes/${x.id}`)),
   web_blocks: [withGit({ id: 'graph-explorer', title: 'Graph explorer', url: '/blocks/graph/', beat: 'The data map with guided stories, focus, lenses, filters, search and a text version.' }, 'blocks/web/graph-explorer')],
