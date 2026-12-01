@@ -189,9 +189,9 @@
   },
   {
    "id": "B30",
-   "column": "todo",
+   "column": "doing",
    "what": "Film 5: 'From the Brahmaputra to the Thames' (London river story for Assam)",
-   "owner": "film lead"
+   "owner": "productions.river"
   },
   {
    "id": "B31",

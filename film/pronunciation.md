@@ -34,6 +34,10 @@ The Studio voice (an AI voice) says these names. Each must be checked by the req
 | Bernardi | film 3 | yes | ber-NAR-dee (/bɛrˈnɑːrdi/); British /bɜːˈnɑːdi/ also fine | Mondweep, 1 Dec 2026 (Gemini guide) |
 | Bhupen Hazarika | film 3 | yes | BHOO-pen hoh-ZOH-ree-kah (/ˈbʰuːpɛn hɔˈzɔrɪkɑː/): aspirated bh; the Assamese reading of Hazarika, for an Assamese audience (general: hah-ZAH-ree-kah) | Mondweep, 1 Dec 2026 (Gemini guide) |
 | Mahabahu Brahmaputra | film 3 | yes | mah-hah-BAH-hoo brah-mah-POO-trah (/mɑːhɑːˈbɑːhuː ˌbrɑːməˈpuːtrə/): dental t in "putra" | Mondweep, 1 Dec 2026 (Gemini guide) |
+| Paul Robeson | film 5 | yes | the voice's own reading for now (likely ROHB-sun) | to check by Mondweep |
+| Zubeen Garg | film 5 | yes | the voice's own reading for now (likely ZOO-been GARG) | to check by Mondweep |
+| Bistirno Parore | film 5 | yes | the voice's own reading for now (likely bis-TEER-noh pah-ROH-reh) | to check by Mondweep |
+| O Ganga Behti Ho Kyun | film 5 | on screen |  | to check by Mondweep (spelling) |
 
 ## Film 3 names (1 Dec, ssc.conductor for the requester)
 The requester supplied respellings and IPA for film 3's new names on 1 Dec 2026, from a guide made with Gemini (an AI). They are the voice's guide now; a Bodo and an Assamese speaker should confirm them before release where they can. Where the native reading differs, the film uses the respelling in the table: BOH-doh for Bodo (the usual English reading; natively closer to BOH-roh) and the Assamese hoh-ZOH-ree-kah for Hazarika. If the voice supports SSML, the IPA can be given in `<phoneme alphabet="ipa">` tags.
@@ -60,3 +64,6 @@ New names in film 6, "Bagurumba" (film6/v0.1/scenes.json). Until Mondweep (or a 
 | Bwisagu | 6 | yes (dance) | the voice's own reading | to check by Mondweep |
 | Bodoland | 6 | yes (centenary) | the voice's own reading | to check by Mondweep |
 | Sangeet Natak Akademi | 6 | yes (award) | the voice's own reading | to check by Mondweep |
+
+## Film 5 names (1 Dec, productions.river)
+Film 5, "From the Brahmaputra to the Thames", adds Paul Robeson, Zubeen Garg and Bistirno Parore (spoken) and the Hindi title "O Ganga Behti Ho Kyun" (on screen). The "likely" readings in the table are guesses, not checks: they are not in any `say` field. Mondweep, please give respellings (and the spelling of the two song titles you prefer); until then the voice reads them its own way and the film does not say they are checked.
