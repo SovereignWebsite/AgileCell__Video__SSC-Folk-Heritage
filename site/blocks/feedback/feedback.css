@@ -1,0 +1,40 @@
+/* Feedback panel and comment boxes (feedback.js). Uses the site's design tokens where they exist, with fallbacks, so it
+   sits in any of the five designs and on a page without site.css. Apache-2.0. */
+.fb-panel, .fb-box { --fb-ink: var(--ink, #f3ead8); --fb-muted: var(--muted, #a3abc0); --fb-bg: var(--bg, #12142e); --fb-surface: var(--surface, #1c1f45);
+  --fb-line: var(--line, #3a3f72); --fb-accent: var(--accent, #f2b45a); --fb-on-accent: var(--on-accent, #12142e); --fb-focus: var(--focus, #f2b45a);
+  --fb-radius: var(--radius, 10px); color: var(--fb-ink); text-align: left; overflow-wrap: anywhere; }
+.fb-panel { background: var(--fb-surface); border: 1px solid var(--fb-line); border-radius: var(--fb-radius); padding: 1rem 1.1rem; max-width: 46rem; }
+.fb-panel h2 { margin: 0 0 .4rem; font-size: 1.25rem; }
+.fb-panel h3 { margin: .2rem 0 .3rem; font-size: 1.05rem; }
+.fb-panel p, .fb-box p { margin: .4rem 0; }
+.fb-state strong { color: var(--fb-accent); }
+.fb-steps { padding-left: 1.4rem; margin: .6rem 0 0; }
+.fb-steps > li { margin: 0 0 1rem; padding-left: .2rem; }
+.fb-enrol > summary, .fb-comment > summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; gap: .4rem; }
+.fb-enrol > summary { color: var(--fb-accent); }
+.fb-comment > summary { display: inline-flex; padding: .3rem .9rem; border: 1px solid var(--fb-line); border-radius: 999px; }
+.fb-comment[open] > summary { border-color: var(--fb-accent); margin-bottom: .5rem; }
+.fb-panel label, .fb-box label:not(.fb-filelabel) { display: block; font-weight: 600; margin: .6rem 0 .25rem; }
+.fb-panel textarea, .fb-box textarea, .fb-box select { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; color: var(--fb-ink); background: var(--fb-bg);
+  border: 1px solid var(--fb-line); border-radius: 6px; padding: .5rem .6rem; min-height: 44px; }
+.fb-out { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .8rem !important; }
+.fb-row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.fb-btn { display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: .95rem; min-height: 44px; padding: .4rem 1rem; border-radius: 999px;
+  border: 1px solid var(--fb-line); background: transparent; color: var(--fb-ink); cursor: pointer; }
+.fb-btn:hover { border-color: var(--fb-accent); }
+.fb-primary { background: var(--fb-accent); color: var(--fb-on-accent); border-color: var(--fb-accent); font-weight: 600; }
+.fb-btn[disabled] { opacity: .6; cursor: progress; }
+.fb-filelabel { position: relative; overflow: hidden; }
+.fb-file { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+.fb-filelabel:focus-within, .fb-btn:focus-visible, .fb-panel summary:focus-visible, .fb-box summary:focus-visible,
+.fb-panel textarea:focus-visible, .fb-box textarea:focus-visible, .fb-box select:focus-visible, .fb-link:focus-visible { outline: 3px solid var(--fb-focus); outline-offset: 2px; }
+.fb-qr { display: block; width: min(256px, 100%); height: auto; image-rendering: pixelated; background: #fff; padding: 8px; border-radius: 4px; margin: .5rem 0; }
+.fb-video { display: block; width: 100%; max-width: 360px; border-radius: 6px; background: #000; margin: .5rem 0; }
+.fb-meta { color: var(--fb-muted); font-size: .9rem; }
+.fb-bad { color: var(--fb-ink); border-left: 3px solid var(--fb-accent); padding-left: .5rem; }
+.fb-hint { color: var(--fb-muted); font-size: .95rem; }
+.fb-link { color: var(--fb-accent); font-weight: 600; }
+.fb-hint a { color: var(--fb-accent); }
+.fb-subject { font-weight: 600; }
+.fb-vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.fb-panel [hidden], .fb-box [hidden] { display: none !important; }
