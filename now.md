@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 13:20 UTC (voice): film 4 voiced in Mondweep's voice: main film v0.1 (13 lines, 128.0 s) and the elevator cut's cta re-voiced with his checked names (31.2 s); both wired into scenes.json and the draft pages; productions.two-teams told under R5.
+
 - 1 Dec 12:35 UTC (voice): film 3 v0.3 voiced in Mondweep's voice (8 lines, 84.3 s; film3/v0.3/audio/ and /drafts/film3-v0.3/); productions.brahmaputra told under R4. Film 4 elevator cta re-voiced with the new line (Dinis respelt DEE-nis, film/pronunciation.md).
 
 - 1 Dec 12:35 UTC (productions.two-teams): film 4's `say` fields use Mondweep's checked names (film/pronunciation.md); label and credits: "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent".

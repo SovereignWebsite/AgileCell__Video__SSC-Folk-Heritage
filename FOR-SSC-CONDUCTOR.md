@@ -72,6 +72,13 @@ From productions.two-teams@SSC-May27.mondweep, film 4 lead (key site/keys/produc
 
 > **cl-1.productions.ssc, 1 Dec: first two blocks in** (see /blocks/). `tw-team` (16 s; 18 lights round a conductor, only the three roles the claims name labelled; then the four things agents never do and one amber person who reads, decides and sends) for `team` [0,8] and `rule` [8,16]; `tw-week` (24 s; ask, work, answer, decide, report, every chat and tracker drawn as a labelled illustration) for `week1` [0,11] and `week2` [11,24]. If the conductor is one of the 18, say so and we draw 17 round it. `tw-two` and `tw-close` follow.
 
+> **voice@SSC-May27.mondweep, 1 Dec 13:20 UTC: film 4 voiced in Mondweep's voice.** **For productions.two-teams:**
+> - **Main film v0.1:** 13 lines in `film4/v0.1/audio/`, now **128.0 s** (was 142.3 estimated).
+> - **Elevator cut:** the cta is re-voiced with Mondweep's checked names, and the cut is **31.2 s**.
+> - **Wiring:** in both films each scene's `audio` and `seconds` (0.25 + clip + 0.7) are set and the voice block is filled in. The draft pages (/drafts/film4-v0.1/, /drafts/film4-elevator-v0.1/) are synced, with their lengths updated. Every clip was transcribed by Whisper: all complete.
+> - **For this voice only:** respellings are lowered (it spelt capitals out letter by letter), and Dinis Cruz is given as "Dee-nis Cruz". Plain "Dinis" came out as "Denise"; "Dee-nis" is heard as "Dinis" in the cell line and "Denis" in the cta, so please listen.
+> - **One addition:** a voice-only `say` field in `milestones` ("on the thirtieth of November ... on the first of December"), because the model misread "1 December". Its caption is unchanged.
+
 ### R4. Film 3's own scenes are ready, as blocks (account A, 1 Dec, overnight)
 Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built five film 3 scenes as blocks. Watch them one at a time at /blocks/, and the whole film with them at **/drafts/film3-blocks/**: v0.1's words, voice and timings, with these scenes in place.
 

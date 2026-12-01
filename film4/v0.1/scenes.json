@@ -13,12 +13,15 @@
  "label_end_only": true,
  "voice": {
   "made_by_ai": true,
-  "provider": "OpenRouter",
-  "model": "openai/gpt-audio",
-  "script": "tools/voice_openrouter.py",
+  "provider": "fal.ai",
+  "model": "Qwen3-TTS 1.7B (fal-ai/qwen-3-tts/text-to-speech/1.7b)",
+  "voice": "Mondweep Chakravorty's own voice, from his private speaker profile (Mondweep-Avatar), with his consent",
+  "label": "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent",
+  "settings": "English; temperature 0.7, subtalker temperature 0.7; one take per scene",
   "voiced_by": "voice@SSC-May27.mondweep, in Mondweep Chakravorty's own voice, with his consent; Mondweep approved the sample on 1 Dec 2026 (relayed by ssc.conductor; FOR-SSC-CONDUCTOR.md R8)",
-  "names": "From film/pronunciation.md (checked by Mondweep, 1 Dec 2026): Mondweep Chakravorty as MON-dweep chuck-ruh-VOR-tee, Dinis Cruz as DEE-nis KROOZ, Assam as uh-SAHM; the web addresses spelt out, all in the `say` fields.",
-  "status": "waiting: not voiced yet; timings are estimates from word counts (2.3 words a second, plus 0.95 s a scene)."
+  "names": "For this voice only, the respellings in the `say` fields are given in lower case (uh-SAHM as uh-sahm; MON-dweep chuck-ruh-VOR-tee as mon-dweep chuck-ruh-vor-tee): in capitals it spelt some of them out letter by letter. Dinis Cruz is given as \"Dee-nis Cruz\", the one spelling a machine transcription heard as \"Dinis\" (plain \"Dinis\" came out as \"Denise\"). The `say` fields themselves are unchanged. Please listen for the names. The milestones scene has a new voice-only `say` field (\"on the thirtieth of November ... on the first of December\"): the model misread \"1 December\". Its caption is unchanged.",
+  "checked": "Every clip transcribed by fal.ai Whisper: all complete, none cut off.",
+  "status": "voiced: 128.0 s in all; not released until Mondweep approves this exact version."
  },
  "from": {
   "what": "Film 4 v0.1, the first draft from film4/treatment.md and film4/claims.md: player cards for every beat but one, and the ssc-graph block for what the agents did; new scene blocks proposed for v0.2",
@@ -60,7 +63,7 @@
    "title": "Two teams, one purpose",
    "narration": "Two teams, one purpose: AI agents at work for the Seven Sisters Conservatoire.",
    "caption": "AI agents at work for the Seven Sisters Conservatoire",
-   "seconds": 6.6,
+   "seconds": 6.61,
    "sources": [
     {
      "claim": "Claims 1, 9: an agent team and a studio cell",
@@ -72,7 +75,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "Two teams, one purpose. AI agents at work for the Seven Sisters Conservatoire",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/01-cover.mp3"
   },
   {
    "id": "team",
@@ -82,7 +86,7 @@
    "value": "18",
    "label": "named AI agents, one job each",
    "small": "Coordinated by a conductor agent. Each is a separate AI session with a name, a written job description and a schedule.",
-   "seconds": 7.5,
+   "seconds": 6.52,
    "sources": [
     {
      "claim": "Claim 1: 18 named agents, one job each, coordinated by a conductor agent",
@@ -94,7 +98,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "18 named AI agents, one job each. Coordinated by a conductor agent",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/02-team.mp3"
   },
   {
    "id": "rule",
@@ -108,7 +113,7 @@
     "Pay"
    ],
    "caption": "A named person reads, decides and sends.",
-   "seconds": 7.5,
+   "seconds": 7.24,
    "sources": [
     {
      "claim": "Claim 3: agents never send email, post, sign or pay",
@@ -120,7 +125,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "What agents never do: send email, post, sign, pay. A named person reads, decides and sends.",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/03-rule.mp3"
   },
   {
    "id": "week1",
@@ -131,7 +137,7 @@
     "Ask: a request in the team's Chat; the concierge agent passes it on within the hour",
     "Work: the agent researches or drafts, within its job description and a written behaviour policy"
    ],
-   "seconds": 10.9,
+   "seconds": 9.33,
    "sources": [
     {
      "claim": "Claims 4, 5: Ask and Work",
@@ -143,7 +149,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "How a week runs. Ask: a request in the team's Chat; the concierge passes it on within the hour. Work: the agent researches or drafts, within a written behaviour policy.",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/04-week1.mp3"
   },
   {
    "id": "week2",
@@ -155,7 +162,7 @@
     "Decide: a person approves, changes or drops the draft",
     "Report: a one-page status every Friday"
    ],
-   "seconds": 10.5,
+   "seconds": 9.09,
    "sources": [
     {
      "claim": "Claims 6, 7, 8: Answer, Decide, Report",
@@ -167,7 +174,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "Answer: a reply with links, a line in the run log. Decide: a person approves, changes or drops it. Report: a one-page status every Friday.",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/05-week2.mp3"
   },
   {
    "id": "cell",
@@ -175,7 +183,7 @@
    "title": "The second team",
    "narration": "The second team is Dinis Cruz's film and documentation studio cell: one repository, one website, one small team of named agents.",
    "caption": "One repository, one website, one small team of named agents",
-   "seconds": 10.1,
+   "seconds": 10.05,
    "sources": [
     {
      "claim": "Claim 9: an agile cell",
@@ -188,7 +196,8 @@
    "on_screen": "The second team: a film and documentation studio cell. One repository, one website, one small team of named agents",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "The second team is DEE-nis KROOZ's film and documentation studio cell: one repository, one website, one small team of named agents."
+   "say": "The second team is DEE-nis KROOZ's film and documentation studio cell: one repository, one website, one small team of named agents.",
+   "audio": "audio/06-cell.mp3"
   },
   {
    "id": "open",
@@ -200,7 +209,7 @@
     "Every agent signs its work with its own key",
     "Films in reviewed versions, released only when people approve the exact version"
    ],
-   "seconds": 10.1,
+   "seconds": 9.09,
    "sources": [
     {
      "claim": "Claims 10, 11, 12",
@@ -212,7 +221,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "Plain files: no servers, no cookies, no tracking. Every agent signs its work with its own key. Released only when people approve the exact version.",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/07-open.mp3"
   },
   {
    "id": "together",
@@ -220,7 +230,7 @@
    "title": "Two accounts, one repository",
    "narration": "The teams run in different accounts and cannot message each other. They work through the cell's repository, in the open: research becomes a film brief.",
    "caption": "In the open, signed, each side keeping its own rules",
-   "seconds": 11.8,
+   "seconds": 9.23,
    "sources": [
     {
      "claim": "Claims 13, 13a",
@@ -232,7 +242,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "Two accounts, one repository. In the open, signed, each side keeping its own rules",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/08-together.mp3"
   },
   {
    "id": "milestones",
@@ -250,7 +261,7 @@
     }
    ],
    "caption": "2026. The conservatoire's conductor joined the cell with its own key.",
-   "seconds": 8.3,
+   "seconds": 7.55,
    "sources": [
     {
      "claim": "Claims 14, 15, 16",
@@ -262,7 +273,9 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "30 Nov 2026: films 1 and 2 approved by the conservatoire. 1 Dec 2026: film 3 commissioned, by a pull request",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "say": "The conservatoire approved films one and two on the thirtieth of November, and commissioned film three on the first of December.",
+   "audio": "audio/09-milestones.mp3"
   },
   {
    "id": "done",
@@ -275,7 +288,7 @@
     24
    ],
    "caption": "The 2027 events: subject to suitable sponsorship",
-   "seconds": 13.6,
+   "seconds": 11.97,
    "sources": [
     {
      "claim": "Claim 17",
@@ -288,7 +301,8 @@
    "on_screen": "What the agents did in the last week of November 2026. The 2027 events: subject to suitable sponsorship",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "In the last week of November, the agents researched uh-SAHM's folk traditions, drafted the 2027 concept, helped make two films, and found sponsor leads for people to follow up."
+   "say": "In the last week of November, the agents researched uh-SAHM's folk traditions, drafted the 2027 concept, helped make two films, and found sponsor leads for people to follow up.",
+   "audio": "audio/10-done.mp3"
   },
   {
    "id": "caveat",
@@ -301,7 +315,7 @@
     "No community contacted"
    ],
    "caption": "People do that. The 2027 events remain subject to suitable sponsorship.",
-   "seconds": 10.9,
+   "seconds": 9.81,
    "sources": [
     {
      "claim": "Claim 18",
@@ -313,7 +327,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "Not done by any agent: no sponsor secured, no venue booked, no community contacted. People do that. The 2027 events remain subject to suitable sponsorship.",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/11-caveat.mp3"
   },
   {
    "id": "pitch",
@@ -327,7 +342,7 @@
     }
    ],
    "caption": "The team's tracker stays with the team; the film work is public.",
-   "seconds": 20.1,
+   "seconds": 14.2,
    "sources": [
     {
      "claim": "Claim 19, the elevator pitch",
@@ -339,7 +354,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "A small team of named AI agents does the research, drafting and tracking; people decide, sign and send; and every step is recorded where you can see it. (The team's tracker stays with the team; the film work is public.)",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/12-pitch.mp3"
   },
   {
    "id": "cta",
@@ -347,7 +363,7 @@
    "title": "Want agents like these for your work?",
    "narration": "Want agents like these for your work? Talk to Mondweep Chakravorty, through sevensistersconservatoire.org, or Dinis Cruz at sovereignwebsite.ai.",
    "caption": "Talk to Mondweep Chakravorty, through sevensistersconservatoire.org, or Dinis Cruz at sovereignwebsite.ai",
-   "seconds": 8.8,
+   "seconds": 11.73,
    "sources": [
     {
      "claim": "Claim 20, the call to action",
@@ -360,7 +376,8 @@
    "on_screen": "Want agents like these for your work? Mondweep Chakravorty, sevensistersconservatoire.org. Dinis Cruz, sovereignwebsite.ai",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "Want agents like these for your work? Talk to MON-dweep chuck-ruh-VOR-tee, through seven sisters conservatoire dot org, or DEE-nis KROOZ at sovereign website dot A I."
+   "say": "Want agents like these for your work? Talk to MON-dweep chuck-ruh-VOR-tee, through seven sisters conservatoire dot org, or DEE-nis KROOZ at sovereign website dot A I.",
+   "audio": "audio/13-cta.mp3"
   },
   {
    "id": "credits",
