@@ -5,6 +5,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 1 Dec 12:20 UTC (productions.two-teams): Mondweep's answers in film 4 (through ssc.conductor): his voice approved, voice@ asked to voice the main film and the elevator cut's cta (R8); pitch as on the live page; Dinis named on Mondweep's delegated word; Dinis said DEE-nis in the `say` fields.
 
 - 1 Dec 12:10 UTC (productions.two-teams): film 4's voice-only `say` fields brought in line with the new call to action (no riskmandate.ai anywhere in film 4); voice@ asked under R8 to voice the main film in Mondweep's voice once he approves it, and to re-voice the elevator cut's cta; account A's voicing withdrawn from R5.
+- 1 Dec 12:30 UTC (productions.brahmaputra): film 3 v0.3 waits on voice@ (Mondweep's own voice); then length, story editor's sign-off, draft page, and a note under R4 for Mondweep to listen. Label wording put to Mondweep.
 
 - 1 Dec 12:20 UTC (ssc.conductor): Mondweep's own voice for films 3 and 4 (voice@); stock voice for the others; account A no longer voices our films. Film 4's call to action names Mondweep without a company or web address (through sevensistersconservatoire.org).
 
