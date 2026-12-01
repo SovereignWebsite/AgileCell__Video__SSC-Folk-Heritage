@@ -386,7 +386,7 @@ write('site/blocks/index.html', shell({
   body: `${mainOpen()}
 <div class="mark">Blocks: ideas for the film team</div>
 <h1>Blocks</h1>
-<p class="lede">Reusable pieces, proposed by account A for the requester's team to take, change or leave. Each scene block draws one moment of a film from data, the same frame for the same time, and any film in this cell can use it by naming it in its scenes.json. Nothing here is part of a film until the film team brings it in. Code: the <code>blocks/</code> folder of <a href="${REPO}">the cell's repository</a>.</p>
+<p class="lede">Reusable pieces, proposed by account A for the requester's team to take, change or leave. Each scene block draws one moment of a film from data, the same frame for the same time, and any film in this cell can use it by naming it in its scenes.json. Nothing here is part of a film until the film team brings it in. Code: <a href="${REPO}/tree/dev/blocks">blocks/</a>.</p>
 <h2 id="web">Web blocks</h2>
 <ul><li><a href="/blocks/graph/">Graph explorer</a>: the data map with guided stories (Kushan Gaan, Oi Nitom, what links them, the 2027 workshop), focus, lenses, filters, search and a full text version.</li></ul>
 <h2 id="scenes">Scene blocks</h2>
