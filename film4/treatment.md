@@ -79,3 +79,14 @@ The other blocks (ssc3-open, ssc3-river, ssc3-four, ssc3-suite) and film 1's sce
 ## Still open
 - Length: about 142 s by estimate, under the 150 s ceiling but above "about 2 minutes". If the voice runs long, trim "together" and "done" first.
 - The four scene blocks for v0.2 (account A, R5).
+
+## v0.2 (1 Dec, at Mondweep's word, through ssc.conductor)
+
+Mondweep is happy with his voice and asked for a less robotic reading. v0.1 stays as it is.
+- **The steps:** week1 and week2 become one scene, "steps", in Mondweep's wording, one numbered step per line: "Step 1: Ask: A request from a person goes into the team's Chat; within the hour, the concierge agent passes it on. Step 2: Work: the agent researches or drafts. Step 3: Answer: it replies with links and logs the run. Decide: a person approves, changes or drops it. Step 4: Report: a status every Friday." (He typed "A request like from a person"; "like" read as a slip.)
+- **Pauses:** every scene has `say_lines`: each sentence or phrase is voiced as its own clip, and the clips are joined into the scene's one clip with the silence in each line's `pause_after` (0.3 to 0.7 s; after a step's name 0.4 s, between steps 0.7 s). The player plays one clip a scene, so the pauses live inside the clip. Between scenes: lead 0.35 s and tail 0.9 s (v0.1: 0.25 and 0.7).
+- **Trim:** "together" drops "research becomes a film brief", to stay under 150 s.
+- **Elevator cut v0.2:** the same pauses; about 35 s by estimate.
+- Labels and credits unchanged. Every line is speech only: no laughter or other non-speech sounds.
+
+Length by estimate: main about 148 s; elevator about 35 s. Draft pages: /drafts/film4-v0.2/ and /drafts/film4-elevator-v0.2/.
