@@ -20,9 +20,9 @@ The Studio voice (an AI voice) says these names. Each must be checked by the req
 | Ahu | 2 | yes | AH-hoo | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
 | Dhemaji, Lakhimpur, Majuli | 2 | on screen |  |  |
 | Ramayana | 1 | yes (scene night) | rah-MAH-yuh-nuh: stress on the long second "MAH"; the last two syllables short and light ("yuh-nuh"), never "ram-uh-YAH-nuh" | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
-| Brahmaputra | 2 | yes (scene river) | BRAH-muh-POO-truh: "poo" short, as in "put"; the final "truh" light | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
+| Brahmaputra | 2 | yes (scene river) | BRAH-muh-POO-truh, IPA /brɑːməˈpuːtrə/: stress on "poo"; the final "truh" light | Mondweep (requester, interim cultural adviser), 29 Nov 2026; IPA from Mondweep, 1 Dec 2026 |
 | Guwahati | 3 | yes (scenes workshop, involved) | goo-WAH-huh-tee: "goo" short, as in "good"; nearly even stress, never "GOO-uh-HAT-ee" | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
-| Assam | all | yes (cover, night, sowing, workshop) | uh-SAHM: stress on the second syllable, never "ASS-um" | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
+| Assam | all | yes (cover, night, sowing, workshop) | uh-SAM, IPA /əˈsæm/ (also heard: /ˈæsæm/): stress on the second syllable, "a" as in "cat"; never "ASS-um" | Mondweep (requester, interim cultural adviser), 29 Nov 2026; IPA from Mondweep, 1 Dec 2026 |
 | Bodo | 6 (film 3) | yes | BOH-doh (/ˈboʊdoʊ/); natively closer to BOH-roh with a light flapped r | Mondweep (requester), 1 Dec 2026, from a Gemini guide; to confirm with a Bodo speaker |
 | Bagurumba | film 3 | yes | bah-goo-ROOM-bah (/bɑːɡuˈruːmbɑː/): stress on the third syllable, "oo" as in food | Mondweep, 1 Dec 2026 (Gemini guide; Bodo speaker to confirm) |
 | kham | film 3 | yes | KAHM (/kʰɑːm/): aspirated k, rhymes with calm | Mondweep, 1 Dec 2026 (Gemini guide) |
