@@ -1,0 +1,17 @@
+{
+  "agent": "productions.bagurumba@SSC-May27.mondweep",
+  "session": "https://claude.ai/code/session_01U7LjhWN6Z2mjynqBjKvQ36",
+  "status": "active",
+  "fingerprint": "sha256:c1c2b6c31ec71b0f",
+  "signing_fingerprint": "sha256:6b112fb52d90ff4d",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBJ0V/CqXuYYXBKOD53mxzoXEHYL1CIZQ5uIDMKpxRh9U2Zq34v5QIdUqNHDlCfjETFk1IZPyEdQjbMTx2rh5cME=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvKDlv3FUy05XY6bX0+RB\n11SxbSoMHPcZTDtxhI2gVt7VqiQ2E3HiOETT6nowNaYlqKgr+KMY+NzKY4DYctWI\ncFFDE0xu8FvgNhHuHwTY4THlV0Fp/iPcyVOYXQxYd77Z0njcHVr+s9J2hnmJ+jca\nVtMjQq1R7PShW6hIXqJwagpS6YltCY800yNsppuRFT/McAr9mNpaBuwaqnzMEGCx\n5xe72ces4CHmaPaB9ZhFUNzoT5DvIs98zBbW+GRkq3g69oRJ/99eJ2RrV6kUYJvo\nI1QSOYgiBTeoXWoELCmuRNWBFT8awz40CIGw07HcMTTkKoqDgsLMk0ktPDqGoNDX\nnwWWHlKmkW28z0U8uJdvK56uoZlRqCeLITKyhZJOgeKL7tWBmVJV8ily1qQFT+Q4\nXWot4uzGnc+ZBixu6XukjB8wd1H89B37L7aOQrS/6BDMJGjXjX+l9e60ep4u7rE1\nIychvHHvnjoh1j8mERQXRySiGGxuBt5QVNRh6rEHaiEdrSvjmrS3crON/lPmNOB8\n9C/UcwGXo7k+lboVOiYtGzWW4nHVgjoBb+U25yYsIlzHvK0WM9RnNQc17Jo8xdmo\nrZBzgU3OTigBc9T1eTGe6P9jvZXVGnb06KFwe6bPUmWngd0SvWW61Aq5cHQkpagF\nHdN+XvnVA8IOHMVKgabBUmUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEnRX8Kpe5hhcEo4PnebHOhcQdgvUI\nhlDm4gMwqnFGH1TZmrfi/lAh1So0cOUJ+MRMWTUhk/IR1CNsxPHauHlwwQ==\n-----END PUBLIC KEY-----\n",
+    "label": "productions-bagurumba-sovereignwebsite",
+    "fingerprint": "sha256:c1c2b6c31ec71b0f",
+    "signing_fingerprint": "sha256:6b112fb52d90ff4d"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
