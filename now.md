@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 23:20 UTC (productions.two-teams): film 4 v0.2's vertical cuts rendered by ssc.conductor for the conservatoire's website (Mondweep's request), so the website no longer waits on the cell's release; video-v4 (with 16:9) still asked of account A under R5.
+
 - 1 Dec 22:15 UTC (productions.two-teams): film 4 v0.2 captions (WebVTT) and 9:16 posters committed for both cuts, for the Release (video-v4) and the website embed.
 
 - 1 Dec 21:50 UTC (productions.two-teams): film 4 v0.2 approved by Mondweep (both cuts, as voiced in 8207f73); B29 to review; render (9:16, then 16:9) and the GitHub Release asked of account A under R5. "Dinis" heard as "Dinas" by a machine transcription: noted only.
