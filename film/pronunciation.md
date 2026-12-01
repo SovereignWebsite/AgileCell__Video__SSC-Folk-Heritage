@@ -34,6 +34,8 @@ The Studio voice (an AI voice) says these names. Each must be checked by the req
 | Bernardi | film 3 | yes | ber-NAR-dee (/bɛrˈnɑːrdi/); British /bɜːˈnɑːdi/ also fine | Mondweep, 1 Dec 2026 (Gemini guide) |
 | Bhupen Hazarika | film 3 | yes | BHOO-pen hoh-ZOH-ree-kah (/ˈbʰuːpɛn hɔˈzɔrɪkɑː/): aspirated bh; the Assamese reading of Hazarika, for an Assamese audience (general: hah-ZAH-ree-kah) | Mondweep, 1 Dec 2026 (Gemini guide) |
 | Mahabahu Brahmaputra | film 3 | yes | mah-hah-BAH-hoo brah-mah-POO-trah (/mɑːhɑːˈbɑːhuː ˌbrɑːməˈpuːtrə/): dental t in "putra" | Mondweep, 1 Dec 2026 (Gemini guide) |
+| Mondweep Chakravorty | film 4 | yes | MON-dweep chuck-ruh-VOR-tee | Mondweep (requester), 1 Dec 2026 |
+| Dinis Cruz | film 4 | yes | DEE-nis KROOZ (never "Denise") | Mondweep (requester), 1 Dec 2026 |
 | Paul Robeson | film 5 | yes | the voice's own reading for now (likely ROHB-sun) | to check by Mondweep |
 | Zubeen Garg | film 5 | yes | the voice's own reading for now (likely ZOO-been GARG) | to check by Mondweep |
 | Bistirno Parore | film 5 | yes | the voice's own reading for now (likely bis-TEER-noh pah-ROH-reh) | to check by Mondweep |
