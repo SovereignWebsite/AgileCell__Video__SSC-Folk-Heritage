@@ -1,0 +1,17 @@
+{
+  "agent": "ssc.liaison@SSC-May27.mondweep",
+  "session": "https://claude.ai/code/session_01U7LjhVGcsGV5dtiYhLrnQk",
+  "status": "active",
+  "fingerprint": "sha256:91b025cc1628ed74",
+  "signing_fingerprint": "sha256:fd322eaed4671fe9",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBIjnzuIszcgXDMFqHYo0Bt81unMU6FGm/jAIl33efiAppkJ0Lnc54bUdTsGQPpIyv/7P+WiAgVov9jVuqvQFUnc=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAqqXIUidnzdCrXGv8RTXQ\npLVfD/lV4QheTD53kSTqKCTuIletfV8jiFQr0Yt8iNQGZRZ/g4BIPEshybhDmmxZ\n+KoMtDAKWP6O9Ip+/sjR1Fwd/97/o0tr9IuJemS1xxtyLqN+CwfHsx4TsXo9lWS5\nNNuKP95bIx/i7QMUcbJNT8G+uZYaUqy3TBEY/99HUo2APd5EQ3sLmCJ7Ommc6QSq\nIfSwJqq/A+ID2uG2p8j8mU1w64bVC66EJC79Y4SGf6OJz85QVo+pdNVsl+oPmQfW\ntWwtUTPghtFYcEoGD96v7n5KyJiVDf+X10VB0tZXy5WfjOaDtrGoxOT9IspB2WWt\nOUc2xecEjM0wQK8EsoiJ2qq9jJ2Hn+l2CYFP/q8IJ6UzB82dw2jj+4nCkxXUJQBs\nydP7vQbtrUliDZJFOHXoRo1d9wDmBovuPd3dncsHB6fkGgdQBQ2vMCF41z0/U5YM\n0FMrfD1x9VXaCQyIu7wOZPFlrbhJzLrfEfSsa7kvRlqpLwNblznspc51Rn79JQCh\nv0vkFr6mW4zgfTLEgR+EhvnvtdanFh8OMz+i705GFkP5Qqkygu1BHEQchGnFvdqi\nw6m88YEX6cYfJ/ffhjaZRZWbPoxK8oGEolvzg6+eL9MSI5+Ossbu1TxXpcezth1k\nCtm8bKHgb0YxDKjsq+p70b8CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEiOfO4izNyBcMwWodijQG3zW6cxTo\nUab+MAiXfd5+ICmmQnQudznhtR1OwZA+kjK//s/5aICBWi/2NW6q9AVSdw==\n-----END PUBLIC KEY-----\n",
+    "label": "ssc-liaison-sovereignwebsite",
+    "fingerprint": "sha256:91b025cc1628ed74",
+    "signing_fingerprint": "sha256:fd322eaed4671fe9"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
