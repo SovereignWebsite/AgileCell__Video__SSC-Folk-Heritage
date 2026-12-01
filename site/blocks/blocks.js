@@ -48,6 +48,9 @@ function beats(text) {
   return out;
 }
 
+// A good still: late in the first beat, once it has built up (the middle of a first beat is often still empty).
+const stillOf = (b) => b[0].from + (b[0].to - b[0].from) * 0.85;
+
 // ---------- scene modules, posters and contexts ----------
 const mods = new Map();
 const loadMod = (id) => { if (!mods.has(id)) mods.set(id, import(`/lab/${id}/scene.js`)); return mods.get(id); };
@@ -64,7 +67,7 @@ function poster(id) {
     let scene;
     try {
       scene = await mod.create({ canvas: gl, THREE, reduced: true });
-      const b = beats(mod.meta.beat), t = b.length ? (b[0].from + b[0].to) / 2 : mod.meta.seconds * 0.4;
+      const b = beats(mod.meta.beat), t = b.length ? stillOf(b) : mod.meta.seconds * 0.4;
       scene.render(t, 1280, 720); scene.render(t, 1280, 720);
       const out = el('canvas', { width: 640, height: 360 });
       out.getContext('2d').drawImage(gl, 0, 0, 640, 360);
@@ -119,7 +122,7 @@ async function playIn(card, item, kind) {
   const srcList = el('details', { class: 'bk-srcs' }, el('summary', { text: `Sources (${srcs.length})` }),
     el('ul', {}, srcs.map((s) => el('li', {}, s.claim ? `${s.claim}: ` : '', el('a', { href: s.url, text: s.title || s.url }), s.publisher ? ` (${s.publisher})` : ''))));
   panel.append(bar, beatList ? el('h4', { class: 'bk-mini-h', text: 'Its beats (choose one to jump there)' }) : '', beatList || '', srcList,
-    el('p', { class: 'bk-lab-link' }, el('a', { href: `/blocks/?scene=${encodeURIComponent(id)}${portrait ? '&portrait=1' : ''}`, text: 'Open it full size in the lab' })));
+    '');
   media.append(stage);
 
   const draw = () => {
@@ -156,7 +159,7 @@ async function playIn(card, item, kind) {
     await build();
     if (stopped) return;
     const pb = card.querySelector('[data-act=play]'); pb.setAttribute('aria-expanded', 'true'); pb.hidden = true;
-    if (reduced) { t = bs.length ? (bs[0].from + bs[0].to) / 2 : d * 0.4; draw(); playBtn.textContent = 'Play'; status.textContent = `${item.title} is ready. Your settings ask for less motion, so it waits for you: press Play or move the slider.`; }
+    if (reduced) { t = bs.length ? stillOf(bs) : d * 0.4; draw(); playBtn.textContent = 'Play'; status.textContent = `${item.title} is ready. Your settings ask for less motion, so it waits for you: press Play or move the slider.`; }
     else { setPlaying(true); status.textContent = `Playing ${item.title}.`; }
     playBtn.focus({ preventScroll: true });
     card.scrollIntoView({ block: 'nearest', behavior: reduced ? 'auto' : 'smooth' });
@@ -208,16 +211,29 @@ async function gallery() {
   // what is here
   document.querySelector('[data-counts]').textContent = `${sceneItems.length} scene blocks you can play, ${filmItems.length} scenes from the first film, ${draftItems.length} film drafts and ${webItems.length} web block${webItems.length === 1 ? '' : 's'}. ${fresh ? `${fresh} changed in the last 24 hours.` : ''}`.trim();
   const built = document.querySelector('[data-built]');
-  built.replaceChildren('The latest changes come first; anything changed in the last 24 hours is marked new. This list was made ', timeEl(cat.built, now), ' from the cell\'s history.');
-
-  // what is new
+  built.replaceChildren('The latest changes come first, from the cell\'s history; anything changed in the last 24 hours is marked new.', cat.built ? ' This list was made ' : '', cat.built ? timeEl(cat.built, now) : '', cat.built ? '.' : '');
+  // what is new: a plain count first, so the badges sit under a summary
+  const count = (k, one, many) => { const n = all.filter((x) => x.kind === k && isNew(x.changed, now)).length; return n ? `${n} ${n === 1 ? one : many}` : ''; };
+  const parts = [count('scene', 'scene block', 'scene blocks'), count('film', 'first-film scene', 'first-film scenes'), count('draft', 'film draft', 'film drafts'), count('web', 'web block', 'web blocks')].filter(Boolean);
+  const sum = document.querySelector('[data-summary]');
+  sum.textContent = parts.length ? `In the last 24 hours: ${parts.length > 1 ? parts.slice(0, -1).join(', ') + ' and ' + parts.at(-1) : parts[0]} changed.` : 'Nothing has changed in the last 24 hours.';
   const news = document.querySelector('[data-news]'); news.textContent = '';
-  for (const x of [...all].sort(byDate).slice(0, 8)) {
+  // one row per change: a single change often touches several blocks at once
+  const groups = [];
+  for (const x of [...all].sort(byDate)) {
+    const key = x.commit || `${x.changed}|${x.change}`, g = groups.find((y) => y.key === key);
+    if (g) g.items.push(x); else groups.push({ key, items: [x], changed: x.changed, change: x.change, author: x.author, commit: x.commit });
+  }
+  const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+  for (const g of groups.slice(0, 8)) {
+    const kinds = [...new Set(g.items.map((x) => x.label))];
+    const what = kinds.length === 1 && g.items.length > 1 ? plural(g.items.length, g.items[0].label.toLowerCase()) : null;
     news.append(el('li', { class: 'bk-news-item' },
-      el('div', { class: 'bk-news-when' }, isNew(x.changed, now) ? el('span', { class: 'bk-new', text: 'New' }) : '', timeEl(x.changed, now)),
+      el('div', { class: 'bk-news-when' }, isNew(g.changed, now) ? el('span', { class: 'bk-new', text: 'New' }) : '', timeEl(g.changed, now)),
       el('div', { class: 'bk-news-what' },
-        el('p', { class: 'bk-news-title' }, el('span', { class: 'bk-kind', text: x.label }), ' ', el('a', { href: `#${anchorOf(x)}`, text: titleOf(x) })),
-        x.change ? el('p', { class: 'bk-news-change' }, x.change, ' ', el('span', { class: 'bk-by' }, '(', x.author || 'unknown', x.commit ? ', ' : '', x.commit ? el('a', { href: `${REPO}/commit/${x.commit}`, text: x.commit, 'aria-label': `commit ${x.commit}` }) : '', ')')) : '')));
+        el('p', { class: 'bk-news-title' }, what ? el('span', { class: 'bk-kind', text: what }) : g.items.length === 1 ? el('span', { class: 'bk-kind', text: g.items[0].label }) : el('span', { class: 'bk-kind', text: `${g.items.length} items` }), ' ',
+          ...g.items.flatMap((x, i) => [i ? el('span', { class: 'bk-sep', 'aria-hidden': 'true', text: ' · ' }) : '', el('a', { href: `#${anchorOf(x)}`, text: titleOf(x) })])),
+        g.change ? el('p', { class: 'bk-news-change' }, el('span', { class: 'bk-note-k', text: 'Note from the history: ' }), g.change, ' ', el('span', { class: 'bk-by' }, '(by ', g.author || 'unknown', g.commit ? ', ' : '', g.commit ? el('a', { href: `${REPO}/commit/${g.commit}`, text: g.commit, 'aria-label': `change ${g.commit} on GitHub` }) : '', ')')) : '')));
   }
 
   // cards
@@ -251,7 +267,7 @@ async function gallery() {
     const media = posterBox(x.id, `A still from ${x.title}`);
     li.append(media, el('div', { class: 'bk-body' }, head(x),
       el('p', { class: 'bk-beat-text' }, x.beat),
-      el('div', { class: 'bk-actions' }, play, el('a', { class: 'bk-link', href: `/blocks/?scene=${encodeURIComponent(x.id)}`, text: 'Full size' }), el('a', { class: 'bk-link', href: `${REPO}/tree/dev/${x.path}`, text: 'Code' })),
+      el('div', { class: 'bk-actions' }, play, el('a', { class: 'bk-link', href: `/blocks/?scene=${encodeURIComponent(x.id)}`, text: 'Open large' }), el('a', { class: 'bk-link', href: `${REPO}/tree/dev/${x.path}`, text: 'Code' })),
       el('p', { class: 'visually-hidden', role: 'status', 'data-role': 'pstatus' }),
       el('div', { class: 'bk-player', hidden: true }),
       el('div', { class: 'bk-used' }, el('h4', { class: 'bk-mini-h', text: 'Used in' }), used.length ? chipLinks(used.map((d) => d.id), findDraft) : el('p', { class: 'muted', text: 'No draft uses it yet.' })),

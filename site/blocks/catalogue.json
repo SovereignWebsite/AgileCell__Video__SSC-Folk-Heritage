@@ -146,20 +146,20 @@
    "title": "Two accounts, one repository",
    "beat": "The second team: one repository, one website, a small team of named agents (0 to 10 s); every agent signs with its own key, and a person approves the exact version before release (10 to 20 s); two accounts behind a glass wall send signed commits from the real git log into one history (20 to 32 s); the board fills and the two milestones light (32 to 40 s).",
    "path": "blocks/scenes/tw-two",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:16:50+00:00",
+   "commit": "4684a0d",
+   "author": "Claude",
+   "change": "Blocks tw-two and tw-close for film 4: two accounts and one signed repository from real public data; the pitch, the call to action as claim 20 now reads, and credits for both cuts"
   },
   {
    "id": "tw-close",
    "title": "In one breath, who to call, credits",
    "beat": "The two teams settle either side, the tracker closed on its own side and the film work open between them (0 to 7 s); the pitch, word for word, phrase by phrase (7 to 20 s); the call to action with both contacts (20 to 29 s); the credits (29 to 34 s). Main film spans 0 to 20.1, 20.1 to 28.9, 28.9 to 33.9; the elevator cut 7 to 20.1, 20.1 to 28.9, 28.9 to 31.9.",
    "path": "blocks/scenes/tw-close",
-   "changed": null,
-   "commit": null,
-   "author": null,
-   "change": null
+   "changed": "2026-12-01T12:16:50+00:00",
+   "commit": "4684a0d",
+   "author": "Claude",
+   "change": "Blocks tw-two and tw-close for film 4: two accounts and one signed repository from real public data; the pitch, the call to action as claim 20 now reads, and credits for both cuts"
   }
  ],
  "film_scenes": [
