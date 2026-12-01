@@ -225,6 +225,15 @@
    "status": "done",
    "done_when": "Dinis decides: a new cell (made by SovereignWebsite__IaC) or sprint S3 here, with a film lead; the proposal's files move there",
    "note": "Dinis started the new cell AgileCell__Video__Sovereign-Creation (29 Nov 21:00); the proposal moved there."
+  },
+  {
+   "id": "B28",
+   "title": "Film 3: 'Brahmaputra: River of Songs', the conservatoire's 2027 positioning film (60 to 90 s, vertical and landscape), commissioned by the requester",
+   "where": "proposals/positioning-film/brief.md",
+   "owner": "film lead (to accept); Mondweep approves content, Dinis Cruz approves craft and release",
+   "status": "todo",
+   "done_when": "A version approved by Mondweep (content) and Dinis Cruz (craft), released as a GitHub Release",
+   "note": "Requested 1 Dec 2026 by the requester through ssc.conductor. Source: sevensistersconservatoire.org/get-involved/preparations/#vision only."
   }
  ]
 }

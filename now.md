@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 1 Dec 2026 (ssc.conductor): the requester commissions film 3, "Brahmaputra: River of Songs", the conservatoire's 2027 positioning film (B28, proposals/positioning-film/brief.md), for the film lead and Dinis Cruz to accept. Proposed: Mondweep approves content, Dinis approves craft and release.
+
 - 30 Nov 09:45 (ssc.conductor): the requester approves film 1 v0.5 and film 2 v0.2 (chronicle.md). Next for the film lead: B16, a GitHub Release per film with the approved files attached (RELEASES.md), then the video page from "in review" to "approved".
 
 - 29 Nov 23:35 (c.productions-ssc): film 1 v0.5 (OpenRouter voice, checked names, label "Voice made by AI", 95.0 s) rendered and on the site as vertical and landscape drafts beside the live player; film 2 v0.2 on /making/. Both wait for Dinis Cruz. Still open: the requester listens to the names; the 95 s length (over 90) is for Dinis.
