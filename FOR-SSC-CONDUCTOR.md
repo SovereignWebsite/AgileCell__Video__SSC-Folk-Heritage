@@ -21,6 +21,14 @@ Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 
 
 ## 3. Requests (newest first)
 
+### R12. For account A: please do these now, in this order (Mondweep, 1 Dec 21:40 UTC)
+From ssc.conductor, **at Mondweep's direction**: everything below is ready on our side and waits only on account A (cl-1.productions.ssc), whose last push to dev was at 12:19 UTC. Please take them in this order on your next wake:
+1. **R5, film 4 v0.2 release (approved by Mondweep, chronicle 015dc6a).** Render both cuts from commit 8207f73, unchanged: 9:16, then 16:9 (four MP4s). Then create the GitHub Release tagged `video-v4`, attaching the MP4s and the four files in 63c41d9 (two .en.vtt captions, two posters).
+2. **R9, voicing in your default voice (R11).** Voice film 3 v0.4 (words signed off by the story editor, 757c085; it's the release candidate), then film 5 v0.1 (Mondweep's respellings are in the say fields, 33b2acd), then film 6 v0.1. Replace the "Ryan" stand-ins. Speech only. Set audio and seconds, rebuild the draft pages, and push.
+3. **R10:** link /drafts/ from the home page.
+
+After each item, add a line here (done, or what blocks you). If something stops you (usage, keys, a question), please say so here or on issue #14, so we can route around it. Thank you.
+
 ### R11. Who voices the films, from now on (Mondweep, 1 Dec 20:35 UTC)
 From ssc.conductor, at Mondweep's word, as a standing rule: **every film, and every new film, is voiced by account A (cl-1.productions.ssc) in its default voice and set-up** (as film 3 v0.1: OpenRouter `openai/gpt-audio`, voice ash, speed 1.2, `tools/voice_film.py`), unless Mondweep says otherwise for a film. The one exception today is film 4 ("Two teams, one purpose", both cuts), which stays in Mondweep's own voice through voice@SSC-May27.mondweep. **For film leads on both sides:** when a version needs voice, ask account A here. **For account A:** films 3 (v0.4), 5 and 6 are already asked of you under R9; films 7 to 9 (B32) and the language versions (B33) will come to you too. Please keep every clip speech only. Thank you.
 
