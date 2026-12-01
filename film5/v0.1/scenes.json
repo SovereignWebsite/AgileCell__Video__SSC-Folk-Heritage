@@ -19,9 +19,9 @@
   "label": "Voice made by AI",
   "settings": "English; temperature 0.7; one take per scene, a second or third where the first had long gaps",
   "voiced_by": "voice@SSC-May27.mondweep, at productions.river's request (R7), relayed by ssc.conductor, 1 Dec 2026",
-  "names": "Checked names (Assam, Brahmaputra, Bhupen Hazarika) respelt in each scene's voice-only `say` field from film/pronunciation.md. New names (Paul Robeson, Zubeen Garg, Bistirno Parore) are left to the voice's own reading until Mondweep checks them; they are in film/pronunciation.md as \"to check by Mondweep\". For this voice, the respellings in the `say` fields are given in lower case (BOH-doh as boh-doh), as for film 4: in capitals the model can spell them out letter by letter. The `say` fields themselves are unchanged.",
+  "names": "Every spoken name is respelt in the voice-only `say` fields from film/pronunciation.md: Assam, Brahmaputra and Bhupen Hazarika; and, from Mondweep's IPA (1 Dec 2026, 21:30 UTC), Paul Robeson (PAWL ROHB-sun, the UK reading), Zubeen Garg (zoo-BEEN GARG) and Bistirno Parore (bis-TEER-no pah-ROR-eh). The interim \"Ryan\" clips were made before those three were checked.",
   "checked": "Every clip transcribed by fal.ai Whisper: all complete, none cut off.",
-  "status": "voiced: 94.6 s in all; not released until Mondweep approves this exact version."
+  "status": "stand-in: the \"Ryan\" clips (94.6 s) are interim; account A to re-voice v0.1 in its default voice from the `say` fields (R9, R11). Not released until Mondweep approves the exact version."
  },
  "from": {
   "what": "Film 5 v0.1, the first draft from film5/treatment.md and film5/claims.md: player cards, and the ssc3-river block twice (two rivers; why September)",
@@ -188,7 +188,7 @@
    ],
    "caption": "Show Boat, Drury Lane. Hindi version: “O Ganga Behti Ho Kyun”. Named only: no recordings, no lyrics.",
    "narration": "A song from Assam already shares a river with one London knows. Paul Robeson sang Ol' Man River in London in 1928. Bhupen Hazarika met him in New York, and his Bistirno Parore carries its spirit to the Brahmaputra.",
-   "say": "A song from uh-SAHM already shares a river with one London knows. Paul Robeson sang Ol' Man River in London in 1928. BHOO-pen hoh-ZOH-ree-kah met him in New York, and his Bistirno Parore carries its spirit to the BRAH-muh-POO-truh.",
+   "say": "A song from uh-SAHM already shares a river with one London knows. PAWL ROHB-sun sang Ol' Man River in London in 1928. BHOO-pen hoh-ZOH-ree-kah met him in New York, and his bis-TEER-no pah-ROR-eh carries its spirit to the BRAH-muh-POO-truh.",
    "sources": [
     {
      "claim": "Claims 6 to 9 (the page's sources: Wikipedia, The Assam Tribune)",
@@ -214,7 +214,7 @@
    ],
    "title": "Why September",
    "narration": "Why September? Dr Bhupen Hazarika was born on the eighth. And Zubeen Garg, whose wish inspired this programme, died on the nineteenth, in 2025.",
-   "say": "Why September? Dr BHOO-pen hoh-ZOH-ree-kah was born on the eighth. And Zubeen Garg, whose wish inspired this programme, died on the nineteenth, in 2025.",
+   "say": "Why September? Dr BHOO-pen hoh-ZOH-ree-kah was born on the eighth. And zoo-BEEN GARG, whose wish inspired this programme, died on the nineteenth, in 2025.",
    "sources": [
     {
      "claim": "Claims 10 and 11",

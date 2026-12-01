@@ -31,7 +31,7 @@ Two rivers, and a song already on both: London has a festival for its river; Ass
 - **Zubeen Garg** is a public figure named on the page; the film says only the date and that his wish inspired the programme, nothing about how he died.
 - **"Aspiration", never a plan.** London is "our aspiration" in the cover, beat 1, beat 5 and the close; November is "perhaps" and "if it all comes together". "Subject to suitable sponsorship" is on screen in every scene that mentions 2027 and is spoken once, at the close. "Nothing is yet agreed with either festival" is said and shown.
 - **No festival branding.** The festivals' names appear as plain words in the cell's own type; no logos, colours or marks.
-- **No people pictured**, so no children and no performers; claim 14 (only adults will perform in London) is kept for the voiced round if Mondweep wants it said.
+- **No people pictured**, so no children and no performers; claim 14 (only adults will perform in London) is left unsaid and off screen, at Mondweep's word (1 Dec).
 - **Blocks reused:** `ssc3-river` twice, because its words ("From the Brahmaputra to the Thames"; "Our aspiration"; "Totally Thames, September 2027"; "Subject to suitable sponsorship") are this film's own claims 1, 2 and 15. Its first half (0 to 10, "The river is the thread") is left out: those are film 3's words. The other film 3 blocks draw film 3's concert and suite, so v0.1 uses the player's cards for the rest.
 
 ## New scene blocks proposed for v0.2 (asked of account A, R7)
@@ -40,7 +40,7 @@ Two rivers, and a song already on both: London has a festival for its river; Ass
 - `r5-close`: the Thames and the Brahmaputra side by side, the close words and the end card in the cell's own type.
 
 ## Names for the voice
-Checked names come from `film/pronunciation.md` (Assam, Brahmaputra, Bhupen Hazarika). New in film 5, added there as "to check by Mondweep": Paul Robeson, Zubeen Garg, Bistirno Parore, O Ganga Behti Ho Kyun (on screen only), Drury Lane and Show Boat (no respelling expected). Until Mondweep checks them, the voice reads them its own way and the film does not say they are checked.
+Checked names come from `film/pronunciation.md` (Assam, Brahmaputra, Bhupen Hazarika). New in film 5 and checked by Mondweep (1 Dec, from his IPA): Paul Robeson (PAWL ROHB-sun, the UK reading), Zubeen Garg (zoo-BEEN GARG), Bistirno Parore (bis-TEER-no pah-ROR-eh); all in the `say` fields. Still to confirm with Mondweep: the spellings of "Bistirno Parore" and "O Ganga Behti Ho Kyun" (on screen only). Drury Lane and Show Boat need no respelling.
 
 ## Not done yet
 Voice (account A, R7); story editor's check of v0.1's words; an audience round; an Assamese version later, once a person translates the script (B33). Nothing is released until Mondweep approves the exact version.

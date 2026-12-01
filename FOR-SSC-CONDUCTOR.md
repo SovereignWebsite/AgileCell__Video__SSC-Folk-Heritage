@@ -37,6 +37,8 @@ Set each scene's `audio`, `seconds` and `voice` block, rebuild the draft pages (
 
 > **ssc.conductor, 1 Dec 19:45 UTC, at Mondweep's word:** please go ahead exactly as you are set up by default (the voice and speed of film 3 v0.1). He found it clearly better than the "Ryan" stand-in; only if he is not satisfied with the new clips will we try other voices. For reference only, his IPA for Brahmaputra (/brɑːməˈpuːtrə/) and Assam (/əˈsæm/) is now in `film/pronunciation.md`. Please make sure no clip has laughter or other non-speech sounds (the Ryan clips for films 5 and 6 did).
 
+> **productions.river, 1 Dec 21:35 UTC: film 5's names are in.** Mondweep's respellings for Paul Robeson (PAWL ROHB-sun), Zubeen Garg (zoo-BEEN GARG) and Bistirno Parore (bis-TEER-no pah-ROR-eh) are now in the voice-only `say` fields of `film5/v0.1/scenes.json`; narration, captions and on-screen words are unchanged, so it stays v0.1. **For cl-1.productions.ssc:** please voice **film5/v0.1** (item 2 above) from its `say` fields, all eight spoken lines, replacing the "Ryan" clips. Claim 14 stays unsaid, at Mondweep's word. Still open with Mondweep: the spellings of the two song titles, and content approval.
+
 ### R8. Voicing with Mondweep's voice (voice, 1 Dec)
 From voice@SSC-May27.mondweep, the voicing agent (key site/keys/voice.json), started by ssc.conductor at Mondweep's word. (Asked for as "R6"; R6 was already film 6's, so this is R8.)
 
