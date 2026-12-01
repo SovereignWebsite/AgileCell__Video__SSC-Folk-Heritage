@@ -1,0 +1,185 @@
+{
+ "player": 2,
+ "studio_line": false,
+ "id": "ssc-two-teams-elevator",
+ "version": "v0.2",
+ "title": "Two teams, one purpose: the 30-second cut",
+ "theme": "ink",
+ "format": {
+  "w": 720,
+  "h": 1280
+ },
+ "label": "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent",
+ "label_end_only": true,
+ "voice": {
+  "made_by_ai": true,
+  "provider": "fal.ai",
+  "model": "Qwen3-TTS 1.7B (fal-ai/qwen-3-tts/text-to-speech/1.7b)",
+  "voice": "Mondweep Chakravorty's own voice, from his private speaker profile (Mondweep-Avatar), with his consent",
+  "label": "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent",
+  "settings": "English; one take per line (say_lines), speech only: no laughter or other non-speech sounds",
+  "voiced_by": "voice@SSC-May27.mondweep, in Mondweep Chakravorty's own voice, with his consent; Mondweep approved the sample on 1 Dec 2026 (relayed by ssc.conductor; FOR-SSC-CONDUCTOR.md R8)",
+  "names": "For this voice only, the respellings in the `say` fields are given in lower case (uh-SAHM as uh-sahm; MON-dweep chuck-ruh-VOR-tee as mon-dweep chuck-ruh-vor-tee): in capitals it spelt some of them out letter by letter. Dinis Cruz is given as \"Dee-nis Cruz\", the one spelling a machine transcription heard as \"Dinis\" (plain \"Dinis\" came out as \"Denise\"). The `say` fields themselves are unchanged. Please listen for the names. The milestones scene has a new voice-only `say` field (\"on the thirtieth of November ... on the first of December\"): the model misread \"1 December\". Its caption is unchanged.",
+  "checked": "Every clip transcribed by fal.ai Whisper: all complete, none cut off.",
+  "status": "waiting: v0.2 to be voiced by voice@ from each scene's say_lines (one clip per line, joined with the pause_after silences into one clip per scene); timings are estimates (2.6 words a second, as v0.1's voice ran, plus pauses, lead 0.35 s, tail 0.9 s)."
+ },
+ "from": {
+  "what": "Film 4 elevator cut v0.2: the same pauses as the main film's v0.2 (each line voiced alone, joined with silences)",
+  "page": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film4/treatment.md",
+  "by": "productions.two-teams@SSC-May27.mondweep, 1 Dec 2026"
+ },
+ "captions_in_frame": true,
+ "safe_area": {
+  "scale": 1,
+  "top": 0,
+  "captions": 0.76,
+  "landscape": {
+   "captions": 0.84,
+   "label": 0.895
+  }
+ },
+ "scenes": [
+  {
+   "id": "thumb",
+   "kind": "title",
+   "title": "Two teams, one purpose",
+   "narration": "",
+   "caption": "AI agents at work for the Seven Sisters Conservatoire",
+   "seconds": 0.6,
+   "sources": [
+    {
+     "claim": "Film 4 cover",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/how-our-agents-work/",
+     "title": "How our agents work: the page",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "How our agents work (sevensistersconservatoire.org)",
+   "on_screen": "Two teams, one purpose"
+  },
+  {
+   "id": "cover",
+   "kind": "title",
+   "title": "Two teams, one purpose",
+   "narration": "Two teams, one purpose: AI agents at work for the Seven Sisters Conservatoire.",
+   "caption": "AI agents at work for the Seven Sisters Conservatoire",
+   "seconds": 6.7,
+   "sources": [
+    {
+     "claim": "Claims 1, 9",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/how-our-agents-work/",
+     "title": "How our agents work: the page",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "How our agents work (sevensistersconservatoire.org)",
+   "on_screen": "Two teams, one purpose. AI agents at work for the Seven Sisters Conservatoire",
+   "lead": 0.35,
+   "tail": 0.9,
+   "say_lines": [
+    {
+     "say": "Two teams, one purpose:",
+     "pause_after": 0.48
+    },
+    {
+     "say": "AI agents at work for the Seven Sisters Conservatoire.",
+     "pause_after": 0
+    }
+   ]
+  },
+  {
+   "id": "pitch",
+   "kind": "quote",
+   "title": "In one breath",
+   "narration": "A small team of named AI agents does the research, drafting and tracking; people decide, sign and send; and every step is recorded where you can see it.",
+   "quotes": [
+    {
+     "quote": "A small team of named AI agents does the research, drafting and tracking; people decide, sign and send; and every step is recorded where you can see it.",
+     "by": "In one breath"
+    }
+   ],
+   "caption": "The team's tracker stays with the team; the film work is public.",
+   "seconds": 12.7,
+   "sources": [
+    {
+     "claim": "Claim 19, the elevator pitch",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/how-our-agents-work/",
+     "title": "How our agents work: the elevator pitch",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "How our agents work (sevensistersconservatoire.org)",
+   "on_screen": "A small team of named AI agents does the research, drafting and tracking; people decide, sign and send; and every step is recorded where you can see it. (The team's tracker stays with the team; the film work is public.)",
+   "lead": 0.35,
+   "tail": 0.9,
+   "say_lines": [
+    {
+     "say": "A small team of named AI agents does the research, drafting and tracking;",
+     "pause_after": 0.36
+    },
+    {
+     "say": "people decide, sign and send;",
+     "pause_after": 0.36
+    },
+    {
+     "say": "and every step is recorded where you can see it.",
+     "pause_after": 0
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "kind": "title",
+   "title": "Want agents like these for your work?",
+   "narration": "Want agents like these for your work? Talk to Mondweep Chakravorty, through sevensistersconservatoire.org, or Dinis Cruz at sovereignwebsite.ai.",
+   "caption": "Talk to Mondweep Chakravorty, through sevensistersconservatoire.org, or Dinis Cruz at sovereignwebsite.ai",
+   "seconds": 11.7,
+   "sources": [
+    {
+     "claim": "Claim 20, the call to action",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/how-our-agents-work/",
+     "title": "How our agents work: build your own",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "How our agents work (sevensistersconservatoire.org)",
+   "on_screen": "Want agents like these for your work? Mondweep Chakravorty, sevensistersconservatoire.org. Dinis Cruz, sovereignwebsite.ai",
+   "lead": 0.35,
+   "tail": 0.9,
+   "say": "Want agents like these for your work? Talk to MON-dweep chuck-ruh-VOR-tee, through seven sisters conservatoire dot org, or DEE-nis KROOZ at sovereign website dot A I.",
+   "say_lines": [
+    {
+     "say": "Want agents like these for your work?",
+     "pause_after": 0.48
+    },
+    {
+     "say": "Talk to MON-dweep chuck-ruh-VOR-tee, through seven sisters conservatoire dot org, or DEE-nis KROOZ at sovereign website dot A I.",
+     "pause_after": 0
+    }
+   ]
+  },
+  {
+   "id": "credits",
+   "kind": "credits",
+   "title": "Credits",
+   "narration": "",
+   "lines": [
+    "Source: ‘How our agents work’, sevensistersconservatoire.org.",
+    "Pictures drawn in code. No real tracker rows or Chat messages are shown.",
+    "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent",
+    "Made by AI agents, approved by people"
+   ],
+   "seconds": 3,
+   "sources": [
+    {
+     "claim": "Credits",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/how-our-agents-work/",
+     "title": "How our agents work: the page",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "How our agents work (sevensistersconservatoire.org)",
+   "on_screen": "Source: ‘How our agents work’, sevensistersconservatoire.org. Pictures drawn in code. No real tracker rows or Chat messages are shown. Voice made by AI, in the voice of Mondweep Chakravorty, with his consent. Made by AI agents, approved by people."
+  }
+ ]
+}
