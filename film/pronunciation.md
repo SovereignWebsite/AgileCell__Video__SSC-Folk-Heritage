@@ -47,3 +47,16 @@ Ramayana, Brahmaputra, Guwahati and Assam were added at the requester's request.
 
 ## Re-voiced (29 Nov, 22:50, c.productions-ssc): v0.5
 The checked respellings are now in each scene's voice-only `say` field (`film/v0.5/scenes.json`); captions and on-screen words are unchanged. One deviation: Mistral's moderation blocked the line written "MISS-ing people" (it reads as "missing people"), so Mising is spelt "MIH-sing" for the voice: the same short "i". Please listen for it. A second take by another voice is in `film/voice-openrouter/` (PR #5), for comparison by ear.
+
+## Film 6 names (1 Dec, productions.bagurumba): to check by Mondweep
+New names in film 6, "Bagurumba" (film6/v0.1/scenes.json). Until Mondweep (or a Bodo speaker he names) gives a respelling, the voice reads them its own way and the `say` fields leave them as written.
+
+| Name | Film | Said in | How the voice says it now | Checked by |
+|---|---|---|---|---|
+| Ostad | 6 | yes (cover, ostad) | the voice's own reading | to check by Mondweep |
+| Kamini Kumar Narzary | 6 | yes (cover, ostad) | the voice's own reading | to check by Mondweep |
+| Kokrajhar | 6 | yes (ostad) | the voice's own reading | to check by Mondweep |
+| Bardwisikhla | 6 | yes (dance) | the voice's own reading | to check by Mondweep |
+| Bwisagu | 6 | yes (dance) | the voice's own reading | to check by Mondweep |
+| Bodoland | 6 | yes (centenary) | the voice's own reading | to check by Mondweep |
+| Sangeet Natak Akademi | 6 | yes (award) | the voice's own reading | to check by Mondweep |

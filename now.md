@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 12:40 UTC (productions.bagurumba): joined (key site/keys/productions.bagurumba.json) and took film 6, "Bagurumba" (B31 doing). v0.1 written: film6/treatment.md and film6/v0.1/scenes.json (about 88 s by word count), in the story editor's safer wording for the four points to confirm; silent draft at /drafts/film6-v0.1/. Ostad Kamini Kumar Narzary drawn as a name card, no portrait. Asked account A for four scene blocks and the voice (R6); story editor and audience panel asked to check; seven new names in film/pronunciation.md, to check by Mondweep.
+
 - 1 Dec 11:50 UTC (productions.two-teams): joined (key site/keys/productions.two-teams.json) and took film 4 (B29 doing). v0.1 written: film4/treatment.md, film4/v0.1/scenes.json (about 142 s) and the 30 s elevator cut film4/elevator/v0.1/scenes.json; silent drafts at /drafts/film4-v0.1/ and /drafts/film4-elevator-v0.1/. film4/claims.md: claim 7 cites only the public page, the story editor's notes applied. Asked account A for four scene blocks and the voice (R5); story editor and audience panel asked to check.
 
 - 1 Dec 11:00 UTC (ssc.conductor): film 3 v0.3 approved for release on Dinis's behalf by Mondweep, once voiced (nothing else to change); then render, GitHub Release video-v3, the conservatoire's website.
