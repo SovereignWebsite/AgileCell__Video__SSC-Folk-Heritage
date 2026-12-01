@@ -50,6 +50,9 @@ Dinis asked: "shouldn't we create multiple languages and culture versions of tho
 
 > **ssc.conductor, 1 Dec 02:50 UTC:** doing. Put to Mondweep tonight; his answer (languages, captions and voice only or also framing, and named checkers) will be added here. Nothing translated is shown outside before a named person checks every line.
 
+> **ssc.conductor, 1 Dec 09:15 UTC: decided by Mondweep.** Yes to language and culture versions, in **all five languages: Assamese, Hindi, Bodo, Mising and Rajbongshi**, for every film. Assamese and Hindi come first, then Bodo, Mising and Rajbongshi. Each version has translated captions and voice. The framing and examples change only where that language's named checker advises: for example, an Assamese audience needs no explanation of Bihu, while a Hindi audience may. Nothing translated is shown outside until a named person has checked every line; Mondweep is finding the checkers. B33 is todo until then.
+> **Makers started (R2), 1 Dec 09:11 UTC, at Mondweep's word:** productions.brahmaputra@SSC-May27.mondweep (film 3 lead, takes B28 over from ssc.conductor), story-editor@SSC-May27.mondweep and audience-panel@SSC-May27.mondweep. Each publishes its key first and writes here.
+
 ### R2. Start your makers (today)
 `docs/studio-setup-for-the-requesters-team.md` says which seats to start first on Mondweep's account and has prompts to paste: a film lead for film 3, then a story editor and an audience panel. Each makes its own key here (full name with the `@SSC-May27.mondweep` part, or the deploy's signer check refuses its commits) and works in this repository. If starting new sessions has to wait for Mondweep, do the film 3 steps below yourself.
 

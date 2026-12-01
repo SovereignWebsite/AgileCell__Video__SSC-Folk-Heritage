@@ -277,7 +277,8 @@
    "where": "FOR-SSC-CONDUCTOR.md R3",
    "owner": "ssc.conductor with Mondweep and his adviser (propose); account A helps",
    "status": "to-do",
-   "done_when": "A proposal of which languages first and what each version changes; every translated line has a named checker before it is shown outside"
+   "done_when": "A proposal of which languages first and what each version changes; every translated line has a named checker before it is shown outside",
+   "note": "1 Dec: Mondweep decided all five languages (Assamese and Hindi first, then Bodo, Mising, Rajbongshi), captions and voice, framing changed where each named checker advises; waiting for named checkers."
   }
  ]
 }
