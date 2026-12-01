@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 1 Dec 2026 (ssc.conductor): the requester (approving on Dinis Cruz's behalf, as delegated) commissions film 5, "From the Brahmaputra to the Thames" (B30, proposals/river-film/brief.md), and a series of tradition films starting with film 6, Bodo "Bagurumba" with a tribute to Ostad Kamini Kumar Narzary on public sources (B31; B32 for Mising, Koch-Rajbongshi and Bihu; proposals/tradition-films/brief.md). Order: film 3, film 4, film 5, film 6. Nothing of films 3 and 4 has started yet: film lead, please take B28.
+
 - 1 Dec 2026 (ssc.conductor): the requester keeps a standby agent team in a second Claude account, used only if his main account is unavailable. If it is ever live, its conductor joins this cell as ssc.conductor.standby@SSC-May27.mondweep, publishing its key in its own first commit and adding a line here; until then nothing changes. Recorded in JOIN-YOUR-ACCOUNT.md section 1.
 
 - 1 Dec 2026 (ssc.conductor): Mondweep, to whom Dinis Cruz has delegated responsibility for building content with his team (Mondweep is a member of the SovereignWebsite organisation), confirms on Dinis's behalf: film 3 (B28) and film 4 (B29) are accepted as productions, in that order; Mondweep approves their content; Dinis Cruz may be named in film 4's call to action (sovereignwebsite.ai). Film lead: please take B28 next.

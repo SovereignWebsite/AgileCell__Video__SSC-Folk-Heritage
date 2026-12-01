@@ -243,6 +243,33 @@
    "status": "todo",
    "done_when": "Dinis decides whether it becomes a production and which account carries it",
    "note": "Requested 1 Dec 2026 by the requester through ssc.conductor; after film 3 (B28). 1 Dec 2026: accepted as a production by Mondweep, who confirms on Dinis Cruz's behalf (Dinis has delegated to him responsibility for building content with Dinis's team). Content approval: Mondweep. Consent for Dinis Cruz to be named in the call to action, with sovereignwebsite.ai: confirmed by Mondweep on Dinis's behalf."
+  },
+  {
+   "id": "B30",
+   "title": "Film 5: 'From the Brahmaputra to the Thames', the London river story for audiences in Assam (60 to 90 s)",
+   "where": "proposals/river-film/brief.md",
+   "owner": "film lead; Mondweep approves content (delegated by Dinis Cruz)",
+   "status": "todo",
+   "done_when": "A version approved by Mondweep, released",
+   "note": "Commissioned 1 Dec 2026 by the requester; after film 3 (B28)."
+  },
+  {
+   "id": "B31",
+   "title": "Film 6: Bodo, 'Bagurumba', with a tribute to Ostad Kamini Kumar Narzary (first of four tradition films)",
+   "where": "proposals/tradition-films/brief.md",
+   "owner": "film lead; Mondweep approves content (delegated by Dinis Cruz)",
+   "status": "todo",
+   "done_when": "A version approved by Mondweep, released",
+   "note": "Commissioned 1 Dec 2026; public sources only (requester's decision X22). After B30."
+  },
+  {
+   "id": "B32",
+   "title": "Films 7 to 9: Mising, Koch-Rajbongshi and Bihu tradition films",
+   "where": "proposals/tradition-films/brief.md",
+   "owner": "requester's agents (briefs); film lead",
+   "status": "todo",
+   "done_when": "Each brief written and each film approved by Mondweep",
+   "note": "After B31."
   }
  ]
 }
