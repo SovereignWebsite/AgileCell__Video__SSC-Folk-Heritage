@@ -1,0 +1,309 @@
+{
+ "player": 2,
+ "studio_line": false,
+ "id": "ssc-brahmaputra-to-thames",
+ "version": "v0.1",
+ "title": "From the Brahmaputra to the Thames",
+ "theme": "ink",
+ "format": {
+  "w": 720,
+  "h": 1280
+ },
+ "label": "Voice made by AI",
+ "label_end_only": true,
+ "voice": {
+  "made_by_ai": true,
+  "provider": "OpenRouter",
+  "model": "openai/gpt-audio",
+  "script": "tools/voice_openrouter.py",
+  "voiced_by": "to be voiced by cl-1.productions.ssc (account A) at productions.river's request (FOR-SSC-CONDUCTOR.md R7)",
+  "names": "Checked names (Assam, Brahmaputra, Bhupen Hazarika) respelt in each scene's voice-only `say` field from film/pronunciation.md. New names (Paul Robeson, Zubeen Garg, Bistirno Parore) are left to the voice's own reading until Mondweep checks them; they are in film/pronunciation.md as \"to check by Mondweep\".",
+  "status": "waiting: not voiced yet; timings are estimates from word counts (2.3 words a second, plus 0.95 s a scene)."
+ },
+ "from": {
+  "what": "Film 5 v0.1, the first draft from film5/treatment.md and film5/claims.md: player cards, and the ssc3-river block twice (two rivers; why September)",
+  "page": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film5/treatment.md",
+  "by": "productions.river@SSC-May27.mondweep, 1 Dec 2026"
+ },
+ "captions_in_frame": true,
+ "safe_area": {
+  "scale": 1,
+  "top": 0,
+  "captions": 0.76,
+  "landscape": {
+   "captions": 0.84,
+   "label": 0.895
+  }
+ },
+ "scenes": [
+  {
+   "id": "thumb",
+   "kind": "title",
+   "title": "From the Brahmaputra to the Thames",
+   "caption": "Our aspiration for London, 2027. Subject to suitable sponsorship.",
+   "narration": "",
+   "seconds": 0.6,
+   "sources": [
+    {
+     "claim": "Claims 1, 2 and 15 (film5/claims.md)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "From the Brahmaputra to the Thames",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)"
+  },
+  {
+   "id": "cover",
+   "kind": "title",
+   "title": "From the Brahmaputra to the Thames",
+   "caption": "The Seven Sisters Conservatoire's aspiration for London",
+   "narration": "From the Brahmaputra to the Thames.",
+   "say": "From the BRAH-muh-POO-truh to the Thames.",
+   "sources": [
+    {
+     "claim": "Claim 2: we hope to take the music of Assam to London",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "From the Brahmaputra to the Thames. The Seven Sisters Conservatoire's aspiration for London",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
+   "lead": 0.25,
+   "tail": 0.7,
+   "seconds": 3.6
+  },
+  {
+   "id": "rivers",
+   "kind": "component",
+   "component": "ssc3-river",
+   "span": [
+    10,
+    16
+   ],
+   "title": "Two rivers",
+   "caption": "Our aspiration. Subject to suitable sponsorship.",
+   "narration": "Two rivers. After the May 2027 workshop, we hope to take the music of Assam to London.",
+   "say": "Two rivers. After the May 2027 workshop, we hope to take the music of uh-SAHM to London.",
+   "sources": [
+    {
+     "claim": "Claim 1: two rivers",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    },
+    {
+     "claim": "Claim 2: after the May workshop, our aspiration to take the music of Assam to London",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    },
+    {
+     "claim": "Claim 15: subject to suitable sponsorship",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "From the Brahmaputra to the Thames (drawn by the block). Our aspiration. Subject to suitable sponsorship.",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
+   "lead": 0.25,
+   "tail": 0.7,
+   "seconds": 8.3
+  },
+  {
+   "id": "thames",
+   "kind": "stat",
+   "title": "Totally Thames",
+   "value": "1 to 30",
+   "label": "September 2026: Totally Thames, London's month-long festival of the River Thames",
+   "small": "Run by the Thames Festival Trust, across 20 London boroughs: music, art, river events and talks, much of it free and outdoors.",
+   "narration": "Every September, London spends a month with its river: Totally Thames. In 2026, twenty boroughs, much of it free.",
+   "sources": [
+    {
+     "claim": "Claims 3 and 4 (the page's sources: Londonist, Thames Festival Trust)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "1 to 30 September 2026: Totally Thames, London's month-long festival of the River Thames. Run by the Thames Festival Trust, across 20 London boroughs: music, art, river events and talks, much of it free and outdoors.",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
+   "lead": 0.25,
+   "tail": 0.7,
+   "seconds": 9.2
+  },
+  {
+   "id": "fits",
+   "kind": "list",
+   "title": "Why it fits",
+   "items": [
+    "Music of the Brahmaputra",
+    "River songs from Assam, beside London's river",
+    "With new work made at the May 2027 workshop"
+   ],
+   "caption": "Our aspiration, not yet agreed. Subject to suitable sponsorship.",
+   "narration": "River songs from Assam would be at home beside London's river, with new work from the May workshop.",
+   "say": "River songs from uh-SAHM would be at home beside London's river, with new work from the May workshop.",
+   "sources": [
+    {
+     "claim": "Claim 5: why it fits",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "Why it fits: music of the Brahmaputra; river songs from Assam, beside London's river; with new work made at the May 2027 workshop. Our aspiration, not yet agreed. Subject to suitable sponsorship.",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
+   "lead": 0.25,
+   "tail": 0.7,
+   "seconds": 8.8
+  },
+  {
+   "id": "bridge",
+   "kind": "years",
+   "title": "A bridge London already knows",
+   "items": [
+    {
+     "year": "1928",
+     "text": "Paul Robeson sings “Ol’ Man River” in London"
+    },
+    {
+     "year": "1950s",
+     "text": "Bhupen Hazarika meets Robeson in New York"
+    },
+    {
+     "year": "Then",
+     "text": "Hazarika’s “Bistirno Parore” carries its spirit to the Brahmaputra"
+    }
+   ],
+   "caption": "Show Boat, Drury Lane. Hindi version: “O Ganga Behti Ho Kyun”. Named only: no recordings, no lyrics.",
+   "narration": "A song from Assam already shares a river with one London knows. Paul Robeson sang Ol' Man River in London in 1928. Bhupen Hazarika met him in New York, and his Bistirno Parore carries its spirit to the Brahmaputra.",
+   "say": "A song from uh-SAHM already shares a river with one London knows. Paul Robeson sang Ol' Man River in London in 1928. BHOO-pen hoh-ZOH-ree-kah met him in New York, and his Bistirno Parore carries its spirit to the BRAH-muh-POO-truh.",
+   "sources": [
+    {
+     "claim": "Claims 6 to 9 (the page's sources: Wikipedia, The Assam Tribune)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "A bridge London already knows. 1928: Paul Robeson sings “Ol’ Man River” in London. 1950s: Bhupen Hazarika meets Robeson in New York. Then: Hazarika’s “Bistirno Parore” carries its spirit to the Brahmaputra. Show Boat, Drury Lane. Hindi version: “O Ganga Behti Ho Kyun”. Named only: no recordings, no lyrics.",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
+   "lead": 0.25,
+   "tail": 0.7,
+   "seconds": 17.9
+  },
+  {
+   "id": "september",
+   "kind": "component",
+   "component": "ssc3-river",
+   "span": [
+    15.9,
+    20.6
+   ],
+   "title": "Why September",
+   "narration": "Why September? Dr Bhupen Hazarika was born on the eighth. And Zubeen Garg, whose wish inspired this programme, died on the nineteenth, in 2025.",
+   "say": "Why September? Dr BHOO-pen hoh-ZOH-ree-kah was born on the eighth. And Zubeen Garg, whose wish inspired this programme, died on the nineteenth, in 2025.",
+   "sources": [
+    {
+     "claim": "Claims 10 and 11",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    },
+    {
+     "claim": "Our aspiration: London, September 2027, during Totally Thames",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "Our aspiration. Totally Thames, September 2027. Subject to suitable sponsorship (drawn by the block).",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
+   "lead": 0.25,
+   "tail": 0.7,
+   "seconds": 11.4
+  },
+  {
+   "id": "november",
+   "kind": "numbers",
+   "title": "And perhaps November",
+   "numbers": [
+    {
+     "n": "350+",
+     "text": "shows"
+    },
+    {
+     "n": "60+",
+     "text": "venues"
+    },
+    {
+     "n": "2,000+",
+     "text": "artists"
+    }
+   ],
+   "small": "EFG London Jazz Festival, about ten days each November (2025 figures). Only if everything aligns. Subject to suitable sponsorship.",
+   "narration": "And perhaps, if it all comes together, a short set at the EFG London Jazz Festival in November 2027.",
+   "sources": [
+    {
+     "claim": "Claims 12 and 13 (figures from the festival's 2025 launch film)",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "And perhaps November. 350+ shows, 60+ venues, 2,000+ artists. EFG London Jazz Festival, about ten days each November (2025 figures). Only if everything aligns. Subject to suitable sponsorship.",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
+   "lead": 0.25,
+   "tail": 0.7,
+   "seconds": 9.2
+  },
+  {
+   "id": "close",
+   "kind": "title",
+   "title": "Our aspiration: from the Brahmaputra to the Thames",
+   "caption": "Subject to suitable sponsorship. Nothing is yet agreed with either festival. sevensistersconservatoire.org/get-involved",
+   "narration": "Our aspiration: from the Brahmaputra to the Thames. Nothing is yet agreed, and all of it is subject to suitable sponsorship.",
+   "say": "Our aspiration: from the BRAH-muh-POO-truh to the Thames. Nothing is yet agreed, and all of it is subject to suitable sponsorship.",
+   "sources": [
+    {
+     "claim": "Claims 2, 15 and 16",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "Our aspiration: from the Brahmaputra to the Thames. Subject to suitable sponsorship. Nothing is yet agreed with either festival. sevensistersconservatoire.org/get-involved",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
+   "lead": 0.25,
+   "tail": 0.7,
+   "seconds": 10.1
+  },
+  {
+   "id": "credits",
+   "kind": "credits",
+   "title": "Credits",
+   "narration": "",
+   "seconds": 5,
+   "lines": [
+    "Source: sevensistersconservatoire.org/get-involved/preparations, and the links it gives.",
+    "Songs named only: no recordings, no lyrics, no imitation. No festival logos; no festival has endorsed this film.",
+    "Voice made by AI",
+    "Made by AI agents, approved by people"
+   ],
+   "sources": [
+    {
+     "claim": "Claim 16",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#london",
+     "title": "Road to May 2027: From the Brahmaputra to the Thames",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "on_screen": "Source: sevensistersconservatoire.org/get-involved/preparations, and the links it gives. Songs named only: no recordings, no lyrics, no imitation. No festival logos; no festival has endorsed this film. Voice made by AI. Made by AI agents, approved by people",
+   "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)"
+  }
+ ]
+}
