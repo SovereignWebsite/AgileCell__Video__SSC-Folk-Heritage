@@ -421,6 +421,39 @@ const catalogue = {
   teams: J('cell.json').members.filter((m) => m.status !== 'ended').map((m) => ({ role: m.role, who: m.who })),
 };
 write('site/blocks/catalogue.json', JSON.stringify(catalogue, null, 1) + '\n');
+
+// ---------- drafts index (/drafts/): every draft page in one list, for the requester's review; not in the main navigation ----------
+{
+  const groups = new Map();
+  for (const [i, [dir, ver, slug]] of DRAFTS.entries()) {
+    const D = J(`${dir}/${ver}/scenes.json`), c = catalogue.drafts[i], v = D.voice || {};
+    const voiced = D.scenes.some((x) => x.audio);
+    const raw = String(v.voice || v.model || 'AI voice'); const name = /^Mondweep/.test(raw) ? 'Mondweep Chakravorty\'s voice' : raw.split(' (')[0];
+    const sound = voiced ? `Voiced: ${name}` : 'Silent: not voiced yet';
+    const film = dir.startsWith('blocks/') ? `${D.title} (scene blocks proposal)` : D.title;
+    if (!groups.has(film)) groups.set(film, { film, dir, rows: [] });
+    groups.get(film).rows.push({ ver, slug, len: c.seconds, sound, changed: c.changed ? new Date(c.changed).toISOString().slice(0, 16).replace('T', ' ') + ' UTC' : '', commit: c.commit });
+  }
+  const num = (v) => v.replace(/^v/, '').split('.').map(Number);
+  const cmp = (a, b) => { const x = num(a.ver), y = num(b.ver); return (y[0] - x[0]) || (y[1] - x[1]); };
+  const order = (g) => { const m = g.dir.match(/^film(\d+)/); return m ? Number(m[1]) + (g.dir.includes('/') ? 0.5 : 0) : 99; };
+  const list = [...groups.values()].sort((a, b) => order(a) - order(b));
+  const section = (g) => `<h2 id="${esc(g.dir.replace(/\W+/g, '-'))}">${esc(g.film)}</h2>
+<table>
+<thead><tr><th scope="col">Version</th><th scope="col">Length</th><th scope="col">Sound</th><th scope="col">Last changed</th></tr></thead>
+<tbody>${g.rows.sort(cmp).map((r, k) => `<tr><td><a href="/drafts/${esc(r.slug)}/">${esc(r.ver)}</a>${k === 0 ? ' (latest)' : ''}</td><td>${mmss(r.len)}</td><td>${esc(r.sound)}</td><td>${esc(r.changed)}</td></tr>`).join('')}</tbody>
+</table>`;
+  write('site/drafts/index.html', shell({
+    id: 'drafts', path: '/drafts/', title: 'All draft films',
+    desc: 'Every draft film for the Seven Sisters Conservatoire, newest version first, each playable in the browser: not approved, nothing published.',
+    body: `${mainOpen()}
+<div class="mark">Drafts, not approved</div>
+<h1>All draft films</h1>
+<p class="lede">Every draft made for the Seven Sisters Conservatoire, grouped by film, newest version first. Each plays live in the browser. Nothing here is approved or published; approved films become releases on the <a href="/video/">video page</a>. This list is rebuilt with the site, so a new draft appears here as soon as it has a draft page.</p>
+${list.map(section).join('\n')}
+</main>`,
+  }));
+}
 if (existsSync('blocks/site/index.html')) cpSync('blocks/site', 'site/blocks', { recursive: true });
 if (existsSync('blocks/feedback')) cpSync('blocks/feedback', 'site/blocks/feedback', { recursive: true });
 
