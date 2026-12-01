@@ -1,1 +1,10 @@
-{"about":"New scene blocks (blocks/scenes/<id>/scene.js). Add yours: id, title, beat (copy from its meta).","scenes":[]}
+{
+ "about": "New scene blocks (blocks/scenes/<id>/scene.js). Add yours: id, title, beat (copy from its meta).",
+ "scenes": [
+  {
+   "id": "ssc3-suite",
+   "title": "The Brahmaputra Suite, the concert, join us",
+   "beat": "Four threads, one per tradition, are woven into one braid, the Brahmaputra Suite, one movement for each; then a stage lights in turn (Roots, Meeting, Suite) for Saturday 5 June 2027; then the call to join us."
+  }
+ ]
+}

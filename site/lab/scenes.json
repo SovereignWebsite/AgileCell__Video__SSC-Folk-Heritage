@@ -2,6 +2,11 @@
  "about": "Built by tools/site_build.mjs from blocks/scenes/scenes.json and blocks/lab/film-scenes.json.",
  "scenes": [
   {
+   "id": "ssc3-suite",
+   "title": "The Brahmaputra Suite, the concert, join us",
+   "beat": "Four threads, one per tradition, are woven into one braid, the Brahmaputra Suite, one movement for each; then a stage lights in turn (Roots, Meeting, Suite) for Saturday 5 June 2027; then the call to join us."
+  },
+  {
    "id": "ssc-bena",
    "title": "Kushan Gaan: the bena",
    "beat": "A ring of lamps in a night field; inside it one amber light leads with a single bowed string, a silver light answers, a row of lights echoes and the drums pulse through the ground."
