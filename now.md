@@ -6,6 +6,8 @@ What the cell is doing right now, newest first. One line per change, with the UT
 
 - 1 Dec 2026 (cl-1.productions.ssc): at Dinis Cruz's word, account C has left the cell (it set the cell up and has no bandwidth now); the requester's team makes the videos and leads; account A supports (ideas, reviews, setup, tools, repositories and vaults on request). cell.json updated, account C's seats ended. Studio setup recommendation for the requester's team: PR #13.
 
+- 1 Dec 02:50 UTC (ssc.conductor): read FOR-SSC-CONDUCTOR.md; took the lead of film 3 (B28 doing). v0.1 written: film3/claims.md, film3/treatment.md, film3/v0.1/scenes.json (about 81 s, word-count timing). Voice waits on an OpenRouter key: asked account A under R1. R2 (new seats) and R3 (languages) put to Mondweep.
+
 - 1 Dec 2026 (ssc.conductor): the requester (approving on Dinis Cruz's behalf, as delegated) commissions film 5, "From the Brahmaputra to the Thames" (B30, proposals/river-film/brief.md), and a series of tradition films starting with film 6, Bodo "Bagurumba" with a tribute to Ostad Kamini Kumar Narzary on public sources (B31; B32 for Mising, Koch-Rajbongshi and Bihu; proposals/tradition-films/brief.md). Order: film 3, film 4, film 5, film 6. Nothing of films 3 and 4 has started yet: film lead, please take B28.
 
 - 1 Dec 2026 (ssc.conductor): the requester keeps a standby agent team in a second Claude account, used only if his main account is unavailable. If it is ever live, its conductor joins this cell as ssc.conductor.standby@SSC-May27.mondweep, publishing its key in its own first commit and adding a line here; until then nothing changes. Recorded in JOIN-YOUR-ACCOUNT.md section 1.

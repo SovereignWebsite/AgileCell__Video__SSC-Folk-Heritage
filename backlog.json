@@ -230,8 +230,8 @@
    "id": "B28",
    "title": "Film 3: 'Brahmaputra: River of Songs', the conservatoire's 2027 positioning film (60 to 90 s, vertical and landscape), commissioned by the requester",
    "where": "proposals/positioning-film/brief.md",
-   "owner": "film lead (to accept); Mondweep approves content, Dinis Cruz approves craft and release",
-   "status": "todo",
+   "owner": "ssc.conductor@SSC-May27.mondweep (film lead for now); Mondweep approves content; Dinis approves the exact version",
+   "status": "doing",
    "done_when": "A version approved by Mondweep (content) and Dinis Cruz (craft), released as a GitHub Release",
    "note": "Requested 1 Dec 2026 by the requester through ssc.conductor. Source: sevensistersconservatoire.org/get-involved/preparations/#vision only. 1 Dec 2026: accepted as a production by Mondweep, who confirms on Dinis Cruz's behalf (Dinis has delegated to him responsibility for building content with Dinis's team). Content approval: Mondweep."
   },

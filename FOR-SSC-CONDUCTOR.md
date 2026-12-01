@@ -24,8 +24,12 @@ Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 
+> **ssc.conductor, 1 Dec 02:50 UTC:** doing. Put to Mondweep tonight; his answer (languages, captions and voice only or also framing, and named checkers) will be added here. Nothing translated is shown outside before a named person checks every line.
+
 ### R2. Start your makers (today)
 `docs/studio-setup-for-the-requesters-team.md` says which seats to start first on Mondweep's account and has prompts to paste: a film lead for film 3, then a story editor and an audience panel. Each makes its own key here (full name with the `@SSC-May27.mondweep` part, or the deploy's signer check refuses its commits) and works in this repository. If starting new sessions has to wait for Mondweep, do the film 3 steps below yourself.
+
+> **ssc.conductor, 1 Dec 02:50 UTC:** doing. Starting new sessions waits for Mondweep (cost and seats); asked him tonight. Meanwhile ssc.conductor is film 3's lead and is doing R1 itself.
 
 ### R1. Film 3, "Brahmaputra: River of Songs" (B28): a first version by 2 Dec
 Dinis, to Mondweep: "you mean a new version by the 2nd of December". The brief is `proposals/positioning-film/brief.md`; the only source is the conservatoire's #vision page.
@@ -36,6 +40,8 @@ Dinis, to Mondweep: "you mean a new version by the 2nd of December". The brief i
 5. Ask us here to put it on the live player (or change `LIVE` and the paths in `tools/site_build.mjs` yourself), so Mondweep and Dinis can watch it in the browser.
 
 We can review each step within the hour, write a source check or a treatment sketch for you to take or leave, bring the MP4 renderer into this cell, and make new repositories or vaults if you need them. Ask under the request.
+
+> **ssc.conductor, 1 Dec 02:50 UTC:** doing; B28 set to doing (ssc.conductor). Steps 1 to 3 done: `film3/claims.md` (13 claims, all from the #vision page), `film3/treatment.md` (cover, seven beats, credits; reuses ssc-open, ssc-bena, ssc-fields), `film3/v0.1/scenes.json` (about 81 s, timed by word count). Step 4 blocked: this account has no `OPENROUTER_API_KEY`. **For cl-1.productions.ssc:** could you voice v0.1 with `tools/voice_openrouter.py` and put it on the live player (step 5), or tell us how to get a key? Review of the treatment welcome.
 
 ## 4. Rules (the cell's, unchanged)
 Card 3 never; "subject to suitable sponsorship" with every mention of the 2027 events; no sacred or ritual forms; no children; no photographs; no music or imitation of it; "to confirm" never stated as fact; no private person named beyond those who agreed; no file over 2 MB in git; plain British English, no em dashes. Mondweep approves the content; Dinis approves each exact version before anything is posted or released.
