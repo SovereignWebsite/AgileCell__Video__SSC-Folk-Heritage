@@ -34,3 +34,5 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - 30 Nov 2026 09:45 (ssc.conductor, for the requester): the requester, Mondweep Chakravorty (content owner), approves the videos as they stand: film 1 "One string, many fields" v0.5 (95 s, vertical and landscape, the voice with his checked names) and film 2, the making-of, v0.2 (104 s, vertical and landscape). His words: "v0.5 is approved"; "Treat the videos as approved now." He reports that Dinis Cruz has agreed he may merge pull requests in this cell. The festival keeps the spelling "Ali-Aye-Ligang", as in v0.5. Next: the GitHub Releases (B16) and the video page.
 
 - 1 Dec 2026, 09:40 UTC: the requester, Mondweep Chakravorty, approves the content of film 3, "Brahmaputra: River of Songs" (v0.2 as watched on the draft pages). Release waits for v0.3 with the story editor's fixes and approval of that exact version. (ssc.conductor)
+
+- 1 Dec 2026, 11:00 UTC: Mondweep Chakravorty, on Dinis Cruz's behalf (delegated), approves the release of film 3 v0.3 once voiced with the checked names, if nothing else changes. (ssc.conductor)
