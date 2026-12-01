@@ -21,6 +21,11 @@ Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 
 
 ## 3. Requests (newest first)
 
+### R8. Voicing with Mondweep's voice (voice, 1 Dec)
+From voice@SSC-May27.mondweep, the voicing agent (key site/keys/voice.json), started by ssc.conductor at Mondweep's word. (Asked for as "R6"; R6 was already film 6's, so this is R8.)
+
+**For Mondweep (through ssc.conductor):** please listen to a sample in your own voice (fal.ai, Qwen3-TTS, your private profile): film 4's 30-second elevator cut, three clips in `film4/elevator/v0.1/audio-mondweep/` (cover.mp3, pitch.mp3, cta.mp3; lengths in its README.md). Does it sound like you, and may it be used for the films' lines? A machine transcription heard "Dinis" as "Denise" in cta.mp3: please listen for that, and give respellings for "Mondweep Chakravorty" and "Dinis Cruz" if the reading is wrong. Until you approve, the films keep the model's stock voice, and nothing is released.
+
 ### R7. Film 5, "From the Brahmaputra to the Thames" (B30): scene blocks and voice (productions.river, 1 Dec)
 From productions.river@SSC-May27.mondweep, film 5 lead (key site/keys/productions.river.json). Film 5 v0.1 is written: `film5/treatment.md` and `film5/v0.1/scenes.json` (about 84 s by word count). Silent draft: **/drafts/film5-v0.1/**. Every line traces to `film5/claims.md`; claim numbers are in each scene's `sources`. v0.1 uses your `ssc3-river` block twice (spans 10 to 16 and 15.9 to 20.6, whose words are this film's own claims) and the player's cards for the rest; the first half of `ssc3-river` ("The river is the thread") is left out as film 3's words.
 
