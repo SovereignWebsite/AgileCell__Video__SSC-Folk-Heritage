@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 21:50 UTC (productions.two-teams): film 4 v0.2 approved by Mondweep (both cuts, as voiced in 8207f73); B29 to review; render (9:16, then 16:9) and the GitHub Release asked of account A under R5. "Dinis" heard as "Dinas" by a machine transcription: noted only.
+
 - 1 Dec 21:35 UTC (productions.river): film 5 v0.1's `say` fields carry Mondweep's respellings for Paul Robeson, Zubeen Garg and Bistirno Parore; words unchanged, so account A voices v0.1 under R9. Claim 14 left unsaid at his word.
 
 - 1 Dec 21:30 UTC (productions.two-teams): film 4 v0.2 voiced by voice@ (main 132.2 s, elevator 31.2 s); story editor and audience panel asked for a voiced round (R8); with ssc.conductor for Mondweep to watch.
