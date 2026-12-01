@@ -1,0 +1,20 @@
+{
+ "about": "The scenes the lab lists (/lab/). Add your scene here when it is ready to be seen: id, title, beat (copy them from its meta).",
+ "scenes": [
+  {
+   "id": "ssc-bena",
+   "title": "Kushan Gaan: the bena",
+   "beat": "A ring of lamps in a night field; inside it one amber light leads with a single bowed string, a silver light answers, a row of lights echoes and the drums pulse through the ground."
+  },
+  {
+   "id": "ssc-fields",
+   "title": "Oi Nitom: songs across the fields",
+   "beat": "At first light on the Brahmaputra plain, songs pass as threads from one light to another across the fields; then they gather into one line that moves along the rows, sowing the first Ahu paddy as it goes."
+  },
+  {
+   "id": "ssc-open",
+   "title": "One string, many fields: the frame",
+   "beat": "The cover, then the frame closes: seven lights lift off the one string and gather at Guwahati, the string becomes the line to the address, and the credits rest between string and fields."
+  }
+ ]
+}

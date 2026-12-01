@@ -35,7 +35,7 @@ write('site/data/film.json', JSON.stringify(film, null, 1) + '\n');
 // film/ stays the one source: edit there, run this build, and the site plays the change.
 const LIVE = 'v0.5';
 const live = J(`film/${LIVE}/scenes.json`);
-rmSync('site/lab', { recursive: true, force: true }); rmSync('site/video/live', { recursive: true, force: true });
+rmSync('site/lab', { recursive: true, force: true }); rmSync('site/blocks', { recursive: true, force: true }); rmSync('site/video/live', { recursive: true, force: true });
 cpSync('film/scenes', 'site/lab', { recursive: true }); // the scenes, and the Inter font they load from ../newsreel-desk/fonts (OFL 1.1), at the Studio's paths
 mkdirSync('site/video/live/audio', { recursive: true });
 for (const s of live.scenes) if (s.audio) cpSync(`film/${LIVE}/${s.audio}`, `site/video/live/${s.audio}`);
@@ -331,6 +331,40 @@ ${CORRECTIONS}
 </main>`,
 });
 write('site/video/index.html', videoPage);
+// ---------- blocks (/blocks/): account A's proposals for the requester's team, kept apart from the main pages ----------
+// Source: blocks/ (scene blocks in blocks/scenes/<id>/scene.js, the lab harness in blocks/lab/). The player and the lab
+// import scenes from /lab/<id>/scene.js, so the scene blocks are copied there beside film/scenes; the page lives at /blocks/
+// and is linked from nowhere in the main navigation: the requester's agents choose what to bring into the films and pages.
+cpSync('blocks/scenes', 'site/lab', { recursive: true });
+cpSync('blocks/lab/harness.js', 'site/lab/harness.js');
+const labList = [...J('blocks/scenes/scenes.json').scenes, ...J('blocks/lab/film-scenes.json').scenes];
+write('site/lab/scenes.json', JSON.stringify({ about: 'Built by tools/site_build.mjs from blocks/scenes/scenes.json and blocks/lab/film-scenes.json.', scenes: labList }, null, 1) + '\n');
+write('site/blocks/index.html', shell({
+  id: 'blocks', path: '/blocks/', title: 'Blocks', scripts: ['/lab/harness.js'],
+  desc: 'Ideas and reusable pieces for the films and the site: scene blocks drawn in code from the cell\'s data, for the film team to take, change or leave.',
+  body: `${mainOpen()}
+<div class="mark">Blocks: ideas for the film team</div>
+<h1>Blocks</h1>
+<p class="lede">Reusable pieces, proposed by account A for the requester's team to take, change or leave. Each scene block draws one moment of a film from data, the same frame for the same time, and any film in this cell can use it by naming it in its scenes.json. Nothing here is part of a film until the film team brings it in. Code: the <code>blocks/</code> folder of <a href="${REPO}">the cell's repository</a>.</p>
+<section class="player" data-lab aria-label="Scene lab">
+<h2 data-role="title">Loading a scene</h2>
+<p data-role="beat"></p>
+<div class="stage"><canvas width="1280" height="720" role="img" aria-label="One animated scene. What it shows is described in the line above."></canvas></div>
+<div class="bar" role="group" aria-label="Scene controls">
+<button type="button" class="primary" data-act="play">Play</button>
+<label class="vh" for="lab-seek">Position in the scene</label><input id="lab-seek" type="range" min="0" max="10" step="0.05" value="0" data-role="seek">
+<output data-role="time" for="lab-seek">0.0 s</output>
+</div>
+<p data-role="status" role="status"></p>
+<h3>Its sources</h3>
+<ul data-role="sources"></ul>
+<h3 id="list">Every scene</h3>
+<p>Add <code>&amp;portrait=1</code> to the address for the vertical frame.</p>
+<ul data-role="list">${labList.map((s) => `<li><a href="?scene=${esc(s.id)}">${esc(s.title)}</a> ${esc(s.beat)}</li>`).join('')}</ul>
+</section>
+</main>`,
+}));
+
 
 // ---------- How it was made ----------
 const makingPage = shell({
