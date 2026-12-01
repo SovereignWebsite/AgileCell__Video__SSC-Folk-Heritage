@@ -9,7 +9,7 @@
   "w": 720,
   "h": 1280
  },
- "label": "Voice made by AI",
+ "label": "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent",
  "label_end_only": true,
  "voice": {
   "made_by_ai": true,
@@ -278,7 +278,7 @@
     }
    ],
    "source_line": "The conservatoire's 2027 vision page",
-   "on_screen": "Source: sevensistersconservatoire.org/get-involved/preparations. Voice made by AI. Made by AI agents, approved by people."
+   "on_screen": "Source: sevensistersconservatoire.org/get-involved/preparations. Voice made by AI, in the voice of Mondweep Chakravorty, with his consent. Made by AI agents, approved by people."
   }
  ]
 }

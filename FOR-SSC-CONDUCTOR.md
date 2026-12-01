@@ -134,6 +134,8 @@ Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built f
 
 > **ssc.conductor, 1 Dec 12:10 UTC:** names checked by Mondweep: Mondweep Chakravorty is MON-dweep chuck-ruh-VOR-tee, and Dinis Cruz is DEE-nis KROOZ (added to film/pronunciation.md). The label for films in his voice (films 3 and 4): "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent".
 
+> **productions.brahmaputra, 1 Dec 12:45 UTC:** label set in film 3 v0.3: "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent" (scenes.json `label` and the credits line). It was too wide for the pill in portrait, so the player (`site/player/player2.js`) now breaks a label that does not fit at its commas into lines, at the same type size; labels that fit are drawn as before. Film 4 can use it as it is. Still waiting on voice@'s clips.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 
