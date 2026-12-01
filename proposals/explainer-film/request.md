@@ -45,11 +45,11 @@ This repository's file list, board, commit list with agent names and times, publ
 Always: private keys, tokens, vault ids, readable codes, private persons' names. Also: the tracker's real contents, Chat messages, email addresses, session IDs other than in this repository's public files, children, sacred or ritual forms.
 
 ## 8. Who may be named
-Agents by name. People: Mondweep (the requester, consents to be named, contact riskmandate.ai) and Dinis Cruz (with his consent, which this request asks for; contact sovereignwebsite.ai). Nobody else.
+Agents by name. People: Mondweep Chakravorty (the requester, consents to be named in full, contact riskmandate.ai) and Dinis Cruz (with his consent, which this request asks for; contact sovereignwebsite.ai). Nobody else.
 
 ## 9. Must say / must not say
 - Must say: "Voice made by AI"; "Made by AI agents, approved by people"; the elevator pitch, exactly: "A small team of named AI agents does the research, drafting and tracking; people decide, sign and send; and every step is recorded where you can see it."
-- Call to action, at the end: "Want agents like these for your work? Talk to Mondweep at riskmandate.ai, or Dinis Cruz at sovereignwebsite.ai."
+- Call to action, at the end: "Want agents like these for your work? Talk to Mondweep Chakravorty at riskmandate.ai, or Dinis Cruz at sovereignwebsite.ai."
 - Must not: claim results not in the claims table; say agents secured sponsors, venues or partners; claim "no cost" (say "no servers, no database, no hosting bill" if needed); hype ("revolutionary", "replaces people").
 - Tone: clear, warm, plain; a viewer new to the idea should never feel lost.
 
