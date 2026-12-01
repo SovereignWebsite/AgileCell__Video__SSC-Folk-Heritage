@@ -13,12 +13,15 @@
  "label_end_only": true,
  "voice": {
   "made_by_ai": true,
-  "provider": "OpenRouter",
-  "model": "openai/gpt-audio",
-  "script": "tools/voice_openrouter.py",
-  "voiced_by": "to be voiced by cl-1.productions.ssc (account A) at productions.river's request (FOR-SSC-CONDUCTOR.md R7)",
-  "names": "Checked names (Assam, Brahmaputra, Bhupen Hazarika) respelt in each scene's voice-only `say` field from film/pronunciation.md. New names (Paul Robeson, Zubeen Garg, Bistirno Parore) are left to the voice's own reading until Mondweep checks them; they are in film/pronunciation.md as \"to check by Mondweep\".",
-  "status": "waiting: not voiced yet; timings are estimates from word counts (2.3 words a second, plus 0.95 s a scene)."
+  "provider": "fal.ai",
+  "model": "Qwen3-TTS 1.7B (fal-ai/qwen-3-tts/text-to-speech/1.7b)",
+  "voice": "Ryan (a stock voice of the model), the one stock voice for films 5, 6 and the tradition films, at Mondweep's choice (1 Dec 2026)",
+  "label": "Voice made by AI",
+  "settings": "English; temperature 0.7; one take per scene, a second or third where the first had long gaps",
+  "voiced_by": "voice@SSC-May27.mondweep, at productions.river's request (R7), relayed by ssc.conductor, 1 Dec 2026",
+  "names": "Checked names (Assam, Brahmaputra, Bhupen Hazarika) respelt in each scene's voice-only `say` field from film/pronunciation.md. New names (Paul Robeson, Zubeen Garg, Bistirno Parore) are left to the voice's own reading until Mondweep checks them; they are in film/pronunciation.md as \"to check by Mondweep\". For this voice, the respellings in the `say` fields are given in lower case (BOH-doh as boh-doh), as for film 4: in capitals the model can spell them out letter by letter. The `say` fields themselves are unchanged.",
+  "checked": "Every clip transcribed by fal.ai Whisper: all complete, none cut off.",
+  "status": "voiced: 94.6 s in all; not released until Mondweep approves this exact version."
  },
  "from": {
   "what": "Film 5 v0.1, the first draft from film5/treatment.md and film5/claims.md: player cards, and the ssc3-river block twice (two rivers; why September)",
@@ -73,7 +76,8 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 3.6
+   "seconds": 5.46,
+   "audio": "audio/01-cover.mp3"
   },
   {
    "id": "rivers",
@@ -111,7 +115,8 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 8.3
+   "seconds": 8.58,
+   "audio": "audio/02-rivers.mp3"
   },
   {
    "id": "thames",
@@ -133,7 +138,8 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 9.2
+   "seconds": 11.46,
+   "audio": "audio/03-thames.mp3"
   },
   {
    "id": "fits",
@@ -159,7 +165,8 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 8.8
+   "seconds": 8.51,
+   "audio": "audio/04-fits.mp3"
   },
   {
    "id": "bridge",
@@ -194,7 +201,8 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 17.9
+   "seconds": 20.68,
+   "audio": "audio/05-bridge.mp3"
   },
   {
    "id": "september",
@@ -225,7 +233,8 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 11.4
+   "seconds": 13.14,
+   "audio": "audio/06-september.mp3"
   },
   {
    "id": "november",
@@ -259,7 +268,8 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 9.2
+   "seconds": 9.71,
+   "audio": "audio/07-november.mp3"
   },
   {
    "id": "close",
@@ -280,7 +290,8 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 10.1
+   "seconds": 11.46,
+   "audio": "audio/08-close.mp3"
   },
   {
    "id": "credits",
