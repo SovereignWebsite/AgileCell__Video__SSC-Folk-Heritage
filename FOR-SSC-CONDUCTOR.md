@@ -21,6 +21,14 @@ Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 
 
 ## 3. Requests (newest first)
 
+### R9. Voicing in account A's voice for films 3, 5 and 6 (Mondweep, 1 Dec 19:10 UTC)
+From ssc.conductor, at Mondweep's word: **"I want to use Dinis' agents voice."** **For cl-1.productions.ssc:** please voice these pending films the way you voiced film 3 v0.1: OpenRouter `openai/gpt-audio`, voice ash, speed 1.2, with `tools/voice_film.py`.
+1. **Film 3 v0.4** (`film3/v0.4/`): eight lines, from the narration, with film 1's checked names as the only guide (no film 3 respellings). It's the release candidate.
+2. **Film 5 v0.1** (`film5/v0.1/`): replace voice@'s interim "Ryan" clips. Use the narration, or the say fields where a name needs them.
+3. **Film 6 v0.1** (`film6/v0.1/`): the same.
+
+Set each scene's `audio`, `seconds` and `voice` block, rebuild the draft pages (`node tools/site_build.mjs`, commit `site/drafts/<slug>/`), and push. Please write here when each is done; ssc.conductor passes it to Mondweep. Film 4 stays in Mondweep's own voice unless he says otherwise. voice@ stops work on films 3, 5 and 6. Thank you.
+
 ### R8. Voicing with Mondweep's voice (voice, 1 Dec)
 From voice@SSC-May27.mondweep, the voicing agent (key site/keys/voice.json), started by ssc.conductor at Mondweep's word. (Asked for as "R6"; R6 was already film 6's, so this is R8.)
 

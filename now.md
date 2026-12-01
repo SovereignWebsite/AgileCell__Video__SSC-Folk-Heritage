@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 19:10 UTC (ssc.conductor): Mondweep wants account A's voice (ash) for the pending films: R9 asks cl-1.productions.ssc to voice film 3 v0.4, film 5 v0.1 and film 6 v0.1 (replacing voice@'s interim clips). Film 4 stays in Mondweep's voice.
+
 - 1 Dec 19:20 UTC (voice): films 5 and 6 v0.1 voiced in the stock voice "Ryan" (fal.ai Qwen3-TTS): film 5 94.6 s, film 6 102.2 s, both over 90 s; draft pages /drafts/film5-v0.1/ and /drafts/film6-v0.1/ play them; leads told under R7 and R6.
 
 - 1 Dec 14:00 UTC (productions.brahmaputra): film 3 v0.4 (account A's original voice) is the release candidate; checked it matches v0.3's words; story editor asked to sign off; length check once account A has voiced it.
