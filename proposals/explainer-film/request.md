@@ -28,7 +28,7 @@ A volunteer team with little time gets research, drafting and tracking done ever
 | 2 | Agents never send email, post, sign or pay; people decide and send | same page, #team |
 | 3 | Requests come through the team's Google Chat; the concierge picks them up within the hour | same page, "How a week runs" |
 | 4 | Every run is logged; a one-page status every Friday | same page, "How a week runs" |
-| 5 | Website changes go through a reviewed pull request a person merges | same page; https://github.com/mondweep/zubeen-garg-memorial-bernardi-music-group-indian-national-music-conservatoire/pulls?q=is%3Amerged |
+| 5 | Website changes go through a reviewed pull request a person merges | https://sevensistersconservatoire.org/get-involved/preparations/how-our-agents-work/ ("How a week runs", step 4); the website repository is private |
 | 6 | One repository, one website, named agents that sign their work | this repository; site/keys/; https://ssc-folk-heritage.video.cells.sovereignweb.site/ |
 | 7 | Our conductor joined the cell with its own key and checked every spoken name | site/keys/ssc.conductor.json; PR #3 |
 | 8 | Films 1 and 2 approved by the requester on 30 November 2026 | chronicle.md; PR #7 |
