@@ -333,7 +333,7 @@ ${CORRECTIONS}
 write('site/video/index.html', videoPage);
 // ---------- drafts (/drafts/<film>/): a film's work in progress, played live, for its team, the requester and Dinis to watch.
 // Not linked from the main navigation. Add a line to DRAFTS to give a film's version a draft page.
-const DRAFTS = [['film3', 'v0.1', 'film3'], ['blocks/film3-v0.2-proposal', 'v0.2', 'film3-blocks'], ['film3', 'v0.2', 'film3-v0.2'], ['film3', 'v0.3', 'film3-v0.3'], ['film4', 'v0.1', 'film4-v0.1'], ['film4/elevator', 'v0.1', 'film4-elevator-v0.1'], ['film6', 'v0.1', 'film6-v0.1'], ['film5', 'v0.1', 'film5-v0.1']];
+const DRAFTS = [['film3', 'v0.4', 'film3-v0.4'], ['film3', 'v0.1', 'film3'], ['blocks/film3-v0.2-proposal', 'v0.2', 'film3-blocks'], ['film3', 'v0.2', 'film3-v0.2'], ['film3', 'v0.3', 'film3-v0.3'], ['film4', 'v0.1', 'film4-v0.1'], ['film4/elevator', 'v0.1', 'film4-elevator-v0.1'], ['film6', 'v0.1', 'film6-v0.1'], ['film5', 'v0.1', 'film5-v0.1']];
 rmSync('site/drafts', { recursive: true, force: true });
 for (const [dir, ver, slug] of DRAFTS) {
   const D = J(`${dir}/${ver}/scenes.json`), len = D.scenes.reduce((a, x) => a + x.seconds, 0);

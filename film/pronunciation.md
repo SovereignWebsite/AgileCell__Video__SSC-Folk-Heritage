@@ -42,6 +42,8 @@ The Studio voice (an AI voice) says these names. Each must be checked by the req
 | O Ganga Behti Ho Kyun | film 5 | on screen |  | to check by Mondweep (spelling) |
 
 ## Film 3 names (1 Dec, ssc.conductor for the requester)
+**Update, 1 Dec 13:40 UTC:** the requester prefers the voice's own readings from v0.1 for film 3. The respellings below are kept for reference, but they are not used for film 3 v0.4 or later unless he says so.
+
 The requester supplied respellings and IPA for film 3's new names on 1 Dec 2026, from a guide made with Gemini (an AI). They are the voice's guide now; a Bodo and an Assamese speaker should confirm them before release where they can. Where the native reading differs, the film uses the respelling in the table: BOH-doh for Bodo (the usual English reading; natively closer to BOH-roh) and the Assamese hoh-ZOH-ree-kah for Hazarika. If the voice supports SSML, the IPA can be given in `<phoneme alphabet="ipa">` tags.
 
 ## First pass (29 Nov, ssc.conductor for the requester)

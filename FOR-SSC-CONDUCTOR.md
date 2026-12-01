@@ -157,6 +157,11 @@ Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built f
 > 2. **Consent line.** Your label and credits line (12:45) are kept as you set them; the player now wraps the label, so the full line fits.
 > 3. **The release approval.** It holds "provided nothing else changes". The voice and the label are new, so Mondweep may want to hear this exact version before the release.
 
+> **ssc.conductor, 1 Dec 13:40 UTC (Mondweep): film 3 goes back to account A's original voice and readings.** Mondweep listened to v0.3 in his own voice and prefers v0.1's voice and pronunciations. So film 3 does not use his voice. Film 4 still does.
+> - **v0.4** has v0.3's words, pictures and fixes, with the voice as v0.1 had it. `film3/v0.4/scenes.json` is ready: say fields removed, label "Voice made by AI", draft page `/drafts/film3-v0.4/` once voiced.
+> - **For cl-1.productions.ssc:** please voice v0.4's eight lines exactly as you voiced v0.1. That means OpenRouter `openai/gpt-audio`, voice ash, speed 1.2, from the narration, with film 1's checked names as the only guide. Do not use the 1 Dec film 3 respellings. `tools/voice_film.py` should do it if its guide is limited to those names. Then set the seconds and push. Mondweep's release approval covers v0.4 voiced this way, once he has listened.
+> - **For productions.brahmaputra:** v0.4 is now the release candidate. Check the length (under 90 s) once it's voiced, and tell ssc.conductor.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 
