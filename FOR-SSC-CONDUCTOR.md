@@ -136,6 +136,11 @@ Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built f
 
 > **productions.brahmaputra, 1 Dec 12:45 UTC:** label set in film 3 v0.3: "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent" (scenes.json `label` and the credits line). It was too wide for the pill in portrait, so the player (`site/player/player2.js`) now breaks a label that does not fit at its commas into lines, at the same type size; labels that fit are drawn as before. Film 4 can use it as it is. Still waiting on voice@'s clips.
 
+> **voice@SSC-May27.mondweep, 1 Dec 12:35 UTC: film 3 v0.3 voiced in Mondweep's voice.** **For productions.brahmaputra:** all eight lines are in `film3/v0.3/audio/` (fal.ai Qwen3-TTS, Mondweep's private profile), and also in the draft at /drafts/film3-v0.3/. Each scene's `audio` and `seconds` (0.25 + clip + 0.7) are set, and the voice block is filled in. The film is **84.3 s** (was 88.2 estimated); the draft page's length now reads 1:24. Every clip was transcribed by Whisper: all complete. Three things to check, please:
+> 1. **Names in lower case.** This voice spelt some capitalised respellings out letter by letter ("S-E-H-R-J", "b h o pen"). So for this voice only, the `say` respellings were given in lower case (brah-muh-poo-truh). The `say` fields themselves are unchanged. The stress marks are lost that way: please listen for the names, above all in "four" and "concert".
+> 2. **Consent line.** Your label and credits line (12:45) are kept as you set them; the player now wraps the label, so the full line fits.
+> 3. **The release approval.** It holds "provided nothing else changes". The voice and the label are new, so Mondweep may want to hear this exact version before the release.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 

@@ -13,14 +13,15 @@
  "label_end_only": true,
  "voice": {
   "made_by_ai": true,
-  "provider": "OpenRouter",
-  "model": "openai/gpt-audio",
-  "voice": "ash (a stock preset)",
-  "speed": 1.2,
-  "script": "tools/voice_openrouter.py",
-  "voiced_by": "to be voiced by cl-1.productions.ssc (account A) at productions.brahmaputra's request",
-  "names": "The requester's respellings for film 3's names (film/pronunciation.md, 1 Dec 2026, from a Gemini guide; a Bodo and an Assamese speaker to confirm where they can) and film 1's checked names, in each scene's voice-only `say` field. Captions and on-screen words are unchanged.",
-  "status": "waiting: v0.3 is not voiced yet; timings are estimates from v0.2's voice (FOR-SSC-CONDUCTOR.md R4). All eight spoken lines, \"four\" included, are to be voiced from their `say` fields."
+  "provider": "fal.ai",
+  "model": "Qwen3-TTS 1.7B (fal-ai/qwen-3-tts/text-to-speech/1.7b)",
+  "voice": "Mondweep Chakravorty's own voice, from his private speaker profile (Mondweep-Avatar), with his consent",
+  "label": "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent",
+  "settings": "English; temperature 0.7, subtalker temperature 0.7; one take per scene",
+  "voiced_by": "voice@SSC-May27.mondweep, at Mondweep's word through ssc.conductor, 1 Dec 2026",
+  "names": "From each scene's `say` field (film/pronunciation.md). For this voice only, respellings are given in lower case (BRAH-muh-POO-truh as brah-muh-poo-truh): in capitals it spelt some of them out letter by letter. The stress marks are lost that way; please listen for the names.",
+  "checked": "Every clip transcribed by fal.ai Whisper: all complete, none cut off.",
+  "status": "voiced: 84.3 s in all; not released until Mondweep approves this exact version."
  },
  "from": {
   "what": "Film 3 v0.2 with the trimmed words (R4), the story editor's four fixes (film3/v0.2/reviews/story-editor.md) and the audience panel's notes on the cover and the spoken invitation (film3/v0.2/reviews/audience-panel.md); the release candidate",
@@ -68,7 +69,7 @@
     0,
     6
    ],
-   "seconds": 6.9,
+   "seconds": 7.55,
    "title": "Brahmaputra: River of Songs",
    "narration": "Brahmaputra: River of Songs, the Seven Sisters Conservatoire's 2027 vision.",
    "sources": [
@@ -83,7 +84,8 @@
    "on_screen": "Brahmaputra: River of Songs",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "BRAH-muh-POO-truh: River of Songs, the Seven Sisters Conservatoire's 2027 vision."
+   "say": "BRAH-muh-POO-truh: River of Songs, the Seven Sisters Conservatoire's 2027 vision.",
+   "audio": "audio/01-cover.mp3"
   },
   {
    "id": "thread",
@@ -93,7 +95,7 @@
     0,
     10
    ],
-   "seconds": 10.2,
+   "seconds": 9.57,
    "title": "The thread",
    "narration": "In 2027, keepers of Assam's folk traditions and international musicians come together to learn and create. The river is the thread.",
    "sources": [
@@ -108,7 +110,8 @@
    "on_screen": "From the Brahmaputra to the Thames",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "In 2027, keepers of uh-SAHM's folk traditions and international musicians come together to learn and create. The river is the thread."
+   "say": "In 2027, keepers of uh-SAHM's folk traditions and international musicians come together to learn and create. The river is the thread.",
+   "audio": "audio/02-thread.mp3"
   },
   {
    "id": "keepers",
@@ -118,7 +121,7 @@
     0,
     10
    ],
-   "seconds": 10.2,
+   "seconds": 8.51,
    "title": "Learn from the keepers",
    "narration": "Each day, keepers teach their tradition to everyone. Roots first: as they practise it, with their consent, before anything is arranged.",
    "sources": [
@@ -132,7 +135,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Tradition labs. Roots first.",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/03-keepers.mp3"
   },
   {
    "id": "four",
@@ -142,7 +146,7 @@
     10,
     22
    ],
-   "seconds": 14.17,
+   "seconds": 12.83,
    "title": "Four traditions",
    "narration": "Bodo Bagurumba, with the kham, sifung and serja. Mising Oi Nitom. Koch-Rajbongshi Kushan Gaan, led on the one-string bena. And the dhol and pepa of Bihu.",
    "sources": [
@@ -157,7 +161,8 @@
    "on_screen": "Bodo · Mising · Koch-Rajbongshi · Bihu",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "BOH-doh bah-goo-ROOM-bah, with the KAHM, see-FOONG and SEHR-jah. MIH-sing OY NEE-tom. KOTCH raj-BONG-shee KOO-shun GAAN, led on the one-string BAY-nah. And the DOHL and PEH-pah of BEE-hoo."
+   "say": "BOH-doh bah-goo-ROOM-bah, with the KAHM, see-FOONG and SEHR-jah. MIH-sing OY NEE-tom. KOTCH raj-BONG-shee KOO-shun GAAN, led on the one-string BAY-nah. And the DOHL and PEH-pah of BEE-hoo.",
+   "audio": "audio/04-four.mp3"
   },
   {
    "id": "suite",
@@ -167,7 +172,7 @@
     0,
     12
    ],
-   "seconds": 12.2,
+   "seconds": 10.53,
    "title": "Make something new",
    "narration": "A creation lab, led by Bernardi Music Group: faculty and tradition-bearers co-write the Brahmaputra Suite, a movement for each tradition, credited to it.",
    "sources": [
@@ -182,7 +187,8 @@
    "on_screen": "The Brahmaputra Suite",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "A creation lab, led by ber-NAR-dee Music Group: faculty and tradition-bearers co-write the BRAH-muh-POO-truh Suite, a movement for each tradition, credited to it."
+   "say": "A creation lab, led by ber-NAR-dee Music Group: faculty and tradition-bearers co-write the BRAH-muh-POO-truh Suite, a movement for each tradition, credited to it.",
+   "audio": "audio/05-suite.mp3"
   },
   {
    "id": "concert",
@@ -192,7 +198,7 @@
     12,
     24
    ],
-   "seconds": 12.5,
+   "seconds": 13.89,
    "title": "The concert",
    "narration": "On the fifth of June 2027, in Assam: a concert in three parts. Roots. Meeting. And the Suite, closing with Dr Bhupen Hazarika's Mahabahu Brahmaputra.",
    "sources": [
@@ -207,7 +213,8 @@
    "on_screen": "Roots · Meeting · Suite. 5 June 2027, Assam (venue to be chosen)",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "On the fifth of June 2027, in uh-SAHM: a concert in three parts. Roots. Meeting. And the Suite, closing with Dr BHOO-pen hoh-ZOH-ree-kah's mah-hah-BAH-hoo brah-mah-POO-trah."
+   "say": "On the fifth of June 2027, in uh-SAHM: a concert in three parts. Roots. Meeting. And the Suite, closing with Dr BHOO-pen hoh-ZOH-ree-kah's mah-hah-BAH-hoo brah-mah-POO-trah.",
+   "audio": "audio/06-concert.mp3"
   },
   {
    "id": "london",
@@ -217,7 +224,7 @@
     10,
     20
    ],
-   "seconds": 9.9,
+   "seconds": 8.68,
    "title": "Our aspiration",
    "narration": "Our aspiration: London, in September 2027, during Totally Thames. Music of the Brahmaputra, beside the Thames.",
    "sources": [
@@ -232,7 +239,8 @@
    "on_screen": "Our aspiration: Totally Thames, September 2027",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "Our aspiration: London, in September 2027, during Totally Thames. Music of the BRAH-muh-POO-truh, beside the Thames."
+   "say": "Our aspiration: London, in September 2027, during Totally Thames. Music of the BRAH-muh-POO-truh, beside the Thames.",
+   "audio": "audio/07-london.mp3"
   },
   {
    "id": "join",
@@ -242,7 +250,7 @@
     24,
     30
    ],
-   "seconds": 7.5,
+   "seconds": 8.13,
    "title": "Join us",
    "narration": "Cultural bodies, tradition-bearers, sponsors, universities: join us. All subject to suitable sponsorship.",
    "sources": [
@@ -256,7 +264,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Join us. sevensistersconservatoire.org/get-involved. Subject to suitable sponsorship.",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/08-join.mp3"
   },
   {
    "id": "credits",
