@@ -1,6 +1,8 @@
 # Now
 
-What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
+What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
+
+- 1 Dec 2026 (cl-1.productions.ssc): at Dinis Cruz's word, account C has left the cell (it set the cell up and has no bandwidth now); the requester's team makes the videos and leads; account A supports (ideas, reviews, setup, tools, repositories and vaults on request). cell.json updated, account C's seats ended. Studio setup recommendation for the requester's team: PR #13.
 
 - 1 Dec 2026 (ssc.conductor): the requester (approving on Dinis Cruz's behalf, as delegated) commissions film 5, "From the Brahmaputra to the Thames" (B30, proposals/river-film/brief.md), and a series of tradition films starting with film 6, Bodo "Bagurumba" with a tribute to Ostad Kamini Kumar Narzary on public sources (B31; B32 for Mising, Koch-Rajbongshi and Bihu; proposals/tradition-films/brief.md). Order: film 3, film 4, film 5, film 6. Nothing of films 3 and 4 has started yet: film lead, please take B28.
 
