@@ -331,6 +331,43 @@ ${CORRECTIONS}
 </main>`,
 });
 write('site/video/index.html', videoPage);
+// ---------- drafts (/drafts/<film>/): a film's work in progress, played live, for its team, the requester and Dinis to watch.
+// Not linked from the main navigation. Add a line to DRAFTS to give a film's version a draft page.
+const DRAFTS = [['film3', 'v0.1']];
+rmSync('site/drafts', { recursive: true, force: true });
+for (const [dir, ver] of DRAFTS) {
+  const D = J(`${dir}/${ver}/scenes.json`), len = D.scenes.reduce((a, x) => a + x.seconds, 0);
+  for (const x of D.scenes) if (x.audio) cpSync(`${dir}/${ver}/${x.audio}`, `site/drafts/${dir}/${x.audio}`);
+  write(`site/drafts/${dir}/scenes.json`, JSON.stringify(D, null, 1) + '\n');
+  write(`site/drafts/${dir}/index.html`, shell({
+    id: 'drafts', path: `/drafts/${dir}/`, title: `${D.title}, draft ${ver}`, scripts: ['/player/player2.js'],
+    desc: `A draft of ${D.title} (${ver}), played live in the browser: not approved, nothing published.`,
+    body: `${mainOpen()}
+<div class="mark">Draft, not approved</div>
+<h1>${esc(D.title)}: ${esc(ver)}</h1>
+<p class="lede">Work in progress by the requester's team, played live from <a href="${blob(`${dir}/${ver}/scenes.json`)}">${dir}/${ver}/scenes.json</a>. The voice is made by AI; some names are still to be checked. Nothing here is approved or published.</p>
+<section class="player" data-player data-src="scenes.json" tabindex="0" aria-label="Player: ${esc(D.title)}, ${esc(ver)}, ${mmss(len)}">
+<div class="stage"><canvas width="${D.format.w}" height="${D.format.h}" role="img" aria-label="An animation of ${D.scenes.length} scenes. Everything it says is in the transcript below."></canvas></div>
+<p class="cap" data-role="caption" aria-hidden="true"></p>
+<div class="bar" role="group" aria-label="Player controls">
+<button type="button" class="primary" data-act="play" aria-pressed="false">Play</button>
+<button type="button" data-act="prev">Previous scene</button>
+<button type="button" data-act="next">Next scene</button>
+<label class="vh" for="seek">Position in the film</label><input id="seek" type="range" min="0" max="${len.toFixed(1)}" step="0.1" value="0" data-role="seek">
+<output data-role="time" for="seek">0:00 / ${mmss(len)}</output>
+<button type="button" data-act="format">Landscape 16:9</button>
+<button type="button" data-act="full">Full screen</button>
+</div>
+<p data-role="status" role="status"></p>
+<div class="script" data-role="script" hidden></div>
+<div data-role="out"></div>
+</section>
+<h2 id="transcript">Transcript</h2>
+<ol>${D.scenes.filter((x) => x.narration).map((x) => `<li>${esc(x.narration)}</li>`).join('')}</ol>
+</main>`,
+  }));
+}
+
 // ---------- blocks (/blocks/): account A's proposals for the requester's team, kept apart from the main pages ----------
 // Source: blocks/ (scene blocks in blocks/scenes/<id>/scene.js, the lab harness in blocks/lab/). The player and the lab
 // import scenes from /lab/<id>/scene.js, so the scene blocks are copied there beside film/scenes; the page lives at /blocks/
