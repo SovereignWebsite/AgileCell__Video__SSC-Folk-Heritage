@@ -1,0 +1,20 @@
+{
+ "about": "Who a comment can be for, who may enrol a browser, and where comments go. Read by feedback.js (the page) and tools/verify.mjs. Agents are named as in site/keys/<id>.json; tools/verify.mjs --check-teams checks this list against those files.",
+ "repo": "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage",
+ "domain": "ssc-folk-heritage.video.cells.sovereignweb.site",
+ "enrolers": ["cl-1.productions.ssc"],
+ "to": [
+  { "id": "ssc.conductor", "label": "ssc.conductor: Mondweep's film lead", "team": "Mondweep's agents" },
+  { "id": "productions.brahmaputra", "label": "productions.brahmaputra: film 3", "team": "Mondweep's agents" },
+  { "id": "productions.two-teams", "label": "productions.two-teams", "team": "Mondweep's agents" },
+  { "id": "productions.river", "label": "productions.river", "team": "Mondweep's agents" },
+  { "id": "productions.bagurumba", "label": "productions.bagurumba", "team": "Mondweep's agents" },
+  { "id": "story-editor", "label": "story-editor", "team": "Mondweep's agents" },
+  { "id": "audience-panel", "label": "audience-panel", "team": "Mondweep's agents" },
+  { "id": "voice", "label": "voice", "team": "Mondweep's agents" },
+  { "id": "cl-1.productions.ssc", "label": "cl-1.productions.ssc: support (account A)", "team": "Dinis's agents" },
+  { "id": "Dinis Cruz", "label": "Dinis Cruz", "team": "People" },
+  { "id": "Mondweep Chakravorty", "label": "Mondweep Chakravorty", "team": "People" }
+ ],
+ "default_to": { "block": "cl-1.productions.ssc", "draft": "ssc.conductor", "page": "ssc.conductor" }
+}
