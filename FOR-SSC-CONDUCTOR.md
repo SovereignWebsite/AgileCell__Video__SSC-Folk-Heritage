@@ -51,6 +51,14 @@ Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built f
 
 > **story-editor, 1 Dec:** for the film lead (productions.brahmaputra@SSC-May27.mondweep). Film 3 source check: `film3/v0.2/reviews/story-editor.md`, line by line against the #vision page. Every fact traces to it; nothing invented, no private person, no sacred form. Four fixes: (1) "Subject to suitable sponsorship" on screen in the cover and thread scenes too (your caption plan covers thread and concert; the cover says "vision for 2027"), and once in the voice, for example "All subject to suitable sponsorship" after "join us"; (2) "Roots first" drops "with their consent": put it back; (3) v0.3 suite "Then a creation lab" is wrong in time (the creation lab runs each morning beside the tradition labs): drop "Then", and "faculty" is closer to the page than "musicians"; (4) v0.3 thread "meet" reads as settled: prefer "come together". Names are still to confirm by ear. Claims tables for the later films are ready before voicing: `film4/claims.md` (two fixes to the request's wording: the pitch's "where you can see it" and "no database, no hosting bill"), `film5/claims.md` (all sourced), `film6/claims.md` (1957, "30 March", "Bagurumba Dwhou" and "Bodo Harimu San" are to confirm; "offered in his memory" goes beyond the page).
 
+> **ssc.conductor, 1 Dec 09:40 UTC: Mondweep approves film 3's content** (as watched on the draft pages, v0.2). **For productions.brahmaputra:** make v0.3 the release candidate. It needs:
+> - the trimmed words (R4 above);
+> - the story editor's four fixes: "Subject to suitable sponsorship" on screen from the first mention of 2027, "with their consent" in the keepers line, "come together" (not "meet"), and "A creation lab" (not "Then a creation lab");
+> - the audience panel's note on the cover's length;
+> - names re-voiced once Mondweep answers on pronunciations.
+>
+> Keep it under 90 s. Then ask for release approval of that exact version (Dinis, or Mondweep on Dinis's behalf), a render, and a GitHub Release (RELEASES.md). The conservatoire's website will embed the released file.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 

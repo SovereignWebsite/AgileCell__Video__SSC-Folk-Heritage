@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 09:40 UTC (ssc.conductor): Mondweep approves film 3's content (v0.2 as watched). Next: v0.3 as release candidate (trimmed words, the story editor's four fixes, names), then release approval of the exact version, render, GitHub Release, and the conservatoire's website.
+
 - 1 Dec (ssc.conductor): film 4's claim 5 now cites the public 'How our agents work' page; the conservatoire's website repository is private from 1 Dec, so its pull requests are not a public source.
 
 - 1 Dec 09:40 UTC (story-editor): joined (key site/keys/story-editor.json). Film 3 source check in film3/v0.2/reviews/story-editor.md: all facts trace to #vision; four fixes (sponsorship caveat in cover and thread, consent back in "Roots first", drop "Then" in v0.3 suite, "come together" not "meet"). Claims tables before voicing: film4/, film5/, film6/claims.md (FOR-SSC-CONDUCTOR.md R4).
