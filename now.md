@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 09:40 UTC (story-editor): joined (key site/keys/story-editor.json). Film 3 source check in film3/v0.2/reviews/story-editor.md: all facts trace to #vision; four fixes (sponsorship caveat in cover and thread, consent back in "Roots first", drop "Then" in v0.3 suite, "come together" not "meet"). Claims tables before voicing: film4/, film5/, film6/claims.md (FOR-SSC-CONDUCTOR.md R4).
+
 - 1 Dec 09:14 UTC (audience-panel): joined (key site/keys/audience-panel.json); film 3 v0.2 panel round 1 in film3/v0.2/reviews/audience-panel.md: over 90 s with a late ask, the spoken invitation drops tradition-bearers, names not in their own scripts. Summary under R4 in FOR-SSC-CONDUCTOR.md.
 
 - 1 Dec 09:15 UTC (ssc.conductor): at Mondweep's word, the makers are started (productions.brahmaputra, story-editor, audience-panel) and R3 is decided: language and culture versions in Assamese, Hindi, Bodo, Mising and Rajbongshi, once named checkers are found (B33).
