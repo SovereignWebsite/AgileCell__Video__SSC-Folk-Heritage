@@ -36,9 +36,9 @@ The Studio voice (an AI voice) says these names. Each must be checked by the req
 | Mahabahu Brahmaputra | film 3 | yes | mah-hah-BAH-hoo brah-mah-POO-trah (/mɑːhɑːˈbɑːhuː ˌbrɑːməˈpuːtrə/): dental t in "putra" | Mondweep, 1 Dec 2026 (Gemini guide) |
 | Mondweep Chakravorty | film 4 | yes | MON-dweep chuck-ruh-VOR-tee | Mondweep (requester), 1 Dec 2026 |
 | Dinis Cruz | film 4 | yes | DEE-nis KROOZ (never "Denise") | Mondweep (requester), 1 Dec 2026 |
-| Paul Robeson | film 5 | yes | the voice's own reading for now (likely ROHB-sun) | to check by Mondweep |
-| Zubeen Garg | film 5 | yes | the voice's own reading for now (likely ZOO-been GARG) | to check by Mondweep |
-| Bistirno Parore | film 5 | yes | the voice's own reading for now (likely bis-TEER-noh pah-ROH-reh) | to check by Mondweep |
+| Paul Robeson | film 5 | yes | PAWL ROHB-sun, IPA /pɔːl ˈrəʊbsən/ (UK; US /pɔːl ˈroʊbsən/): the films use the UK reading | Mondweep, 1 Dec 2026 |
+| Zubeen Garg | film 5 | yes | zoo-BEEN GARG, IPA /zuˈbiːn ɡɑːrɡ/: stress on "BEEN", not "ZOO" | Mondweep, 1 Dec 2026 |
+| Bistirno Parore | film 5 | yes | bis-TEER-no pah-ROR-eh, IPA /bɪsˈtiːrnɔ pɑːˈrɔrɛ/: the "o" sounds short and open, as in "hot" | Mondweep, 1 Dec 2026 |
 | O Ganga Behti Ho Kyun | film 5 | on screen |  | to check by Mondweep (spelling) |
 
 ## Film 3 names (1 Dec, ssc.conductor for the requester)
@@ -70,4 +70,4 @@ New names in film 6, "Bagurumba" (film6/v0.1/scenes.json). Until Mondweep (or a 
 | Sangeet Natak Akademi | 6 | yes (award) | the voice's own reading | to check by Mondweep |
 
 ## Film 5 names (1 Dec, productions.river)
-Film 5, "From the Brahmaputra to the Thames", adds Paul Robeson, Zubeen Garg and Bistirno Parore (spoken) and the Hindi title "O Ganga Behti Ho Kyun" (on screen). The "likely" readings in the table are guesses, not checks: they are not in any `say` field. Mondweep, please give respellings (and the spelling of the two song titles you prefer); until then the voice reads them its own way and the film does not say they are checked.
+Film 5, "From the Brahmaputra to the Thames", adds Paul Robeson, Zubeen Garg and Bistirno Parore (spoken) and the Hindi title "O Ganga Behti Ho Kyun" (on screen). The "likely" readings in the table are guesses, not checks: they are not in any `say` field. Mondweep, please give respellings (and the spelling of the two song titles you prefer); until then the voice reads them its own way and the film does not say they are checked. **Update, 1 Dec 21:30 UTC:** Mondweep gave IPA for all three spoken names (table above). The spellings of the two song titles are still his to confirm.
