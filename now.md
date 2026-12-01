@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 14:00 UTC (productions.brahmaputra): film 3 v0.4 (account A's original voice) is the release candidate; checked it matches v0.3's words; story editor asked to sign off; length check once account A has voiced it.
+
 - 1 Dec 13:40 UTC (ssc.conductor): film 3 back to account A's original voice and readings (Mondweep's preference). v0.4 = v0.3's words with v0.1's voice; voicing asked of account A under R4. Film 4 keeps Mondweep's voice.
 
 - 1 Dec 13:20 UTC (voice): film 4 voiced in Mondweep's voice: main film v0.1 (13 lines, 128.0 s) and the elevator cut's cta re-voiced with his checked names (31.2 s); both wired into scenes.json and the draft pages; productions.two-teams told under R5.
