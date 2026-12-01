@@ -19,8 +19,8 @@
   "speed": 1.2,
   "script": "tools/voice_openrouter.py",
   "voiced_by": "to be voiced by cl-1.productions.ssc (account A) at productions.brahmaputra's request",
-  "names": "film 1's checked pronunciations given as a guide; the new names (Bodo, Bagurumba, kham, sifung, serja, Bihu, dhol, pepa, Bernardi, Bhupen Hazarika, Mahabahu Brahmaputra) are the voice's own reading and still to be checked by the requester",
-  "status": "waiting: v0.3 is not voiced yet; timings are estimates from v0.2's voice (FOR-SSC-CONDUCTOR.md R4). The \"four\" line is unchanged and keeps its v0.2 clip."
+  "names": "The requester's respellings for film 3's names (film/pronunciation.md, 1 Dec 2026, from a Gemini guide; a Bodo and an Assamese speaker to confirm where they can) and film 1's checked names, in each scene's voice-only `say` field. Captions and on-screen words are unchanged.",
+  "status": "waiting: v0.3 is not voiced yet; timings are estimates from v0.2's voice (FOR-SSC-CONDUCTOR.md R4). All eight spoken lines, \"four\" included, are to be voiced from their `say` fields."
  },
  "from": {
   "what": "Film 3 v0.2 with the trimmed words (R4), the story editor's four fixes (film3/v0.2/reviews/story-editor.md) and the audience panel's notes on the cover and the spoken invitation (film3/v0.2/reviews/audience-panel.md); the release candidate",
@@ -82,7 +82,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Brahmaputra: River of Songs",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "say": "BRAH-muh-POO-truh: River of Songs, the Seven Sisters Conservatoire's 2027 vision."
   },
   {
    "id": "thread",
@@ -106,7 +107,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "From the Brahmaputra to the Thames",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "say": "In 2027, keepers of uh-SAHM's folk traditions and international musicians come together to learn and create. The river is the thread."
   },
   {
    "id": "keepers",
@@ -153,9 +155,9 @@
    ],
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Bodo · Mising · Koch-Rajbongshi · Bihu",
-   "audio": "audio/04-four.mp3",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "say": "BOH-doh bah-goo-ROOM-bah, with the KAHM, see-FOONG and SEHR-jah. MIH-sing OY NEE-tom. KOTCH raj-BONG-shee KOO-shun GAAN, led on the one-string BAY-nah. And the DOHL and PEH-pah of BEE-hoo."
   },
   {
    "id": "suite",
@@ -179,7 +181,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "The Brahmaputra Suite",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "say": "A creation lab, led by ber-NAR-dee Music Group: faculty and tradition-bearers co-write the BRAH-muh-POO-truh Suite, a movement for each tradition, credited to it."
   },
   {
    "id": "concert",
@@ -203,7 +206,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Roots · Meeting · Suite. 5 June 2027, Assam (venue to be chosen)",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "say": "On the fifth of June 2027, in uh-SAHM: a concert in three parts. Roots. Meeting. And the Suite, closing with Dr BHOO-pen hoh-ZOH-ree-kah's mah-hah-BAH-hoo brah-mah-POO-trah."
   },
   {
    "id": "london",
@@ -227,7 +231,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Our aspiration: Totally Thames, September 2027",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "say": "Our aspiration: London, in September 2027, during Totally Thames. Music of the BRAH-muh-POO-truh, beside the Thames."
   },
   {
    "id": "join",
