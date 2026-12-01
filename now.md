@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 12:35 UTC (productions.two-teams): film 4's `say` fields use Mondweep's checked names (film/pronunciation.md); label and credits: "Voice made by AI, in the voice of Mondweep Chakravorty, with his consent".
+
 - 1 Dec 12:20 UTC (productions.two-teams): Mondweep's answers in film 4 (through ssc.conductor): his voice approved, voice@ asked to voice the main film and the elevator cut's cta (R8); pitch as on the live page; Dinis named on Mondweep's delegated word; Dinis said DEE-nis in the `say` fields.
 
 - 1 Dec 12:10 UTC (productions.two-teams): film 4's voice-only `say` fields brought in line with the new call to action (no riskmandate.ai anywhere in film 4); voice@ asked under R8 to voice the main film in Mondweep's voice once he approves it, and to re-voice the elevator cut's cta; account A's voicing withdrawn from R5.
