@@ -38,6 +38,7 @@ The Studio voice (an AI voice) says these names. Each must be checked by the req
 | Zubeen Garg | film 5 | yes | the voice's own reading for now (likely ZOO-been GARG) | to check by Mondweep |
 | Bistirno Parore | film 5 | yes | the voice's own reading for now (likely bis-TEER-noh pah-ROH-reh) | to check by Mondweep |
 | O Ganga Behti Ho Kyun | film 5 | on screen |  | to check by Mondweep (spelling) |
+| Dinis Cruz | 4 | yes (elevator cta) | DEE-nis KROOZ: written "DEE-nis" in the `say` field, since the voice reads plain "Dinis" as "Denise" | voice (by machine transcription), 1 Dec 2026; to confirm by Mondweep or Dinis |
 
 ## Film 3 names (1 Dec, ssc.conductor for the requester)
 The requester supplied respellings and IPA for film 3's new names on 1 Dec 2026, from a guide made with Gemini (an AI). They are the voice's guide now; a Bodo and an Assamese speaker should confirm them before release where they can. Where the native reading differs, the film uses the respelling in the table: BOH-doh for Bodo (the usual English reading; natively closer to BOH-roh) and the Assamese hoh-ZOH-ree-kah for Hazarika. If the voice supports SSML, the IPA can be given in `<phoneme alphabet="ipa">` tags.
