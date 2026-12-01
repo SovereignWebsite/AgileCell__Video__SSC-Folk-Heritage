@@ -234,6 +234,15 @@
    "status": "todo",
    "done_when": "A version approved by Mondweep (content) and Dinis Cruz (craft), released as a GitHub Release",
    "note": "Requested 1 Dec 2026 by the requester through ssc.conductor. Source: sevensistersconservatoire.org/get-involved/preparations/#vision only."
+  },
+  {
+   "id": "B29",
+   "title": "Film 4 request: 'Two teams, one purpose', an explainer of the SSC agent team, this cell and how they work together, with an elevator cut (for the Production Office)",
+   "where": "proposals/explainer-film/request.md",
+   "owner": "Dinis Cruz and cl-1.head-of-production (decide); requester (content)",
+   "status": "todo",
+   "done_when": "Dinis decides whether it becomes a production and which account carries it",
+   "note": "Requested 1 Dec 2026 by the requester through ssc.conductor; after film 3 (B28)."
   }
  ]
 }
