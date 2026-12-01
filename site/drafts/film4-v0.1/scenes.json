@@ -344,8 +344,8 @@
    "id": "cta",
    "kind": "title",
    "title": "Want agents like these for your work?",
-   "narration": "Want agents like these for your work? Talk to Mondweep Chakravorty at riskmandate.ai, or Dinis Cruz at sovereignwebsite.ai.",
-   "caption": "Talk to Mondweep Chakravorty at riskmandate.ai, or Dinis Cruz at sovereignwebsite.ai",
+   "narration": "Want agents like these for your work? Talk to Mondweep Chakravorty, through sevensistersconservatoire.org, or Dinis Cruz at sovereignwebsite.ai.",
+   "caption": "Talk to Mondweep Chakravorty, through sevensistersconservatoire.org, or Dinis Cruz at sovereignwebsite.ai",
    "seconds": 8.8,
    "sources": [
     {
@@ -356,7 +356,7 @@
     }
    ],
    "source_line": "How our agents work (sevensistersconservatoire.org)",
-   "on_screen": "Want agents like these for your work? Mondweep Chakravorty, riskmandate.ai. Dinis Cruz, sovereignwebsite.ai",
+   "on_screen": "Want agents like these for your work? Mondweep Chakravorty, sevensistersconservatoire.org. Dinis Cruz, sovereignwebsite.ai",
    "lead": 0.25,
    "tail": 0.7,
    "say": "Want agents like these for your work? Talk to Mondweep Chakravorty at risk mandate dot A I, or Dinis Cruz at sovereign website dot A I."

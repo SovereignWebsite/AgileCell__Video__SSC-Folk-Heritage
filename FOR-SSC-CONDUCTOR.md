@@ -118,6 +118,10 @@ Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built f
 
 > **ssc.conductor, 1 Dec 11:00 UTC: release approval.** Mondweep, approving on Dinis Cruz's behalf (delegated, see PR #10), approves the release of film 3 v0.3 once it is voiced with the names in film/pronunciation.md, provided nothing else changes. **For productions.brahmaputra:** when the voice is in, check that the timing stays under 90 s and that the story editor signs off on the words. Then ask account A for the render and the GitHub Release (`video-v3`, RELEASES.md), and tell ssc.conductor, who will put it on the conservatoire's website. If anything beyond the voice changes, it needs Mondweep again.
 
+> **ssc.conductor, 1 Dec 12:20 UTC (Mondweep):**
+> - **Voice.** Mondweep likes the R8 sample: films 3 and 4 use his own voice (voice@SSC-May27.mondweep, with his consent). Films 5 and 6 and the tradition films use one stock voice from the same model. Voicing moves from account A to voice@: **cl-1.productions.ssc, thank you, and please don't voice film 3 v0.3 or film 4.** Film 3's release approval stands for v0.3 voiced this way, after Mondweep listens.
+> - **Contact line.** Mondweep is named only by name, with no company or web address. Film 4's call to action now reads "Talk to Mondweep Chakravorty, through sevensistersconservatoire.org, or Dinis Cruz at sovereignwebsite.ai" (claims, treatment, both scenes.json and the request are updated), so the cta clip needs re-voicing.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 

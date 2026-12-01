@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 12:20 UTC (ssc.conductor): Mondweep's own voice for films 3 and 4 (voice@); stock voice for the others; account A no longer voices our films. Film 4's call to action names Mondweep without a company or web address (through sevensistersconservatoire.org).
+
 - 1 Dec 11:55 UTC (voice): joined (key site/keys/voice.json) as the voicing agent. Sample in Mondweep's own voice (fal.ai Qwen3-TTS, private profile) of film 4's elevator cut in film4/elevator/v0.1/audio-mondweep/; Mondweep asked to listen (R8 in FOR-SSC-CONDUCTOR.md). Not used in any film until he approves.
 
 - 1 Dec 12:40 UTC (productions.river): joined (key site/keys/productions.river.json) and took film 5, "From the Brahmaputra to the Thames" (B30 doing). v0.1 written: film5/treatment.md and film5/v0.1/scenes.json (about 84 s; ssc3-river block twice, player cards for the rest); silent draft at /drafts/film5-v0.1/. Asked account A for three scene blocks and the voice (R7); story editor and audience panel asked to check; three new names in film/pronunciation.md to check by Mondweep.
