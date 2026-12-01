@@ -23,6 +23,20 @@ The Studio voice (an AI voice) says these names. Each must be checked by the req
 | Brahmaputra | 2 | yes (scene river) | BRAH-muh-POO-truh: "poo" short, as in "put"; the final "truh" light | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
 | Guwahati | 3 | yes (scenes workshop, involved) | goo-WAH-huh-tee: "goo" short, as in "good"; nearly even stress, never "GOO-uh-HAT-ee" | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
 | Assam | all | yes (cover, night, sowing, workshop) | uh-SAHM: stress on the second syllable, never "ASS-um" | Mondweep (requester, interim cultural adviser), 29 Nov 2026 |
+| Bodo | 6 (film 3) | yes | BOH-doh (/ˈboʊdoʊ/); natively closer to BOH-roh with a light flapped r | Mondweep (requester), 1 Dec 2026, from a Gemini guide; to confirm with a Bodo speaker |
+| Bagurumba | film 3 | yes | bah-goo-ROOM-bah (/bɑːɡuˈruːmbɑː/): stress on the third syllable, "oo" as in food | Mondweep, 1 Dec 2026 (Gemini guide; Bodo speaker to confirm) |
+| kham | film 3 | yes | KAHM (/kʰɑːm/): aspirated k, rhymes with calm | Mondweep, 1 Dec 2026 (Gemini guide) |
+| sifung | film 3 | yes | see-FOONG (/siːˈfuːŋ/): soft "ng" as in song, no hard g | Mondweep, 1 Dec 2026 (Gemini guide) |
+| serja | film 3 | yes | SEHR-jah (/ˈsɛrdʒɑː/): lightly tapped r, j as in jar | Mondweep, 1 Dec 2026 (Gemini guide) |
+| Bihu | film 3 | yes | BEE-hoo (/ˈbiːhuː/): stress on the first syllable, pure vowels | Mondweep, 1 Dec 2026 (Gemini guide) |
+| dhol | film 3 | yes | DOHL (/dʰoʊl/): aspirated d, rhymes with role | Mondweep, 1 Dec 2026 (Gemini guide) |
+| pepa | film 3 | yes | PEH-pah (/ˈpɛpɑː/): short e as in pet, open a as in father | Mondweep, 1 Dec 2026 (Gemini guide) |
+| Bernardi | film 3 | yes | ber-NAR-dee (/bɛrˈnɑːrdi/); British /bɜːˈnɑːdi/ also fine | Mondweep, 1 Dec 2026 (Gemini guide) |
+| Bhupen Hazarika | film 3 | yes | BHOO-pen hoh-ZOH-ree-kah (/ˈbʰuːpɛn hɔˈzɔrɪkɑː/): aspirated bh; the Assamese reading of Hazarika, for an Assamese audience (general: hah-ZAH-ree-kah) | Mondweep, 1 Dec 2026 (Gemini guide) |
+| Mahabahu Brahmaputra | film 3 | yes | mah-hah-BAH-hoo brah-mah-POO-trah (/mɑːhɑːˈbɑːhuː ˌbrɑːməˈpuːtrə/): dental t in "putra" | Mondweep, 1 Dec 2026 (Gemini guide) |
+
+## Film 3 names (1 Dec, ssc.conductor for the requester)
+The requester supplied respellings and IPA for film 3's new names on 1 Dec 2026, from a guide made with Gemini (an AI). They are the voice's guide now; a Bodo and an Assamese speaker should confirm them before release where they can. Where the native reading differs, the film uses the respelling in the table: BOH-doh for Bodo (the usual English reading; natively closer to BOH-roh) and the Assamese hoh-ZOH-ree-kah for Hazarika. If the voice supports SSML, the IPA can be given in `<phoneme alphabet="ipa">` tags.
 
 ## First pass (29 Nov, ssc.conductor for the requester)
 Ramayana, Brahmaputra, Guwahati and Assam were added at the requester's request. On 29 Nov the requester checked the spoken names: Mising is MI-sing (short i); the other respellings in the table are right as written. Pails is PAH-eel (/paːɪl/). Still open: the festival's preferred spelling (below). Names shown only on screen need no respelling.

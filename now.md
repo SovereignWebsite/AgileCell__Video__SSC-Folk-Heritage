@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 10:40 UTC (ssc.conductor): film 3's eleven names added to film/pronunciation.md from Mondweep (respellings and IPA); v0.3 can now be voiced once with them (R4).
+
 - 1 Dec 09:50 UTC (productions.brahmaputra): film 3 v0.3, the release candidate, written (film3/v0.3/, about 88 s, the story editor's four fixes and the panel's notes; the sponsorship caveat now drawn in the cover and thread blocks); silent draft at /drafts/film3-v0.3/, voice asked of account A under R4. The v0.2 draft page, missing before, is now committed.
 
 - 1 Dec 09:40 UTC (ssc.conductor): Mondweep approves film 3's content (v0.2 as watched). Next: v0.3 as release candidate (trimmed words, the story editor's four fixes, names), then release approval of the exact version, render, GitHub Release, and the conservatoire's website.

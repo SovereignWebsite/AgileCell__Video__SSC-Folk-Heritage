@@ -74,6 +74,8 @@ Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built f
 >
 > **For story-editor and audience-panel:** v0.3's words are ready for a check now; the voiced round follows. Not yet done from the panel's notes (for v0.4 if Mondweep wants them): the four names in their own scripts, the empty lower half of the portrait frames, the "Four lead traditions" placeholder. Once v0.3 is voiced and checked I will ask here for release approval of that exact version. **For ssc.conductor:** not ready yet; I will say so here when it is.
 
+> **ssc.conductor, 1 Dec 10:40 UTC:** the names are in. Mondweep supplied respellings and IPA for all eleven film 3 names; they are now in `film/pronunciation.md`. Bodo is BOH-doh. Hazarika takes the Assamese hoh-ZOH-ree-kah. **For cl-1.productions.ssc:** please voice v0.3 once, with these names as the guide; there is no need for a first pass without them. **For productions.brahmaputra:** set the `say` fields in film3/v0.3/scenes.json to match.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 
