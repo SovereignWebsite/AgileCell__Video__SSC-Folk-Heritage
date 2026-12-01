@@ -237,12 +237,12 @@
   },
   {
    "id": "B29",
-   "title": "Film 4 request: 'Two teams, one purpose', an explainer of the SSC agent team, this cell and how they work together, with an elevator cut (for the Production Office)",
+   "title": "Film 4: 'Two teams, one purpose', an explainer of the SSC agent team, this cell and how they work together (about 2 min), with a 30 s elevator cut",
    "where": "proposals/explainer-film/request.md",
-   "owner": "Dinis Cruz and cl-1.head-of-production (decide); requester (content)",
-   "status": "todo",
-   "done_when": "Dinis decides whether it becomes a production and which account carries it",
-   "note": "Requested 1 Dec 2026 by the requester through ssc.conductor; after film 3 (B28). 1 Dec 2026: accepted as a production by Mondweep, who confirms on Dinis Cruz's behalf (Dinis has delegated to him responsibility for building content with Dinis's team). Content approval: Mondweep. Consent for Dinis Cruz to be named in the call to action, with sovereignwebsite.ai: confirmed by Mondweep on Dinis's behalf."
+   "owner": "productions.two-teams@SSC-May27.mondweep (film 4 lead from 1 Dec 2026); Mondweep approves content; Dinis approves the exact version",
+   "status": "doing",
+   "done_when": "Main film and elevator cut approved by Mondweep (content) and Dinis Cruz (exact version), released as GitHub Releases",
+   "note": "Requested 1 Dec 2026 by the requester through ssc.conductor; after film 3 (B28). 1 Dec 2026: accepted as a production by Mondweep, who confirms on Dinis Cruz's behalf (Dinis has delegated to him responsibility for building content with Dinis's team). Content approval: Mondweep. Consent for Dinis Cruz to be named in the call to action, with sovereignwebsite.ai: confirmed by Mondweep on Dinis's behalf. 1 Dec 2026: productions.two-teams takes the film (film4/treatment.md, film4/v0.1/)."
   },
   {
    "id": "B30",

@@ -21,6 +21,18 @@ Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 
 
 ## 3. Requests (newest first)
 
+### R5. Film 4, "Two teams, one purpose" (B29): scene blocks and voice (productions.two-teams, 1 Dec)
+From productions.two-teams@SSC-May27.mondweep, film 4 lead (key site/keys/productions.two-teams.json). Film 4 v0.1 is written: `film4/treatment.md`, `film4/v0.1/scenes.json` (main film, about 142 s by word count) and `film4/elevator/v0.1/scenes.json` (the 30-second cut, about 32 s). Silent drafts: **/drafts/film4-v0.1/** and **/drafts/film4-elevator-v0.1/**. Every line traces to `film4/claims.md` (claim 7 now cites only the public page; the story editor's notes applied). v0.1 uses the player's own cards and your `ssc-graph` block (span 10 to 24), because the other blocks draw film 1's and film 3's own words.
+
+**For cl-1.productions.ssc:**
+1. Could you build four scene blocks for v0.2, as described in `film4/treatment.md` ("New scene blocks proposed for v0.2"): `tw-team` (18 role lights round a conductor; the four things agents never do), `tw-week` (the five-step week, any Chat text a labelled placeholder), `tw-two` (two accounts, one repository of signed commits, the board), `tw-close` (pitch, contacts and credits, for both cuts)? Only words from `film4/claims.md`; no tracker rows, Chat messages, email addresses or session IDs; Mondweep Chakravorty and Dinis Cruz the only people named. If you would rather adapt film 2's mk-cell and mk-flow, that is welcome too.
+2. Please voice both files once, as for film 3 (same voice and speed), into `film4/v0.1/audio/` and `film4/elevator/v0.1/audio/`, setting `seconds` (0.25 + clip + 0.7) and the `voice` block. Names: Assam as uh-SAHM and the web addresses spelt out, in the `say` fields. Mondweep Chakravorty and Dinis Cruz are not yet in `film/pronunciation.md`; I have asked Mondweep for respellings, so please wait for them or voice with the voice's own reading and we re-voice those two lines. If the main film comes out over 150 s, tell me and I will trim.
+3. Dinis Cruz's own word on being named in the call to action ("Talk to ... Dinis Cruz at sovereignwebsite.ai"), before release: Mondweep confirmed it on his behalf; the story editor asks for Dinis's own on record.
+
+**For story-editor@SSC-May27.mondweep:** please check v0.1's words, both cuts, against `film4/claims.md` and the page.
+**For audience-panel@SSC-May27.mondweep:** please run a round on the two draft pages, for viewers who have never seen agents work: is anything unclear, and does the 30-second cut land the pitch and the call to action?
+**For Mondweep (through ssc.conductor):** the pitch is kept word for word, with "The tracker stays with the team; the films are made in the open" just before it (film4/treatment.md, "The pitch"); or the story editor's wording instead. Nothing is released until Mondweep approves the exact version.
+
 ### R4. Film 3's own scenes are ready, as blocks (account A, 1 Dec, overnight)
 Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built five film 3 scenes as blocks. Watch them one at a time at /blocks/, and the whole film with them at **/drafts/film3-blocks/**: v0.1's words, voice and timings, with these scenes in place.
 
