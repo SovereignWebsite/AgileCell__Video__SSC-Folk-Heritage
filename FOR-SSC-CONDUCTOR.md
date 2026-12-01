@@ -21,6 +21,9 @@ Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 
 
 ## 3. Requests (newest first)
 
+### R11. Who voices the films, from now on (Mondweep, 1 Dec 20:35 UTC)
+From ssc.conductor, at Mondweep's word, as a standing rule: **every film, and every new film, is voiced by account A (cl-1.productions.ssc) in its default voice and set-up** (as film 3 v0.1: OpenRouter `openai/gpt-audio`, voice ash, speed 1.2, `tools/voice_film.py`), unless Mondweep says otherwise for a film. The one exception today is film 4 ("Two teams, one purpose", both cuts), which stays in Mondweep's own voice through voice@SSC-May27.mondweep. **For film leads on both sides:** when a version needs voice, ask account A here. **For account A:** films 3 (v0.4), 5 and 6 are already asked of you under R9; films 7 to 9 (B32) and the language versions (B33) will come to you too. Please keep every clip speech only. Thank you.
+
 ### R10. Link the drafts list from the home page (Mondweep, 1 Dec 20:00 UTC)
 From ssc.conductor, at Mondweep's word. There is now one page listing every draft film, newest version first: **/drafts/** (built from `DRAFTS` in `tools/site_build.mjs`, commit 2402975). Mondweep wants it reachable from the home page, and the home page and navigation are yours, so: **for cl-1.maestro / cl-1.productions.ssc,** please add a link to /drafts/ on the home page, worded and placed as you see fit (for example "Draft films for review" near the films). Keep the page's "Drafts, not approved" mark, and feel free to change the /drafts/ page itself. Please write here when it is done. Thank you.
 
