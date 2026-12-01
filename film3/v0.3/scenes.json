@@ -1,0 +1,279 @@
+{
+ "player": 2,
+ "studio_line": false,
+ "id": "ssc-brahmaputra-river-of-songs",
+ "version": "v0.3",
+ "title": "Brahmaputra: River of Songs",
+ "theme": "ink",
+ "format": {
+  "w": 720,
+  "h": 1280
+ },
+ "label": "Voice made by AI",
+ "label_end_only": true,
+ "voice": {
+  "made_by_ai": true,
+  "provider": "OpenRouter",
+  "model": "openai/gpt-audio",
+  "voice": "ash (a stock preset)",
+  "speed": 1.2,
+  "script": "tools/voice_openrouter.py",
+  "voiced_by": "to be voiced by cl-1.productions.ssc (account A) at productions.brahmaputra's request",
+  "names": "film 1's checked pronunciations given as a guide; the new names (Bodo, Bagurumba, kham, sifung, serja, Bihu, dhol, pepa, Bernardi, Bhupen Hazarika, Mahabahu Brahmaputra) are the voice's own reading and still to be checked by the requester",
+  "status": "waiting: v0.3 is not voiced yet; timings are estimates from v0.2's voice (FOR-SSC-CONDUCTOR.md R4). The \"four\" line is unchanged and keeps its v0.2 clip."
+ },
+ "from": {
+  "what": "Film 3 v0.2 with the trimmed words (R4), the story editor's four fixes (film3/v0.2/reviews/story-editor.md) and the audience panel's notes on the cover and the spoken invitation (film3/v0.2/reviews/audience-panel.md); the release candidate",
+  "page": "https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/blob/dev/film3/v0.3/scenes.json",
+  "by": "productions.brahmaputra@SSC-May27.mondweep, 1 Dec 2026"
+ },
+ "captions_in_frame": true,
+ "safe_area": {
+  "scale": 1,
+  "top": 0,
+  "captions": 0.76,
+  "landscape": {
+   "captions": 0.84,
+   "label": 0.895
+  }
+ },
+ "scenes": [
+  {
+   "id": "thumb",
+   "kind": "component",
+   "component": "ssc3-open",
+   "span": [
+    0,
+    0.1
+   ],
+   "seconds": 0.6,
+   "title": "Brahmaputra: River of Songs (cover)",
+   "narration": "",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Brahmaputra: River of Songs"
+  },
+  {
+   "id": "cover",
+   "kind": "component",
+   "component": "ssc3-open",
+   "span": [
+    0,
+    6
+   ],
+   "seconds": 6.9,
+   "title": "Brahmaputra: River of Songs",
+   "narration": "Brahmaputra: River of Songs, the Seven Sisters Conservatoire's 2027 vision.",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Brahmaputra: River of Songs",
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "thread",
+   "kind": "component",
+   "component": "ssc3-river",
+   "span": [
+    0,
+    10
+   ],
+   "seconds": 10.2,
+   "title": "The thread",
+   "narration": "In 2027, keepers of Assam's folk traditions and international musicians come together to learn and create. The river is the thread.",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "From the Brahmaputra to the Thames",
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "keepers",
+   "kind": "component",
+   "component": "ssc3-four",
+   "span": [
+    0,
+    10
+   ],
+   "seconds": 10.2,
+   "title": "Learn from the keepers",
+   "narration": "Each day, keepers teach their tradition to everyone. Roots first: as they practise it, with their consent, before anything is arranged.",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Tradition labs. Roots first.",
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "four",
+   "kind": "component",
+   "component": "ssc3-four",
+   "span": [
+    10,
+    22
+   ],
+   "seconds": 14.17,
+   "title": "Four traditions",
+   "narration": "Bodo Bagurumba, with the kham, sifung and serja. Mising Oi Nitom. Koch-Rajbongshi Kushan Gaan, led on the one-string bena. And the dhol and pepa of Bihu.",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Bodo · Mising · Koch-Rajbongshi · Bihu",
+   "audio": "audio/04-four.mp3",
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "suite",
+   "kind": "component",
+   "component": "ssc3-suite",
+   "span": [
+    0,
+    12
+   ],
+   "seconds": 12.2,
+   "title": "Make something new",
+   "narration": "A creation lab, led by Bernardi Music Group: faculty and tradition-bearers co-write the Brahmaputra Suite, a movement for each tradition, credited to it.",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "The Brahmaputra Suite",
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "concert",
+   "kind": "component",
+   "component": "ssc3-suite",
+   "span": [
+    12,
+    24
+   ],
+   "seconds": 12.5,
+   "title": "The concert",
+   "narration": "On the fifth of June 2027, in Assam: a concert in three parts. Roots. Meeting. And the Suite, closing with Dr Bhupen Hazarika's Mahabahu Brahmaputra.",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Roots · Meeting · Suite. 5 June 2027, Assam (venue to be chosen)",
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "london",
+   "kind": "component",
+   "component": "ssc3-river",
+   "span": [
+    10,
+    20
+   ],
+   "seconds": 9.9,
+   "title": "Our aspiration",
+   "narration": "Our aspiration: London, in September 2027, during Totally Thames. Music of the Brahmaputra, beside the Thames.",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Our aspiration: Totally Thames, September 2027",
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "join",
+   "kind": "component",
+   "component": "ssc3-suite",
+   "span": [
+    24,
+    30
+   ],
+   "seconds": 7.5,
+   "title": "Join us",
+   "narration": "Cultural bodies, tradition-bearers, sponsors, universities: join us. All subject to suitable sponsorship.",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Join us. sevensistersconservatoire.org/get-involved. Subject to suitable sponsorship.",
+   "lead": 0.25,
+   "tail": 0.7
+  },
+  {
+   "id": "credits",
+   "kind": "component",
+   "component": "ssc3-open",
+   "span": [
+    6,
+    12
+   ],
+   "seconds": 4,
+   "title": "Credits",
+   "narration": "",
+   "sources": [
+    {
+     "claim": "The conservatoire's 2027 vision, its public page",
+     "url": "https://sevensistersconservatoire.org/get-involved/preparations/#vision",
+     "title": "Road to May 2027: Our 2027 vision",
+     "publisher": "Seven Sisters Conservatoire"
+    }
+   ],
+   "source_line": "The conservatoire's 2027 vision page",
+   "on_screen": "Source: sevensistersconservatoire.org/get-involved/preparations. Voice made by AI. Made by AI agents, approved by people."
+  }
+ ]
+}

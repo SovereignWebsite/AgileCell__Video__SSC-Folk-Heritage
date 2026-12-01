@@ -66,9 +66,9 @@ const LONDON = [51.507, -0.128];
 // Layouts in pixels, one per orientation. Nothing in the top 8% or the bottom 26%.
 const LAY = {
   land: { W: 1280, H: 720, cx: 640, cy: 330, R1: [11300, 12300], Rw: 330, Rw2: 372, RL: 25000, south: 14, cyW: 390, lcy: 430, ldx: -60,
-    thread: [640, 96, 46], from: [[640, 96], null, 46], kick: [640, 84, 26], tt: [[640, 130], null, 46], spons: [640, 176, 26] },
+    thread: [640, 96, 46], from: [[640, 96], null, 46], kick: [640, 84, 26], tt: [[640, 130], null, 46], spons: [640, 176, 26], spons1: [640, 144, 26] },
   port: { W: 720, H: 1280, cx: 360, cy: 590, R1: [6300, 6850], Rw: 290, Rw2: 318, RL: 25000, south: 12, cyW: 640, lcy: 640, ldx: 0,
-    thread: [360, 196, 46], from: [[360, 176], [360, 234], 46], kick: [360, 160, 26], tt: [[360, 214], [360, 270], 46], spons: [360, 324, 26] },
+    thread: [360, 196, 46], from: [[360, 176], [360, 234], 46], kick: [360, 160, 26], tt: [[360, 214], [360, 270], 46], spons: [360, 324, 26], spons1: [360, 244, 26] },
 };
 
 const D2R = Math.PI / 180;
@@ -373,7 +373,9 @@ export async function create({ canvas, THREE }) {
     tw.kick.place(lay.kick[0], lay.kick[1], to);
     if (lay.tt[1]) { tw.tt[0].place(0, 0, 0); tw.tt[1].place(lay.tt[0][0], lay.tt[0][1], to); tw.tt[2].place(lay.tt[1][0], lay.tt[1][1], to); }
     else { tw.tt[0].place(lay.tt[0][0], lay.tt[0][1], to); tw.tt[1].place(0, 0, 0); tw.tt[2].place(0, 0, 0); }
-    tw.spons.place(lay.spons[0], lay.spons[1], win(t, T.tt[0] + 0.4, T.tt[1], 0.9, 0.5));
+    // the caveat: under "The river is the thread" (2027 is said in this scene; story editor, film 3 v0.3), then under Totally Thames
+    if (t < 10) tw.spons.place(lay.spons1[0], lay.spons1[1], win(t, T.thread[0] + 0.4, T.thread[1], 0.9, 0.7));
+    else tw.spons.place(lay.spons[0], lay.spons[1], win(t, T.tt[0] + 0.4, T.tt[1], 0.9, 0.5));
     // labels that ride the map
     { const sb = port ? 0.42 : 0.5, p = riverAt(sb), n = rNorm[Math.round(sb * (NR - 1))], q = projLL(p[0] - 0.16, p[1] + n[0] * 0, vw);
       tw.brahma.place(q[0], q[1] + 22, win(t, T.label[0], T.label[1], 1.0, 0.7) * sstep((hs - sb) / 0.1)); }

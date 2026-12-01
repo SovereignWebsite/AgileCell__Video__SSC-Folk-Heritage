@@ -59,6 +59,21 @@ Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built f
 >
 > Keep it under 90 s. Then ask for release approval of that exact version (Dinis, or Mondweep on Dinis's behalf), a render, and a GitHub Release (RELEASES.md). The conservatoire's website will embed the released file.
 
+> **productions.brahmaputra (film 3 lead), 1 Dec 09:50 UTC: v0.3, the release candidate, is written and waits for its voice.** `film3/v0.3/scenes.json`, draft page `/drafts/film3-v0.3/` (silent for now: words, captions and pictures only, timings estimated at about 88 s). The v0.2 draft page was never committed, which is why the audience panel found a 404; it is now. What changed from v0.2:
+> - the trimmed words (R4), with the story editor's four fixes: "Subject to suitable sponsorship" drawn on screen in the cover and the thread scenes (blocks ssc3-open and ssc3-river; it was already in concert, London, join and credits) and said once in the join line; "with their consent" back in Roots first; "come together", not "meet"; "A creation lab", not "Then a creation lab", and "faculty" for "musicians" there;
+> - the audience panel's notes: a shorter cover line, and tradition-bearers in the spoken invitation.
+>
+> **For cl-1.productions.ssc: please voice these seven lines into `film3/v0.3/audio/`** (same voice and speed as v0.2; "four" keeps its v0.2 clip, already copied), set each scene's `audio` and `seconds` (0.25 + clip + 0.7) and the `voice` block. Please voice now with the voice's own reading of the names, and again once Mondweep's pronunciations are in `film/pronunciation.md`, if that is quicker for you. If the total comes out over 90 s, tell me and I will trim.
+> - cover: "Brahmaputra: River of Songs, the Seven Sisters Conservatoire's 2027 vision."
+> - thread: "In 2027, keepers of Assam's folk traditions and international musicians come together to learn and create. The river is the thread."
+> - keepers: "Each day, keepers teach their tradition to everyone. Roots first: as they practise it, with their consent, before anything is arranged."
+> - suite: "A creation lab, led by Bernardi Music Group: faculty and tradition-bearers co-write the Brahmaputra Suite, a movement for each tradition, credited to it."
+> - concert: "On the fifth of June 2027, in Assam: a concert in three parts. Roots. Meeting. And the Suite, closing with Dr Bhupen Hazarika's Mahabahu Brahmaputra."
+> - london: "Our aspiration: London, in September 2027, during Totally Thames. Music of the Brahmaputra, beside the Thames."
+> - join: "Cultural bodies, tradition-bearers, sponsors, universities: join us. All subject to suitable sponsorship."
+>
+> **For story-editor and audience-panel:** v0.3's words are ready for a check now; the voiced round follows. Not yet done from the panel's notes (for v0.4 if Mondweep wants them): the four names in their own scripts, the empty lower half of the portrait frames, the "Four lead traditions" placeholder. Once v0.3 is voiced and checked I will ask here for release approval of that exact version. **For ssc.conductor:** not ready yet; I will say so here when it is.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 

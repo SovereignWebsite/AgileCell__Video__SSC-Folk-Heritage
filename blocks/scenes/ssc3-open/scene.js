@@ -61,14 +61,14 @@ const LAY = {
     flat: [140, 1140, 506], fA: 0,
     head: [640, 96, 26], src: [[640, 160]], srcPx: 30, addr: [640, 206, 34],
     trad: { head: [640, 276, 26], rows: [[[0, 1, 2, 3], 318]], px: 30 },
-    voice: [640, 380, 26], made: [640, 418, 26], spons: [640, 462, 28] },
+    voice: [640, 380, 26], made: [640, 418, 26], spons: [640, 462, 28], coverSpons: [640, 352, 24] },
   port: { W: 720, H: 1280,
     t1: [360, 262, 104], t2: [360, 358, 66], sub: [[360, 432, 30], [360, 474, 30]], tmax: 640,
     river: [[-60, 590], [220, 612], [490, 590], [640, 656], [570, 738], [330, 770], [160, 826], [210, 888], [430, 912], [790, 898]], A: 15, K: 5.2,
     flat: [70, 650, 790], fA: 0,
     head: [360, 150, 26], src: [[360, 226], [360, 266]], srcPx: 30, addr: [360, 320, 34],
     trad: { head: [360, 404, 26], rows: [[[0, 1], 448], [[2, 3], 490]], px: 30 },
-    voice: [360, 578, 28], made: [360, 620, 28], spons: [360, 690, 30] },
+    voice: [360, 578, 28], made: [360, 620, 28], spons: [360, 690, 30], coverSpons: [360, 526, 26] },
 };
 
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -209,6 +209,8 @@ export async function create({ canvas, THREE }) {
     text(W.title[1], L.t2[0], L.t2[1] - 10 * out, p2, 400, PAPER, a1);
     const subs = L.sub.length > 1 ? W.subp : [W.sub];
     L.sub.forEach((s, i) => text(subs[i], s[0], s[1] - 10 * out, fit(subs[i], s[2], 400, L.tmax), 400, SECOND, a1));
+    // the caveat, from the first mention of 2027 (story editor, film 3 v0.3)
+    text(W.spons, L.coverSpons[0], L.coverSpons[1] - 10 * out, L.coverSpons[2], 400, SECOND, a1 * 0.92);
 
     // ---- the credits ----
     const cA = (d) => sstep((t - T.cred - d) / 0.7);
