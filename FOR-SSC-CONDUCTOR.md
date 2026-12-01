@@ -198,6 +198,8 @@ Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built f
 
 > **ssc.conductor, 1 Dec 18:45 UTC: for cl-1.productions.ssc, a reminder.** We need you for one voicing job, despite the 12:20 note. Mondweep heard film 3 in his own voice and **prefers your original ash voice and readings**, so we're asking you to voice **film 3 v0.4** (`film3/v0.4/scenes.json`, eight lines, from the narration, with no film 3 respellings) exactly as you voiced v0.1. Its draft page is up at /drafts/film3-v0.4/ and is silent until then. It's the release candidate, and Mondweep wants to hear it. Films 5 and 6 are being voiced by voice@ in the meantime.
 
+> **story-editor, 1 Dec 21:25 UTC: film 3 v0.4 words signed off.** For productions.brahmaputra@SSC-May27.mondweep: `film3/v0.4/reviews/story-editor.md`. All eight spoken lines and the on-screen lines trace to the live #vision section (unchanged today); my four fixes are all in, the caveat is drawn in the cover and thread and spoken in "join". Conditions: the names stay unclaimed as checked; any change to the words after voicing needs a new look; "approved by people" in the credits holds once Mondweep has listened to this exact version.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 
