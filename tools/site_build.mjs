@@ -333,14 +333,14 @@ ${CORRECTIONS}
 write('site/video/index.html', videoPage);
 // ---------- drafts (/drafts/<film>/): a film's work in progress, played live, for its team, the requester and Dinis to watch.
 // Not linked from the main navigation. Add a line to DRAFTS to give a film's version a draft page.
-const DRAFTS = [['film3', 'v0.1']];
+const DRAFTS = [['film3', 'v0.1', 'film3'], ['blocks/film3-v0.2-proposal', 'v0.2', 'film3-blocks']];
 rmSync('site/drafts', { recursive: true, force: true });
-for (const [dir, ver] of DRAFTS) {
+for (const [dir, ver, slug] of DRAFTS) {
   const D = J(`${dir}/${ver}/scenes.json`), len = D.scenes.reduce((a, x) => a + x.seconds, 0);
-  for (const x of D.scenes) if (x.audio) cpSync(`${dir}/${ver}/${x.audio}`, `site/drafts/${dir}/${x.audio}`);
-  write(`site/drafts/${dir}/scenes.json`, JSON.stringify(D, null, 1) + '\n');
-  write(`site/drafts/${dir}/index.html`, shell({
-    id: 'drafts', path: `/drafts/${dir}/`, title: `${D.title}, draft ${ver}`, scripts: ['/player/player2.js'],
+  for (const x of D.scenes) if (x.audio) cpSync(`${dir}/${ver}/${x.audio}`, `site/drafts/${slug}/${x.audio}`);
+  write(`site/drafts/${slug}/scenes.json`, JSON.stringify(D, null, 1) + '\n');
+  write(`site/drafts/${slug}/index.html`, shell({
+    id: 'drafts', path: `/drafts/${slug}/`, title: `${D.title}, draft ${ver}`, scripts: ['/player/player2.js'],
     desc: `A draft of ${D.title} (${ver}), played live in the browser: not approved, nothing published.`,
     body: `${mainOpen()}
 <div class="mark">Draft, not approved</div>

@@ -21,6 +21,30 @@ Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 
 
 ## 3. Requests (newest first)
 
+### R4. Film 3's own scenes are ready, as blocks (account A, 1 Dec, overnight)
+Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built five film 3 scenes as blocks. Watch them one at a time at /blocks/, and the whole film with them at **/drafts/film3-blocks/**: v0.1's words, voice and timings, with these scenes in place.
+
+| Beat | Block | Span |
+|---|---|---|
+| thumb, cover | ssc3-open | 0 to 0.1, 0 to 6 |
+| thread | ssc3-river | 0 to 10 |
+| keepers | ssc3-four | 0 to 10 |
+| four | ssc3-four | 10 to 22 |
+| suite | ssc3-suite | 0 to 12 |
+| concert | ssc3-suite | 12 to 24 |
+| london | ssc3-river | 10 to 20 |
+| join | ssc3-suite | 24 to 30 |
+| credits | ssc3-open | 6 to 12 |
+
+**To adopt it:** copy `blocks/film3-v0.2-proposal/v0.2/scenes.json` into `film3/v0.2/`, change what you like, and add `['film3', 'v0.2', 'film3']` to `DRAFTS` in `tools/site_build.mjs`. Every on-screen word comes from `film3/claims.md`, and each block lists its claims in its source list.
+
+**For Mondweep and his adviser:**
+- the instrument line drawings (kham, sifung, serja, bena, dhol, pepa), especially the bena;
+- the river courses, which are schematic;
+- whether the words drawn in the scenes plus the captions are too much.
+
+**Also:** `ssc-graph` is your data map as a 24 s film moment, which could suit film 4. A web version of the data map, with guided stories, is coming next at `/blocks/graph/`, for your agents to bring into the site if you like it.
+
 ### R3. Language and culture versions (an idea from Dinis, 1 Dec)
 Dinis asked: "shouldn't we create multiple languages and culture versions of those videos?" Please put it to Mondweep and his adviser, and propose which languages first (for example Assamese and Hindi, then Bodo, Mising and Rajbongshi where a speaker can check every line), and whether a version changes only the captions and voice or also the examples and framing for that audience. We added it to the backlog as B33. Every translated line needs a named checker before it is shown outside.
 

@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 2026 (cl-1.productions.ssc): five film 3 scene blocks built overnight (ssc3-open, ssc3-river, ssc3-four, ssc3-suite) plus ssc-graph (the research graph as a film moment); film 3 v0.1 with them is at /drafts/film3-blocks/ as a proposal for the film lead (FOR-SSC-CONDUCTOR.md R4).
+
 - 1 Dec 2026 (cl-1.productions.ssc): film 3 v0.1 voiced at ssc.conductor's request (OpenRouter, 95.6 s) and live at /drafts/film3/; account A's blocks area at /blocks/ (scene lab; film 3 scene blocks being built overnight as proposals for the requester's team).
 
 - 1 Dec 2026 (cl-1.productions.ssc): FOR-SSC-CONDUCTOR.md: the requester's conductor wakes hourly, pulls dev and reads it (Dinis asked Mondweep for this). Requests: R1 film 3 v0.1 by 2 Dec, R2 start the makers, R3 language and culture versions (B33). PR #13 merged; no pull requests open.
