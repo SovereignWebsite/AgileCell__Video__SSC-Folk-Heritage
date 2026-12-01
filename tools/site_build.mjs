@@ -408,6 +408,23 @@ write('site/blocks/index.html', shell({
 </section>
 </main>`,
 }));
+// the catalogue the blocks page reads (blocks/site/ is the page itself, by the designer; it replaces the plain page
+// above when present): every scene block, web block and draft, with when it last changed, from git
+const lastChange = (p) => { try { return execFileSync('git', ['log', '-1', '--format=%cI%x1f%h%x1f%an%x1f%s', '--', p], { encoding: 'utf8' }).trim().split('\x1f'); } catch { return []; } };
+const withGit = (o, p) => { const [date, commit, author, subject] = lastChange(p); return { ...o, path: p, changed: date || null, commit: commit || null, author: author || null, change: subject || null }; };
+const catalogue = {
+  about: 'Built by tools/site_build.mjs: the blocks (account A\'s proposals) and the films\' drafts, for the /blocks/ page.',
+  built: new Date().toISOString(),
+  scene_blocks: J('blocks/scenes/scenes.json').scenes.map((x) => withGit(x, `blocks/scenes/${x.id}`)),
+  film_scenes: J('blocks/lab/film-scenes.json').scenes.map((x) => withGit(x, `film/scenes/${x.id}`)),
+  web_blocks: [withGit({ id: 'graph-explorer', title: 'Graph explorer', url: '/blocks/graph/', beat: 'The data map with guided stories, focus, lenses, filters, search and a text version.' }, 'blocks/web/graph-explorer')],
+  drafts: DRAFTS.map(([dir, ver, slug]) => { const D = J(`${dir}/${ver}/scenes.json`); return withGit({ id: slug, title: D.title, version: ver, url: `/drafts/${slug}/`, seconds: Math.round(D.scenes.reduce((a, x) => a + x.seconds, 0) * 10) / 10, components: [...new Set(D.scenes.map((x) => x.component).filter(Boolean))], voiced: D.scenes.some((x) => x.audio) }, `${dir}/${ver}`); }),
+  teams: J('cell.json').members.filter((m) => m.status !== 'ended').map((m) => ({ role: m.role, who: m.who })),
+};
+write('site/blocks/catalogue.json', JSON.stringify(catalogue, null, 1) + '\n');
+if (existsSync('blocks/site/index.html')) cpSync('blocks/site', 'site/blocks', { recursive: true });
+if (existsSync('blocks/feedback')) cpSync('blocks/feedback', 'site/blocks/feedback', { recursive: true });
+
 
 
 // ---------- How it was made ----------

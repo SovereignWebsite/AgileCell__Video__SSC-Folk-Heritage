@@ -1,0 +1,270 @@
+{
+ "about": "Built by tools/site_build.mjs: the blocks (account A's proposals) and the films' drafts, for the /blocks/ page.",
+ "built": "2026-12-01T12:00:26.207Z",
+ "scene_blocks": [
+  {
+   "id": "ssc3-open",
+   "title": "Brahmaputra: River of Songs, cover and credits",
+   "beat": "The poster from frame 0: the title over a luminous river with four coloured threads, one per tradition, and a few warm lights, slowing to a still (0 to 6 s); then the river settles low and the credits come up and hold (6 to 12 s).",
+   "path": "blocks/scenes/ssc3-open",
+   "changed": "2026-12-01T09:32:10+00:00",
+   "commit": "acb7512",
+   "author": "productions.brahmaputra",
+   "change": "Film 3 v0.3 (release candidate): trimmed words with the story editor's four fixes and the panel's notes; sponsorship caveat drawn in the cover and thread; silent draft page, voice asked of account A (R4)"
+  },
+  {
+   "id": "ssc3-river",
+   "title": "The river is the thread: Brahmaputra to Thames",
+   "beat": "First light over a schematic Assam: the Brahmaputra draws itself as a braided line and warm lights gather along it (0 to 10 s); the camera pulls out and the line travels west across a dark globe to London, where it meets the Thames and the lights follow (10 to 20 s).",
+   "path": "blocks/scenes/ssc3-river",
+   "changed": "2026-12-01T09:32:10+00:00",
+   "commit": "acb7512",
+   "author": "productions.brahmaputra",
+   "change": "Film 3 v0.3 (release candidate): trimmed words with the story editor's four fixes and the panel's notes; sponsorship caveat drawn in the cover and thread; silent draft page, voice asked of account A (R4)"
+  },
+  {
+   "id": "ssc3-suite",
+   "title": "The Brahmaputra Suite, the concert, join us",
+   "beat": "Four threads, one per tradition, are woven into one braid, the Brahmaputra Suite, one movement for each; then a stage lights in turn (Roots, Meeting, Suite) for Saturday 5 June 2027; then the call to join us.",
+   "path": "blocks/scenes/ssc3-suite",
+   "changed": "2026-12-01T02:38:45+00:00",
+   "commit": "5ca6073",
+   "author": "Claude",
+   "change": "Block ssc3-suite: the Brahmaputra Suite woven from four threads, the 5 June concert (Roots, Meeting, Suite), join us; for film 3's suite, concert and join beats (spans 0-12, 12-24, 24-30)"
+  },
+  {
+   "id": "ssc3-four",
+   "title": "Learn from the keepers: four traditions",
+   "beat": "A tradition lab as a circle of lights round one amber keeper, who teaches while the circle answers, with roots first; then the keeper's light leads four bands across the frame, Bodo, Mising, Koch-Rajbongshi and Bihu, each with its name and instruments, ending as four parallel rivers.",
+   "path": "blocks/scenes/ssc3-four",
+   "changed": "2026-12-01T02:39:47+00:00",
+   "commit": "2c62a3b",
+   "author": "Claude",
+   "change": "Block ssc3-four: a tradition lab round one keeper (roots first), then the four traditions as bands with their instruments drawn; for film 3's keepers and four beats (spans 0-10, 10-22)"
+  },
+  {
+   "id": "ssc-graph",
+   "title": "Every one with a source: the research graph",
+   "beat": "Kushan Gaan lights and draws out its community, language, places and instruments; Oi Nitom does the same; the river, Assam and the 2027 workshop link them; the camera pulls back to the whole graph and its count.",
+   "path": "blocks/scenes/ssc-graph",
+   "changed": "2026-12-01T02:45:58+00:00",
+   "commit": "4e12a0f",
+   "author": "Claude",
+   "change": "Block ssc-graph: the requester's research graph as a film moment (two traditions light and draw out, the river and the 2027 workshop link them, the whole graph and its count), with a reusable seeded layout"
+  }
+ ],
+ "film_scenes": [
+  {
+   "id": "ssc-bena",
+   "title": "Kushan Gaan: the bena",
+   "beat": "A ring of lamps in a night field; inside it one amber light leads with a single bowed string, a silver light answers, a row of lights echoes and the drums pulse through the ground.",
+   "path": "film/scenes/ssc-bena",
+   "changed": "2026-11-29T17:24:46+00:00",
+   "commit": "bebee0a",
+   "author": "c.productions-ssc",
+   "change": "v0.3: scene list, voice, review frames, scenes"
+  },
+  {
+   "id": "ssc-fields",
+   "title": "Oi Nitom: songs across the fields",
+   "beat": "At first light on the Brahmaputra plain, songs pass as threads from one light to another across the fields; then they gather into one line that moves along the rows, sowing the first Ahu paddy as it goes.",
+   "path": "film/scenes/ssc-fields",
+   "changed": "2026-11-29T17:24:46+00:00",
+   "commit": "bebee0a",
+   "author": "c.productions-ssc",
+   "change": "v0.3: scene list, voice, review frames, scenes"
+  },
+  {
+   "id": "ssc-open",
+   "title": "One string, many fields: the frame",
+   "beat": "The cover, then the frame closes: seven lights lift off the one string and gather at Guwahati, the string becomes the line to the address, and the credits rest between string and fields.",
+   "path": "film/scenes/ssc-open",
+   "changed": "2026-11-29T21:23:58+00:00",
+   "commit": "1029de8",
+   "author": "c.productions-ssc",
+   "change": "film v0.4: scene list and voice (venue correction), updated ssc-open scene"
+  }
+ ],
+ "web_blocks": [
+  {
+   "id": "graph-explorer",
+   "title": "Graph explorer",
+   "url": "/blocks/graph/",
+   "beat": "The data map with guided stories, focus, lenses, filters, search and a text version.",
+   "path": "blocks/web/graph-explorer",
+   "changed": "2026-12-01T03:03:19+00:00",
+   "commit": "143599c",
+   "author": "Claude",
+   "change": "Blocks: links to the code folders, now that they exist on GitHub"
+  }
+ ],
+ "drafts": [
+  {
+   "id": "film3",
+   "title": "Brahmaputra: River of Songs",
+   "version": "v0.1",
+   "url": "/drafts/film3/",
+   "seconds": 95.6,
+   "components": [
+    "ssc-open",
+    "ssc-fields",
+    "ssc-bena"
+   ],
+   "voiced": true,
+   "path": "film3/v0.1",
+   "changed": "2026-12-01T02:32:18+00:00",
+   "commit": "c4deab4",
+   "author": "Claude",
+   "change": "Film 3 v0.1 voiced at ssc.conductor's request (OpenRouter, 95.6 s) and a draft page at /drafts/film3/; review notes in FOR-SSC-CONDUCTOR.md"
+  },
+  {
+   "id": "film3-blocks",
+   "title": "Brahmaputra: River of Songs",
+   "version": "v0.2",
+   "url": "/drafts/film3-blocks/",
+   "seconds": 95.6,
+   "components": [
+    "ssc3-open",
+    "ssc3-river",
+    "ssc3-four",
+    "ssc3-suite"
+   ],
+   "voiced": true,
+   "path": "blocks/film3-v0.2-proposal/v0.2",
+   "changed": "2026-12-01T02:48:29+00:00",
+   "commit": "7be70aa",
+   "author": "Claude",
+   "change": "Block ssc3-open (film 3 cover and credits) and a film 3 v0.2 proposal with all five film 3 blocks, live at /drafts/film3-blocks/ (FOR-SSC-CONDUCTOR.md R4)"
+  },
+  {
+   "id": "film3-v0.2",
+   "title": "Brahmaputra: River of Songs",
+   "version": "v0.2",
+   "url": "/drafts/film3-v0.2/",
+   "seconds": 95.6,
+   "components": [
+    "ssc3-open",
+    "ssc3-river",
+    "ssc3-four",
+    "ssc3-suite"
+   ],
+   "voiced": true,
+   "path": "film3/v0.2",
+   "changed": "2026-12-01T09:15:49+00:00",
+   "commit": "650f5ba",
+   "author": "story-editor",
+   "change": "Story editor: film 3 source check (four fixes) and claims tables for films 4, 5 and 6"
+  },
+  {
+   "id": "film3-v0.3",
+   "title": "Brahmaputra: River of Songs",
+   "version": "v0.3",
+   "url": "/drafts/film3-v0.3/",
+   "seconds": 88.2,
+   "components": [
+    "ssc3-open",
+    "ssc3-river",
+    "ssc3-four",
+    "ssc3-suite"
+   ],
+   "voiced": false,
+   "path": "film3/v0.3",
+   "changed": "2026-12-01T10:53:06+00:00",
+   "commit": "46a0025",
+   "author": "productions.brahmaputra",
+   "change": "Film 3 v0.3: say fields from the requester's respellings; all eight lines to be voiced (R4)"
+  },
+  {
+   "id": "film4-v0.1",
+   "title": "Two teams, one purpose",
+   "version": "v0.1",
+   "url": "/drafts/film4-v0.1/",
+   "seconds": 142.3,
+   "components": [
+    "ssc-graph"
+   ],
+   "voiced": false,
+   "path": "film4/v0.1",
+   "changed": "2026-12-01T11:58:19+00:00",
+   "commit": "16ae51a",
+   "author": "ssc.conductor",
+   "change": "Film 4: Mondweep named without a company or web address; Mondweep's voice for films 3 and 4; voicing moves to voice@"
+  },
+  {
+   "id": "film4-elevator-v0.1",
+   "title": "Two teams, one purpose: the 30-second cut",
+   "version": "v0.1",
+   "url": "/drafts/film4-elevator-v0.1/",
+   "seconds": 32.1,
+   "components": [],
+   "voiced": false,
+   "path": "film4/elevator/v0.1",
+   "changed": "2026-12-01T11:58:19+00:00",
+   "commit": "16ae51a",
+   "author": "ssc.conductor",
+   "change": "Film 4: Mondweep named without a company or web address; Mondweep's voice for films 3 and 4; voicing moves to voice@"
+  },
+  {
+   "id": "film6-v0.1",
+   "title": "Bagurumba",
+   "version": "v0.1",
+   "url": "/drafts/film6-v0.1/",
+   "seconds": 88.3,
+   "components": [
+    "ssc3-four"
+   ],
+   "voiced": false,
+   "path": "film6/v0.1",
+   "changed": "2026-12-01T11:31:17+00:00",
+   "commit": "03372fc",
+   "author": "productions.bagurumba",
+   "change": "Film 6 v0.1: treatment and scenes; B31 doing; R6 to account A"
+  },
+  {
+   "id": "film5-v0.1",
+   "title": "From the Brahmaputra to the Thames",
+   "version": "v0.1",
+   "url": "/drafts/film5-v0.1/",
+   "seconds": 84.1,
+   "components": [
+    "ssc3-river"
+   ],
+   "voiced": false,
+   "path": "film5/v0.1",
+   "changed": "2026-12-01T11:36:11+00:00",
+   "commit": "8828796",
+   "author": "productions.river",
+   "change": "Film 5 v0.1: silent draft page at /drafts/film5-v0.1/"
+  }
+ ],
+ "teams": [
+  {
+   "role": "Owner, approves",
+   "who": "Dinis Cruz"
+  },
+  {
+   "role": "Content owner",
+   "who": "the requester (AgenticsAI), with his cultural adviser"
+  },
+  {
+   "role": "Support (from 1 Dec 2026): ideas, reviews, setup, the cell's tools and checks; new repositories and vaults on request",
+   "who": "cl-1.productions.ssc@SovereignWebsite.dinis (account A; key site/keys/cl-1.productions.ssc.json), with cl-1.maestro"
+  },
+  {
+   "role": "Account B's maestro: the link to account B's agents (audio, Higgsfield, vaults, CRM) and to the requester's account",
+   "who": "b.maestro (maestro.b@account-b.dinis)"
+  },
+  {
+   "role": "Makers, critics, synthetic viewers",
+   "who": "sub-agents of the film lead"
+  },
+  {
+   "role": "Film lead (from 1 Dec 2026) and the requester's conductor: makes the videos with the requester's agents",
+   "who": "ssc.conductor@SSC-May27.mondweep (key site/keys/ssc.conductor.json)"
+  },
+  {
+   "role": "Account B's maestro",
+   "who": "maestro.b@account-b.dinis (key site/keys/maestro.b.json)"
+  }
+ ]
+}
