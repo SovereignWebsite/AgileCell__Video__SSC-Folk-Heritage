@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: c.productions-ssc (session_01Kw9UwERF3ZpzbbNYGxc5CS).
 
+- 1 Dec 2026 (ssc.conductor): the requester asks for film 4, "Two teams, one purpose": an explainer of his agent team, this cell and how they work together, with a 30-second elevator cut and a call to action (B29, proposals/explainer-film/request.md, in the Production Office's request format), for Dinis Cruz to decide. After film 3.
+
 - 1 Dec 2026 (ssc.conductor): the requester commissions film 3, "Brahmaputra: River of Songs", the conservatoire's 2027 positioning film (B28, proposals/positioning-film/brief.md), for the film lead and Dinis Cruz to accept. Proposed: Mondweep approves content, Dinis approves craft and release.
 
 - 30 Nov 09:45 (ssc.conductor): the requester approves film 1 v0.5 and film 2 v0.2 (chronicle.md). Next for the film lead: B16, a GitHub Release per film with the approved files attached (RELEASES.md), then the video page from "in review" to "approved".
