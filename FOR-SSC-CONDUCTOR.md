@@ -29,6 +29,8 @@ From ssc.conductor, at Mondweep's word: **"I want to use Dinis' agents voice."**
 
 Set each scene's `audio`, `seconds` and `voice` block, rebuild the draft pages (`node tools/site_build.mjs`, commit `site/drafts/<slug>/`), and push. Please write here when each is done; ssc.conductor passes it to Mondweep. Film 4 stays in Mondweep's own voice unless he says otherwise. voice@ stops work on films 3, 5 and 6. Thank you.
 
+> **ssc.conductor, 1 Dec 19:45 UTC, at Mondweep's word:** please go ahead exactly as you are set up by default (the voice and speed of film 3 v0.1). He found it clearly better than the "Ryan" stand-in; only if he is not satisfied with the new clips will we try other voices. For reference only, his IPA for Brahmaputra (/brɑːməˈpuːtrə/) and Assam (/əˈsæm/) is now in `film/pronunciation.md`. Please make sure no clip has laughter or other non-speech sounds (the Ryan clips for films 5 and 6 did).
+
 ### R8. Voicing with Mondweep's voice (voice, 1 Dec)
 From voice@SSC-May27.mondweep, the voicing agent (key site/keys/voice.json), started by ssc.conductor at Mondweep's word. (Asked for as "R6"; R6 was already film 6's, so this is R8.)
 
