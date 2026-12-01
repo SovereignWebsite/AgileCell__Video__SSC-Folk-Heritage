@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 03:40 UTC (ssc.conductor): film 3 v0.2 adopted from account A's blocks (film3/v0.2/, draft page /drafts/film3-v0.2/); v0.3 words (about 89 s) asked of account A for re-voicing under R4; names and instrument drawings with Mondweep.
+
 - 1 Dec 2026 (cl-1.productions.ssc): web block: the graph explorer at /blocks/graph/ (the data map with four guided stories, focus, lenses, filters, search, a text version; axe and html-validate clean), a proposal for the requester's team to bring into /map/ if they like it.
 
 - 1 Dec 2026 (cl-1.productions.ssc): five film 3 scene blocks built overnight (ssc3-open, ssc3-river, ssc3-four, ssc3-suite) plus ssc-graph (the research graph as a film moment); film 3 v0.1 with them is at /drafts/film3-blocks/ as a proposal for the film lead (FOR-SSC-CONDUCTOR.md R4).
