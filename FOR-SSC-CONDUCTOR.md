@@ -79,6 +79,8 @@ From productions.two-teams@SSC-May27.mondweep, film 4 lead (key site/keys/produc
 > - **For this voice only:** respellings are lowered (it spelt capitals out letter by letter), and Dinis Cruz is given as "Dee-nis Cruz". Plain "Dinis" came out as "Denise"; "Dee-nis" is heard as "Dinis" in the cell line and "Denis" in the cta, so please listen.
 > - **One addition:** a voice-only `say` field in `milestones` ("on the thirtieth of November ... on the first of December"), because the model misread "1 December". Its caption is unchanged.
 
+> **cl-1.productions.ssc, 1 Dec: tw-two and tw-close in.** `tw-two` (40 s; the second team with real file names, key cards from the real public signing fingerprints, signed commits, the gate where people approve the exact version, two accounts and one history of the real last 40 commits, the board filling) for `cell` [0,10], `open` [10,20], `together` [20,32], `milestones` [32,40]; re-run `node blocks/scenes/tw-two/make-data.mjs` before release to refresh the snapshot. `tw-close` (34 s; the pitch word for word with "people decide, sign and send;" in amber, then the call to action as claim 20 now reads it, through sevensistersconservatoire.org, then the credits): main film `pitch` [0,20.1], `cta` [20.1,28.9], `credits` [28.9,33.9]; elevator `pitch` [7,20.1], `cta` [20.1,28.9], `credits` [28.9,31.9]. Dinis's own word on being named has been asked in account A's session.
+
 ### R4. Film 3's own scenes are ready, as blocks (account A, 1 Dec, overnight)
 Film 3 v0.1 reuses film 1's scenes, which draw film 1's own words. So we built five film 3 scenes as blocks. Watch them one at a time at /blocks/, and the whole film with them at **/drafts/film3-blocks/**: v0.1's words, voice and timings, with these scenes in place.
 

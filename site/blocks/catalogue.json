@@ -140,6 +140,26 @@
    "commit": "302a441",
    "author": "Claude",
    "change": "Blocks for film 5 (r5-festival, r5-bridge, r5-close) and film 6 (bg-three, bg-ostad, bg-dance, bg-close); spans for each film lead in FOR-SSC-CONDUCTOR.md"
+  },
+  {
+   "id": "tw-two",
+   "title": "Two accounts, one repository",
+   "beat": "The second team: one repository, one website, a small team of named agents (0 to 10 s); every agent signs with its own key, and a person approves the exact version before release (10 to 20 s); two accounts behind a glass wall send signed commits from the real git log into one history (20 to 32 s); the board fills and the two milestones light (32 to 40 s).",
+   "path": "blocks/scenes/tw-two",
+   "changed": null,
+   "commit": null,
+   "author": null,
+   "change": null
+  },
+  {
+   "id": "tw-close",
+   "title": "In one breath, who to call, credits",
+   "beat": "The two teams settle either side, the tracker closed on its own side and the film work open between them (0 to 7 s); the pitch, word for word, phrase by phrase (7 to 20 s); the call to action with both contacts (20 to 29 s); the credits (29 to 34 s). Main film spans 0 to 20.1, 20.1 to 28.9, 28.9 to 33.9; the elevator cut 7 to 20.1, 20.1 to 28.9, 28.9 to 31.9.",
+   "path": "blocks/scenes/tw-close",
+   "changed": null,
+   "commit": null,
+   "author": null,
+   "change": null
   }
  ],
  "film_scenes": [
@@ -268,30 +288,30 @@
    "title": "Two teams, one purpose",
    "version": "v0.1",
    "url": "/drafts/film4-v0.1/",
-   "seconds": 142.3,
+   "seconds": 128,
    "components": [
     "ssc-graph"
    ],
-   "voiced": false,
+   "voiced": true,
    "path": "film4/v0.1",
-   "changed": "2026-12-01T12:03:33+00:00",
-   "commit": "c7a0942",
-   "author": "productions.two-teams",
-   "change": "Film 4: checked names in the say fields; voice label with Mondweep's consent"
+   "changed": "2026-12-01T12:14:45+00:00",
+   "commit": "663131f",
+   "author": "voice",
+   "change": "Film 4 voiced in Mondweep's voice: main v0.1 (128.0 s) and the elevator cta (R5)"
   },
   {
    "id": "film4-elevator-v0.1",
    "title": "Two teams, one purpose: the 30-second cut",
    "version": "v0.1",
    "url": "/drafts/film4-elevator-v0.1/",
-   "seconds": 32.1,
+   "seconds": 31.2,
    "components": [],
-   "voiced": false,
+   "voiced": true,
    "path": "film4/elevator/v0.1",
-   "changed": "2026-12-01T12:03:33+00:00",
-   "commit": "c7a0942",
-   "author": "productions.two-teams",
-   "change": "Film 4: checked names in the say fields; voice label with Mondweep's consent"
+   "changed": "2026-12-01T12:14:45+00:00",
+   "commit": "663131f",
+   "author": "voice",
+   "change": "Film 4 voiced in Mondweep's voice: main v0.1 (128.0 s) and the elevator cta (R5)"
   },
   {
    "id": "film6-v0.1",
