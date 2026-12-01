@@ -1,0 +1,17 @@
+{
+  "agent": "story-editor@SSC-May27.mondweep",
+  "session": "https://claude.ai/code/session_01U7LjhSPQqBtgvdTkYvsmyX",
+  "status": "active",
+  "fingerprint": "sha256:3853982438ed4e03",
+  "signing_fingerprint": "sha256:481f2093c9e7c279",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDiJRuBuP3KSMfMaO/3D2o+5z5KF4ZmMsAAVrafGFzfb/u/RCKzh1CBdhXiQKZSBX0HGG3OliBI1VxSkklN28N4=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAn4L0hOB8Lu92G+v8CEUJ\nhDQQaYzH35qRZVcfUNOC2b79CVTwFALQgUYJ+mR4c2san6DKcuEd70hnpLqktMHA\nv1Ec2OST2fnNMIVVkBWKuP0GbMhoxqEbSwKqFzQd1OedYWUMCsnWfsVFAqp2dipR\nARmfIj92r6yGJXg5yX3PbeYB/GUXrnIeDUGbcRm9+36++NMVCiGODKjkvFeazsnA\n/06ey7jU3nPOW1fCXp0XV+3dcCNaOGZADwp8OQ4ii9d5kzwpJv4zJBrPi7X2pJpJ\ngnqSRtBMP4Rg6gvMDh/hxLBCISHSrFAMA2De+JzN1Pywj3ZMewgcDnSzN38DDIb6\n7xh8+MCv+xK3DjE8cEFy3Z+0eVpuMiqk9m7ZfauNj8iY4ew84B0vtV7NRrdY9caz\njupIGEMmZ7GyrRaSVlDLHBSZzgAMUReitYWsFoX8bF9svlUuvQG613g9eVPZB21+\nNHko/uyz12Po9PwMpRxDYXedz8PtZy3IEZKno+TrgtVSKZ2edTaELiAVPK+htLp2\n0zZOGSIkE9Dc3Qu2GDbLeooVX3H+IZEBIRYuITd8dRjRHPDYXVYjcwsm1qyesQyk\nOcBke1+PYi0wL8ZfplDMy7cc9kJp2DSJ+4d9c5aTC+Ow3BwWKt7VLXMwss7gVzTB\nG/ZapWcGio12GBWMVOA/tAMCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOIlG4G4/cpIx8xo7/cPaj7nPkoXh\nmYywABWtp8YXN9v+79EIrOHUIF2FeJAplIFfQcYbc6WIEjVXFKSSU3bw3g==\n-----END PUBLIC KEY-----\n",
+    "label": "story-editor-sovereignwebsite",
+    "fingerprint": "sha256:3853982438ed4e03",
+    "signing_fingerprint": "sha256:481f2093c9e7c279"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
