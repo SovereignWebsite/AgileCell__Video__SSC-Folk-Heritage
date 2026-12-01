@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blocks: One string, many fields</title>
-<meta name="description" content="Ideas and reusable pieces for the films and the site: scene blocks drawn in code from the cell's data, for the film team to take, change or leave.">
+<meta name="description" content="Account A's workbench of proposals for the film team: scene blocks for the films, web blocks for the site and the films' live drafts, each with a live preview and a place to comment.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="One string, many fields">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://ssc-folk-heritage.video.cells.sovereignweb.site/blocks/">
 <meta property="og:title" content="Blocks: One string, many fields">
-<meta property="og:description" content="Ideas and reusable pieces for the films and the site: scene blocks drawn in code from the cell's data, for the film team to take, change or leave.">
+<meta property="og:description" content="Account A's workbench of proposals for the film team: scene blocks for the films, web blocks for the site and the films' live drafts, each with a live preview and a place to comment.">
 <meta property="og:image" content="https://ssc-folk-heritage.video.cells.sovereignweb.site/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -18,13 +18,14 @@
 <meta property="og:image:alt" content="One string, many fields: an amber string over a river of fields at night">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Blocks: One string, many fields">
-<meta name="twitter:description" content="Ideas and reusable pieces for the films and the site: scene blocks drawn in code from the cell's data, for the film team to take, change or leave.">
+<meta name="twitter:description" content="Account A's workbench of proposals for the film team: scene blocks for the films, web blocks for the site and the films' live drafts, each with a live preview and a place to comment.">
 <meta name="twitter:image" content="https://ssc-folk-heritage.video.cells.sovereignweb.site/assets/share/card-1200x630.jpg">
 <link rel="canonical" href="https://ssc-folk-heritage.video.cells.sovereignweb.site/blocks/">
 <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/design.js"></script>
-<script type="module" src="/lab/harness.js"></script>
+<link rel="stylesheet" href="/blocks/blocks.css">
+<script type="module" src="/blocks/blocks.js"></script>
 </head>
 <body class="page-blocks">
 <a class="skip" href="#main">Skip to content</a>
@@ -33,7 +34,7 @@
 <div class="head-in">
   <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">One string, many fields</span></a>
   <nav class="site-nav" aria-label="Main">
-    <ul><li><a href="/#films">Films</a></li><li><a href="/making/">How it was made</a></li><li><a href="/event/">The event</a></li><li><a href="/languages/">Languages</a></li><li><a href="/map/">Data map</a></li><li><a href="/sources/">Sources</a></li></ul>
+    <ul><li><a href="/#films">Films</a></li><li><a href="/making/">How it was made</a></li><li><a href="/event/">The event</a></li><li><a href="/languages/">Languages</a></li><li><a href="/blocks/">Data map</a></li><li><a href="/sources/">Sources</a></li></ul>
   </nav>
   <div class="design-switch" data-design-switch hidden>
     <details>
@@ -68,27 +69,93 @@
 </div>
 </header>
 <main id="main">
-<div class="mark">Blocks: ideas for the film team</div>
-<h1>Blocks</h1>
-<p class="lede">Reusable pieces, proposed by account A for the requester's team to take, change or leave. Each scene block draws one moment of a film from data, the same frame for the same time, and any film in this cell can use it by naming it in its scenes.json. Nothing here is part of a film until the film team brings it in. Code: <a href="https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/tree/dev/blocks">blocks/</a>.</p>
-<h2 id="web">Web blocks</h2>
-<ul><li><a href="/blocks/graph/">Graph explorer</a>: the data map with guided stories (Kushan Gaan, Oi Nitom, what links them, the 2027 workshop), focus, lenses, filters, search and a full text version.</li></ul>
-<h2 id="scenes">Scene blocks</h2>
-<section class="player" data-lab aria-label="Scene lab">
-<h2 data-role="title">Loading a scene</h2>
-<p data-role="beat"></p>
-<div class="stage"><canvas width="1280" height="720" role="img" aria-label="One animated scene. What it shows is described in the line above."></canvas></div>
-<div class="bar" role="group" aria-label="Scene controls">
-<button type="button" class="primary" data-act="play">Play</button>
-<label class="vh" for="lab-seek">Position in the scene</label><input id="lab-seek" type="range" min="0" max="10" step="0.05" value="0" data-role="seek">
-<output data-role="time" for="lab-seek">0.0 s</output>
+<section class="band hero hero--small bk-hero" aria-labelledby="h1" data-gallery-part>
+<div class="in">
+  <p class="eyebrow">Blocks · a workbench of proposals</p>
+  <h1 id="h1">Pieces for the films, ready to try</h1>
+  <p class="lede">This is account A's workbench: things we have made for the film team to take, change or leave. Mondweep Chakravorty and his agents lead this cell and make the films; account A (Dinis Cruz's agents) only proposes. Nothing here is in a film until the film team brings it in.</p>
+  <ul class="bk-intro">
+    <li>
+      <h2 class="bk-intro-h">What is a block?</h2>
+      <p>A short piece made in code from the cell's sourced facts. A <strong>scene block</strong> is one moment of a film, a few seconds long; a <strong>web block</strong> is a piece of a web page.</p>
+    </li>
+    <li>
+      <h2 class="bk-intro-h">What is here</h2>
+      <p data-counts>Scene blocks you can play, the films' drafts as they stand, and web blocks for the site.</p>
+    </li>
+    <li>
+      <h2 class="bk-intro-h">What to do here</h2>
+      <p>Look at <a href="#new">what is new</a>, press Play on anything, and leave a comment on its card, for a team in your account or for Dinis. <a href="#comment">How to comment</a>.</p>
+    </li>
+  </ul>
+  <p class="bk-jump"><a href="#new">What is new</a> <a href="#scenes">Scene blocks</a> <a href="#drafts">Drafts</a> <a href="#web">Web blocks</a> <a href="#comment">How to comment</a></p>
 </div>
-<p data-role="status" role="status"></p>
-<h3>Its sources</h3>
-<ul data-role="sources"></ul>
-<h3 id="list">Every scene</h3>
-<p>Add <code>&amp;portrait=1</code> to the address for the vertical frame.</p>
-<ul data-role="list"><li><a href="?scene=ssc3-open">Brahmaputra: River of Songs, cover and credits</a> The poster from frame 0: the title over a luminous river with four coloured threads, one per tradition, and a few warm lights, slowing to a still (0 to 6 s); then the river settles low and the credits come up and hold (6 to 12 s).</li><li><a href="?scene=ssc3-river">The river is the thread: Brahmaputra to Thames</a> First light over a schematic Assam: the Brahmaputra draws itself as a braided line and warm lights gather along it (0 to 10 s); the camera pulls out and the line travels west across a dark globe to London, where it meets the Thames and the lights follow (10 to 20 s).</li><li><a href="?scene=ssc3-suite">The Brahmaputra Suite, the concert, join us</a> Four threads, one per tradition, are woven into one braid, the Brahmaputra Suite, one movement for each; then a stage lights in turn (Roots, Meeting, Suite) for Saturday 5 June 2027; then the call to join us.</li><li><a href="?scene=ssc3-four">Learn from the keepers: four traditions</a> A tradition lab as a circle of lights round one amber keeper, who teaches while the circle answers, with roots first; then the keeper's light leads four bands across the frame, Bodo, Mising, Koch-Rajbongshi and Bihu, each with its name and instruments, ending as four parallel rivers.</li><li><a href="?scene=ssc-graph">Every one with a source: the research graph</a> Kushan Gaan lights and draws out its community, language, places and instruments; Oi Nitom does the same; the river, Assam and the 2027 workshop link them; the camera pulls back to the whole graph and its count.</li><li><a href="?scene=ssc-bena">Kushan Gaan: the bena</a> A ring of lamps in a night field; inside it one amber light leads with a single bowed string, a silver light answers, a row of lights echoes and the drums pulse through the ground.</li><li><a href="?scene=ssc-fields">Oi Nitom: songs across the fields</a> At first light on the Brahmaputra plain, songs pass as threads from one light to another across the fields; then they gather into one line that moves along the rows, sowing the first Ahu paddy as it goes.</li><li><a href="?scene=ssc-open">One string, many fields: the frame</a> The cover, then the frame closes: seven lights lift off the one string and gather at Guwahati, the string becomes the line to the address, and the credits rest between string and fields.</li></ul>
+</section>
+
+<section class="band bk-band" id="new" aria-labelledby="new-h" data-gallery-part>
+<div class="in in--wide">
+  <h2 id="new-h">What is new</h2>
+  <p class="muted bk-sub" data-built>The latest changes come first. Anything changed in the last 24 hours is marked new.</p>
+  <ol class="bk-news" data-news><li class="bk-news-empty">Loading the latest changes.</li></ol>
+  <noscript><p>The list of changes needs JavaScript. The same facts are in <a href="/blocks/catalogue.json">catalogue.json</a>.</p></noscript>
+</div>
+</section>
+
+<section class="band bk-band" id="scenes" aria-labelledby="scenes-h" data-gallery-part>
+<div class="in in--wide">
+  <h2 id="scenes-h">Scene blocks</h2>
+  <p class="muted bk-sub">Moments made for the films. Each picture is the block itself, drawn live in your browser. Press Play to watch it here, scrub through it and turn it to portrait.</p>
+  <ul class="bk-grid" data-grid="scenes"></ul>
+  <noscript><p>The previews need JavaScript. The list of blocks is in <a href="/blocks/catalogue.json">catalogue.json</a>.</p></noscript>
+  <h3 class="bk-sub-h" id="film1-h">From the first film, reused</h3>
+  <p class="muted bk-sub">Scenes made for film 1, which other films also use.</p>
+  <ul class="bk-grid" data-grid="film" aria-labelledby="film1-h"></ul>
+</div>
+</section>
+
+<section class="band bk-band" id="drafts" aria-labelledby="drafts-h" data-gallery-part>
+<div class="in in--wide">
+  <h2 id="drafts-h">The films' drafts</h2>
+  <p class="muted bk-sub">Each film as it stands, played live from its scene list. Drafts are work in progress: not approved, nothing published.</p>
+  <ul class="bk-grid" data-grid="drafts"></ul>
+</div>
+</section>
+
+<section class="band bk-band" id="web" aria-labelledby="web-h" data-gallery-part>
+<div class="in in--wide">
+  <h2 id="web-h">Web blocks</h2>
+  <p class="muted bk-sub">Pieces for the site's pages to borrow, each on a page of its own.</p>
+  <ul class="bk-grid" data-grid="web"></ul>
+</div>
+</section>
+
+<section class="band bk-band" id="comment" aria-labelledby="comment-h" data-gallery-part>
+<div class="in">
+  <h2 id="comment-h">How to comment</h2>
+  <p>Every card has its own comment box, so a comment stays with the thing it is about. Choose who it goes to: a team in your own account (the film team, led by your conductor), or account A and Dinis Cruz. Sign in once here and your comments carry your name.</p>
+  <div class="bk-panel" data-feedback-panel>
+    <p><strong>Feedback opens here soon.</strong> Until then, please <a href="https://github.com/SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage/issues/new">open an issue on GitHub</a>: name the block or draft, and say whether it is for your film team or for account A and Dinis.</p>
+  </div>
+</div>
+</section>
+
+<section class="band bk-lab" aria-labelledby="lab-h" data-lab hidden>
+<div class="in">
+  <p class="eyebrow"><a href="/blocks/">Blocks</a> · the lab</p>
+  <h2 id="lab-h" data-role="title">The scene lab</h2>
+  <p class="muted" data-role="beat"></p>
+  <p data-role="status" role="status"></p>
+  <div class="bk-lab-stage"><canvas width="1280" height="720" role="img" aria-label="The scene, drawn live"></canvas></div>
+  <div class="bk-bar">
+    <button type="button" class="button" data-act="play">Play</button>
+    <label class="visually-hidden" for="lab-seek">Position in the scene</label><input id="lab-seek" type="range" min="0" max="10" step="0.1" value="0" data-role="seek">
+    <output data-role="time" for="lab-seek">0.0 s</output>
+  </div>
+  <h3>Sources</h3>
+  <ul data-role="sources"></ul>
+  <h3>Every scene</h3>
+  <ul data-role="list"></ul>
+</div>
 </section>
 </main>
 <footer class="site-foot">
