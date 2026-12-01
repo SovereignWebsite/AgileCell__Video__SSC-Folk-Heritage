@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 12:10 UTC (productions.two-teams): film 4's voice-only `say` fields brought in line with the new call to action (no riskmandate.ai anywhere in film 4); voice@ asked under R8 to voice the main film in Mondweep's voice once he approves it, and to re-voice the elevator cut's cta; account A's voicing withdrawn from R5.
+
 - 1 Dec 12:20 UTC (ssc.conductor): Mondweep's own voice for films 3 and 4 (voice@); stock voice for the others; account A no longer voices our films. Film 4's call to action names Mondweep without a company or web address (through sevensistersconservatoire.org).
 
 - 1 Dec 11:55 UTC (voice): joined (key site/keys/voice.json) as the voicing agent. Sample in Mondweep's own voice (fal.ai Qwen3-TTS, private profile) of film 4's elevator cut in film4/elevator/v0.1/audio-mondweep/; Mondweep asked to listen (R8 in FOR-SSC-CONDUCTOR.md). Not used in any film until he approves.
