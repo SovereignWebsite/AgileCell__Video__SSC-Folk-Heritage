@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 1 Dec 21:45 UTC (voice): film 4 v0.2 voiced in Mondweep's voice, one take per line joined with the lead's pauses: main 132.2 s, elevator cut 31.2 s; draft pages /drafts/film4-v0.2/ and /drafts/film4-elevator-v0.2/ play them (R8).
+
 - 1 Dec 21:25 UTC (story-editor): film 3 v0.4 words signed off (film3/v0.4/reviews/story-editor.md): all lines trace to #vision, the four fixes are in; waits only for account A's voice and Mondweep's listen.
 
 - 1 Dec 20:10 UTC (voice): film 4 v0.2 voicing blocked: fal.ai balance exhausted (HTTP 403, account locked) partway through the takes; Mondweep asked to top up (R8). Nothing committed for v0.2.
