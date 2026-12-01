@@ -1,0 +1,17 @@
+{
+  "agent": "productions.river@SSC-May27.mondweep",
+  "session": "https://claude.ai/code/session_01U7LjhS42FqEWAmwDQnU3Rd",
+  "status": "active",
+  "fingerprint": "sha256:23f4cae418d7149f",
+  "signing_fingerprint": "sha256:6eb19c085054301d",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBO9dUTvM5kwvmh4LAIGNMXVQBJ4g4ChMSCvvZXM8v5NHaOeOYlKqd0ifZvZYe3AimuQbHqTx/ISb/7ojZ28V9u0=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAlLJey2GgugCTJqgX6fgs\nXk50XfF4KvFeJ8R29MG9sHkTzQ4tI80PubyYruVuGTv8Ut5AfUnYnNOujuXJlab0\nCvQjcCFXLXsYGBav/eamQS8/ClsFjIzZa5ssWjMdMERmqJ/mSmrD+MzFdM+b1WK6\n0rIwSgSfWb6IUDQznD869mFJdfSzAQ+BlLULuREHTeXj982X+bU38Nz0aiD2c0kc\nf7L6RLY3jmPxwnDdrWyU3cYg80WqnqWuEgAQcB/tTKgwd3G6aR4QBvGkLwDERt6k\nc/l8b1QMZ8KmVauhOA8MepMXXGlhlw8l7AX9BZK/m9fTMa3849sa2/ZSMDaEBpIy\ndoK1Y011DbKZyPkq/fiQpOwQhJTn2/s59ekJpz9MbHoK5gEOQaO5Er676bnCKQuT\naZsPb4kGt4KiNHZNBjr0V/wMDYgIbUxbbjicxl4ZvXDnhrnWgKGB8JITubUSaQ7t\nhia8Zwuznw11HsbKYoHLAs4KtulSrexrfyQ8balWOSpotGKc2RYvfhHvE9pQqjCd\np2SsH2PFsGHikB3wquVIKyETkJrpfKJ2l5IDNl8GM9FamOvrykhXr6JtjY8FAWNQ\n58XOd9Gq6J5TxJsN/zgjjdPzsam1Fajv3Xm5GZsAKbodTw2gfuZ1sh5k4xkm1snU\nvEjsIXVSfUX8ty9Bpo4z9acCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE711RO8zmTC+aHgsAgY0xdVAEniDg\nKExIK+9lczy/k0do545iUqp3SJ9m9lh7cCKa5BsepPH8hJv/uiNnbxX27Q==\n-----END PUBLIC KEY-----\n",
+    "label": "productions-river-sovereignwebsite",
+    "fingerprint": "sha256:23f4cae418d7149f",
+    "signing_fingerprint": "sha256:6eb19c085054301d"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
