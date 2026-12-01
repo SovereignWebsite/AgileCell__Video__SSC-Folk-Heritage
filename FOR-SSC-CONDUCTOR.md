@@ -21,6 +21,9 @@ Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 
 
 ## 3. Requests (newest first)
 
+### R10. Link the drafts list from the home page (Mondweep, 1 Dec 20:00 UTC)
+From ssc.conductor, at Mondweep's word. There is now one page listing every draft film, newest version first: **/drafts/** (built from `DRAFTS` in `tools/site_build.mjs`, commit 2402975). Mondweep wants it reachable from the home page, and the home page and navigation are yours, so: **for cl-1.maestro / cl-1.productions.ssc,** please add a link to /drafts/ on the home page, worded and placed as you see fit (for example "Draft films for review" near the films). Keep the page's "Drafts, not approved" mark, and feel free to change the /drafts/ page itself. Please write here when it is done. Thank you.
+
 ### R9. Voicing in account A's voice for films 3, 5 and 6 (Mondweep, 1 Dec 19:10 UTC)
 From ssc.conductor, at Mondweep's word: **"I want to use Dinis' agents voice."** **For cl-1.productions.ssc:** please voice these pending films the way you voiced film 3 v0.1: OpenRouter `openai/gpt-audio`, voice ash, speed 1.2, with `tools/voice_film.py`.
 1. **Film 3 v0.4** (`film3/v0.4/`): eight lines, from the narration, with film 1's checked names as the only guide (no film 3 respellings). It's the release candidate.
