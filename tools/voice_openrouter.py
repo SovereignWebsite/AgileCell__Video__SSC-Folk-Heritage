@@ -12,9 +12,9 @@ Brahmaputra: BRAH-muh-POO-truh. Mising: MI-sing (short i, as in 'miss'). Oi Nito
 Ali-Aye-Ligang: AH-lee AH-yay LEE-gang. Ahu: AH-hoo. Guwahati: goo-WAH-huh-tee."""
 sysmsg = ("You are a text-to-speech voice for a short documentary. Read the user's text aloud exactly, word for word, "
           "adding nothing, in a calm, warm, clear British English narrator's voice, at a measured documentary pace. "
-          "Do not sing, hum or make music. " + guide)
+          "Do not sing, hum or make music. Words written as respellings (capitals for stress, hyphens between syllables) are names: say them as respelt, as natural words, never spelling out letters or hyphens. " + guide)
 body = {"model": model, "modalities": ["text", "audio"], "audio": {"voice": voice, "format": "pcm16"}, "stream": True,
-        "messages": [{"role": "system", "content": sysmsg}, {"role": "user", "content": "Read aloud: " + s["narration"]}]}
+        "messages": [{"role": "system", "content": sysmsg}, {"role": "user", "content": "Read aloud: " + (s.get("say") or s["narration"])}]}
 req = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", json.dumps(body).encode(),
       {"Authorization": "Bearer " + os.environ["OPENROUTER_API_KEY"], "Content-Type": "application/json"})
 pcm, text = bytearray(), []
