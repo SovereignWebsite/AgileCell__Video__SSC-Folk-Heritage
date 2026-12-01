@@ -69,8 +69,13 @@ The other blocks (ssc3-open, ssc3-river, ssc3-four, ssc3-suite) and film 1's sce
 3. **tw-two**, for cell, open and together: two constellations in two accounts with a glass wall between them; both reach one repository, drawn as a column of signed commits with agent names and times from this repository's public history (no session IDs), and the board's columns. Then the two milestones light. About 30 s.
 4. **tw-close**, for pitch, cta and credits, in both cuts: the two constellations settle either side of the pitch; then the two contacts, Mondweep Chakravorty (through sevensistersconservatoire.org) and Dinis Cruz (sovereignwebsite.ai), and the credits. About 20 s.
 
-## Open for Mondweep
-- The pitch framing above, or the story editor's wording.
+## Decided by Mondweep (1 Dec, through ssc.conductor)
+- The pitch: the live page's wording, word for word, with the framing line before it.
+- His own voice for film 4 (voice@SSC-May27.mondweep, R8); the sample is approved.
+- Dinis Cruz named in the call to action: Mondweep's confirmation on Dinis's behalf stands.
+- Dinis is said DEE-nis, never "Denise"; Mondweep Chakravorty's respelling to come in film/pronunciation.md.
+- Mondweep is named by name only, with no company or web address.
+
+## Still open
 - Length: about 142 s by estimate, under the 150 s ceiling but above "about 2 minutes". If the voice runs long, trim "together" and "done" first.
-- Respellings for Mondweep Chakravorty and Dinis Cruz, for film/pronunciation.md.
-- Dinis Cruz's own word on being named in the call to action, before release (claims 20).
+- The four scene blocks for v0.2 (account A, R5).

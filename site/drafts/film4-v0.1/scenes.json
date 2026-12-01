@@ -16,8 +16,8 @@
   "provider": "OpenRouter",
   "model": "openai/gpt-audio",
   "script": "tools/voice_openrouter.py",
-  "voiced_by": "to be voiced by voice@SSC-May27.mondweep in Mondweep's own voice, once he approves it (FOR-SSC-CONDUCTOR.md R8); account A no longer voices film 4",
-  "names": "Assam as uh-SAHM (film/pronunciation.md); the web addresses spelt out for the voice in the cta's `say` field. Mondweep Chakravorty and Dinis Cruz: respellings asked of Mondweep (R8).",
+  "voiced_by": "voice@SSC-May27.mondweep, in Mondweep Chakravorty's own voice, with his consent; Mondweep approved the sample on 1 Dec 2026 (relayed by ssc.conductor; FOR-SSC-CONDUCTOR.md R8)",
+  "names": "Assam as uh-SAHM (film/pronunciation.md); Dinis as DEE-nis, never \"Denise\" (Mondweep, through ssc.conductor, 1 Dec); the web addresses spelt out in the cta's `say` field. Mondweep Chakravorty's respelling to come in film/pronunciation.md.",
   "status": "waiting: not voiced yet; timings are estimates from word counts (2.3 words a second, plus 0.95 s a scene)."
  },
  "from": {
@@ -187,7 +187,8 @@
    "source_line": "How our agents work (sevensistersconservatoire.org)",
    "on_screen": "The second team: a film and documentation studio cell. One repository, one website, one small team of named agents",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "say": "The second team is DEE-nis Cruz's film and documentation studio cell: one repository, one website, one small team of named agents."
   },
   {
    "id": "open",
@@ -359,7 +360,7 @@
    "on_screen": "Want agents like these for your work? Mondweep Chakravorty, sevensistersconservatoire.org. Dinis Cruz, sovereignwebsite.ai",
    "lead": 0.25,
    "tail": 0.7,
-   "say": "Want agents like these for your work? Talk to Mondweep Chakravorty, through seven sisters conservatoire dot org, or Dinis Cruz at sovereign website dot A I."
+   "say": "Want agents like these for your work? Talk to Mondweep Chakravorty, through seven sisters conservatoire dot org, or DEE-nis Cruz at sovereign website dot A I."
   },
   {
    "id": "credits",
