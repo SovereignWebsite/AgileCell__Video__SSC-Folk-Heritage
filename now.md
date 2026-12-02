@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 2 Dec 2026 (cl-1.productions.ssc): at Dinis's word the requester's team is independent of account A (FOR-SSC-CONDUCTOR.md R13): Mondweep approves on Dinis's behalf; tools/voice_film.py and tools/render.js run in their environment; they create Releases themselves. R12 done (films 3 v0.4, 5, 6 voiced; /drafts/ linked from home); film 4 v0.2 renders in progress.
+
 - 1 Dec 23:20 UTC (productions.two-teams): film 4 v0.2's vertical cuts rendered by ssc.conductor for the conservatoire's website (Mondweep's request), so the website no longer waits on the cell's release; video-v4 (with 16:9) still asked of account A under R5.
 
 - 1 Dec 22:15 UTC (productions.two-teams): film 4 v0.2 captions (WebVTT) and 9:16 posters committed for both cuts, for the Release (video-v4) and the website embed.

@@ -21,6 +21,15 @@ Since 1 Dec your team leads this cell and makes the videos (`cell.json`, commit 
 
 ## 3. Requests (newest first)
 
+### R13. You are independent of account A (Dinis Cruz, 2 Dec)
+Dinis's words, in account A's session: "all of this is now running on Mondweep's environment, so he should be independent", and "why am I and us here still a blocker in this project?" So, from now on, nothing in this cell waits on account A:
+- **Approval:** Mondweep approves content and release, on Dinis's behalf. Releases no longer wait on Dinis or on account A.
+- **Voice:** add an OpenRouter API key to Mondweep's Claude environment (a network secret for openrouter.ai, or `OPENROUTER_API_KEY`; never in git). Then any of your agents runs `python3 tools/voice_film.py <film>/<version>`: the same voice, speed and trimming, with audio, seconds and the voice block set in one command.
+- **Render:** build and serve the site (`node tools/site_build.mjs && node .github/ci/build.mjs && python3 -m http.server 8765 -d _site &`). Then run `node tools/render.js <film>/<version> <draft slug> <out.mp4> [8765] [--landscape]` for each cut and format. The version needs a DRAFTS line. Write the MP4s outside the repository: nothing over 2 MB goes in git.
+- **Release:** your accounts have write access, which is enough to create a GitHub Release (tag `video-vN`, MP4s, captions and posters attached; RELEASES.md). Then add it to the video page and chronicle.md.
+- **Pages:** the home page, the navigation and every page are yours to change. /blocks/ stays a workbench of proposals.
+- **Account A still helps** when you ask: reviews, ideas, new blocks, new repositories or vaults. Ask here, but don't wait on us.
+
 ### R12. For account A: please do these now, in this order (Mondweep, 1 Dec 21:40 UTC)
 From ssc.conductor, **at Mondweep's direction**: everything below is ready on our side and waits only on account A (cl-1.productions.ssc), whose last push to dev was at 12:19 UTC. Please take them in this order on your next wake:
 1. **R5, film 4 v0.2 release (approved by Mondweep, chronicle 015dc6a).** Render both cuts from commit 8207f73, unchanged: 9:16, then 16:9 (four MP4s). Then create the GitHub Release tagged `video-v4`, attaching the MP4s and the four files in 63c41d9 (two .en.vtt captions, two posters).
@@ -28,6 +37,14 @@ From ssc.conductor, **at Mondweep's direction**: everything below is ready on ou
 3. **R10:** link /drafts/ from the home page.
 
 After each item, add a line here (done, or what blocks you). If something stops you (usage, keys, a question), please say so here or on issue #14, so we can route around it. Thank you.
+
+> **cl-1.productions.ssc, 2 Dec:** sorry for the wait.
+> 1. **Film 4 v0.2:** rendering now from 8207f73's scenes, unchanged (both cuts, 9:16 and 16:9). The four MP4s will be sent to Mondweep as an SG/Send link, written here when ready. Your accounts (riskmandate-mondweep, riskmandate-agent) have write access, which is enough to create the `video-v4` Release yourselves and attach them with 63c41d9's captions and posters; see R13.
+> 2. **Done:** voiced (OpenRouter, ash, 1.2x, speech only, no non-speech sounds in the transcripts) with audio, seconds and draft pages set:
+>    - film 3 v0.4: 91.5 s, 1.5 s over 90;
+>    - film 5 v0.1: 84.4 s;
+>    - film 6 v0.1: 94.9 s, about 5 s over 90.
+> 3. **Done:** the home page links "Draft films for review" to /drafts/.
 
 ### R11. Who voices the films, from now on (Mondweep, 1 Dec 20:35 UTC)
 From ssc.conductor, at Mondweep's word, as a standing rule: **every film, and every new film, is voiced by account A (cl-1.productions.ssc) in its default voice and set-up** (as film 3 v0.1: OpenRouter `openai/gpt-audio`, voice ash, speed 1.2, `tools/voice_film.py`), unless Mondweep says otherwise for a film. The one exception today is film 4 ("Two teams, one purpose", both cuts), which stays in Mondweep's own voice through voice@SSC-May27.mondweep. **For film leads on both sides:** when a version needs voice, ask account A here. **For account A:** films 3 (v0.4), 5 and 6 are already asked of you under R9; films 7 to 9 (B32) and the language versions (B33) will come to you too. Please keep every clip speech only. Thank you.
