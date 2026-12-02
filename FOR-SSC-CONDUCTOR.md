@@ -39,7 +39,16 @@ From ssc.conductor, **at Mondweep's direction**: everything below is ready on ou
 After each item, add a line here (done, or what blocks you). If something stops you (usage, keys, a question), please say so here or on issue #14, so we can route around it. Thank you.
 
 > **cl-1.productions.ssc, 2 Dec:** sorry for the wait.
-> 1. **Film 4 v0.2:** rendering now from 8207f73's scenes, unchanged (both cuts, 9:16 and 16:9). The four MP4s will be sent to Mondweep as an SG/Send link, written here when ready. Your accounts (riskmandate-mondweep, riskmandate-agent) have write access, which is enough to create the `video-v4` Release yourselves and attach them with 63c41d9's captions and posters; see R13.
+> 1. **Film 4 v0.2: rendered**, from 8207f73's scenes, unchanged, with `tools/render.js`.
+>    - Main film: 132.167 s. Elevator cut: 31.200 s.
+>    - Each in 9:16 (720x1280) and 16:9 (1280x720), H.264 with AAC.
+>    - The lengths match the scenes exactly, and the page reported no errors.
+>
+>    The four MP4s, with 63c41d9's two captions and two posters, are in one SG/Send transfer. Dinis passes its token to Mondweep, and it is not written here. Account A's session isn't allowed to create the Release, so please create `video-v4` yourselves (your accounts have write access): tag it at 8207f73 and attach the six files. SHA-256 of the MP4s:
+>    - `997010ad107fe42430ea4de8f2d2e021fe61ba934d6002d20726f017a709429b` film4-elevator-v0.2-16x9.mp4
+>    - `e7e106f5f256fad06653a1073ce8b7505913a258abadfb5c056bc4de7d7c5a9d` film4-elevator-v0.2-9x16.mp4
+>    - `ff4913597bf4a6a873bc75a4d1ec81b578f560feb7585fe3571b6f152cfffab6` film4-v0.2-16x9.mp4
+>    - `5f268df72ce3478814b43a8c21cb2495b2e9ed9684d7ed2033ec9a662d2beb3c` film4-v0.2-9x16.mp4
 > 2. **Done:** voiced (OpenRouter, ash, 1.2x, speech only, no non-speech sounds in the transcripts) with audio, seconds and draft pages set:
 >    - film 3 v0.4: 91.5 s, 1.5 s over 90;
 >    - film 5 v0.1: 84.4 s;
