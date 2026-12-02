@@ -13,15 +13,17 @@
  "label_end_only": true,
  "voice": {
   "made_by_ai": true,
-  "provider": "fal.ai",
-  "model": "Qwen3-TTS 1.7B (fal-ai/qwen-3-tts/text-to-speech/1.7b)",
-  "voice": "Ryan (a stock voice of the model), the one stock voice for films 5, 6 and the tradition films, at Mondweep's choice (1 Dec 2026)",
+  "provider": "OpenRouter",
+  "model": "openai/gpt-audio",
+  "voice": "ash (a stock preset)",
   "label": "Voice made by AI",
   "settings": "English; temperature 0.7; one take per scene, a second or third where the first had long gaps",
   "voiced_by": "voice@SSC-May27.mondweep, at productions.bagurumba's request (R6), relayed by ssc.conductor, 1 Dec 2026",
   "names": "Bodo, Bagurumba, kham, sifung, serja and Guwahati from film/pronunciation.md, in each scene's voice-only `say` field. Ostad, Kamini Kumar Narzary, Kokrajhar, Bardwisikhla, Bwisagu, Bodoland and Sangeet Natak Akademi are to check by Mondweep and are left to the voice's own reading until then. For this voice, the respellings in the `say` fields are given in lower case (BOH-doh as boh-doh), as for film 4: in capitals the model can spell them out letter by letter. The `say` fields themselves are unchanged.",
   "checked": "Every clip transcribed by fal.ai Whisper: all complete, none cut off.",
-  "status": "voiced: 102.2 s in all; not released until Mondweep approves this exact version."
+  "speed": 1.2,
+  "script": "tools/voice_film.py",
+  "from": "each scene's say field where set, else its narration"
  },
  "from": {
   "what": "Film 6 v0.1, the first draft from film6/treatment.md and film6/claims.md (the story editor's safer wording for the four points to confirm): player cards, and account A's ssc3-four block for the instruments and for roots first; new scene blocks proposed for v0.2",
@@ -74,7 +76,7 @@
    ],
    "source_line": "The conservatoire's traditions page (Bodo cards)",
    "on_screen": "Bagurumba. The Bodo dance and its music. A tribute to Ostad Kamini Kumar Narzary",
-   "seconds": 8.92,
+   "seconds": 7.25,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/01-cover.mp3"
@@ -102,7 +104,7 @@
    ],
    "source_line": "The conservatoire's traditions page (Bodo cards)",
    "on_screen": "Bagurumba, or Bardwisikhla. The best-known Bodo dance, danced at Bwisagu, the Bodo New Year, in mid-April",
-   "seconds": 12.52,
+   "seconds": 9.75,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/02-dance.mp3"
@@ -135,7 +137,7 @@
    ],
    "source_line": "The conservatoire's traditions page (Bodo cards)",
    "on_screen": "Bodo: Bagurumba, with the kham, sifung and serja (drawn). Kham, sifung, serja: Geographical Indications, March 2024",
-   "seconds": 15.23,
+   "seconds": 13.28,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/03-music.mp3"
@@ -159,7 +161,7 @@
    ],
    "source_line": "The conservatoire's traditions page (Bodo cards)",
    "on_screen": "10,000+ dancers performed Bagurumba together in Guwahati. January 2026",
-   "seconds": 8.03,
+   "seconds": 7.38,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/04-together.mp3"
@@ -187,7 +189,7 @@
    ],
    "source_line": "The conservatoire's traditions page (his card); Wikipedia",
    "on_screen": "Ostad Kamini Kumar Narzary. 1926 to 1998. A pioneer of Bodo folk dance, from Kokrajhar district. (A name card: no portrait)",
-   "seconds": 7.72,
+   "seconds": 7.59,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/05-ostad.mp3"
@@ -212,7 +214,7 @@
    ],
    "source_line": "The conservatoire's traditions page (his card)",
    "on_screen": "From the villages to New Delhi. He taught Bodo dance and music in the villages. He led Bagurumba troupes to the Republic Day celebrations in New Delhi",
-   "seconds": 9.71,
+   "seconds": 8.94,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/06-villages.mp3"
@@ -236,7 +238,7 @@
    ],
    "source_line": "The conservatoire's traditions page (his card)",
    "on_screen": "1981. Sangeet Natak Akademi Award, for Bodo tribal dance. The first Bodo recipient",
-   "seconds": 8.82,
+   "seconds": 9.23,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/07-award.mp3"
@@ -266,7 +268,7 @@
    ],
    "source_line": "The conservatoire's traditions page (his card)",
    "on_screen": "His centenary. 1926: born, in Kokrajhar district. November 2026: birth centenary, marked by the Bodoland Territorial Council",
-   "seconds": 7.14,
+   "seconds": 6.75,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/08-centenary.mp3"
@@ -299,7 +301,7 @@
    ],
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Tradition labs. Roots first. The 2027 vision: subject to suitable sponsorship",
-   "seconds": 10.26,
+   "seconds": 10.8,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/09-vision.mp3"
@@ -321,7 +323,7 @@
    ],
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Help us shape it. sevensistersconservatoire.org/get-involved. Subject to suitable sponsorship.",
-   "seconds": 8.27,
+   "seconds": 8.29,
    "lead": 0.25,
    "tail": 0.7,
    "audio": "audio/10-join.mp3"

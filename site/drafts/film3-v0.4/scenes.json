@@ -13,7 +13,12 @@
  "label_end_only": true,
  "voice": {
   "made_by_ai": true,
-  "status": "to voice by account A (cl-1.productions.ssc) as v0.1 was: OpenRouter openai/gpt-audio, voice ash, speed 1.2, from the narration, with film 1's checked names as the only guide (not the 1 Dec film 3 respellings), at the requester's choice"
+  "provider": "OpenRouter",
+  "model": "openai/gpt-audio",
+  "voice": "ash (a stock preset)",
+  "speed": 1.2,
+  "script": "tools/voice_film.py",
+  "from": "each scene's say field where set, else its narration"
  },
  "from": {
   "what": "Film 3 v0.3's words and pictures, with the voice and name readings of v0.1 (the requester's preference, 1 Dec 2026)",
@@ -60,7 +65,7 @@
     0,
     6
    ],
-   "seconds": 7.55,
+   "seconds": 7.45,
    "title": "Brahmaputra: River of Songs",
    "narration": "Brahmaputra: River of Songs, the Seven Sisters Conservatoire's 2027 vision.",
    "sources": [
@@ -74,7 +79,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Brahmaputra: River of Songs",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/01-cover.mp3"
   },
   {
    "id": "thread",
@@ -84,7 +90,7 @@
     0,
     10
    ],
-   "seconds": 9.57,
+   "seconds": 10.75,
    "title": "The thread",
    "narration": "In 2027, keepers of Assam's folk traditions and international musicians come together to learn and create. The river is the thread.",
    "sources": [
@@ -98,7 +104,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "From the Brahmaputra to the Thames",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/02-thread.mp3"
   },
   {
    "id": "keepers",
@@ -108,7 +115,7 @@
     0,
     10
    ],
-   "seconds": 8.51,
+   "seconds": 9.65,
    "title": "Learn from the keepers",
    "narration": "Each day, keepers teach their tradition to everyone. Roots first: as they practise it, with their consent, before anything is arranged.",
    "sources": [
@@ -122,7 +129,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Tradition labs. Roots first.",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/03-keepers.mp3"
   },
   {
    "id": "four",
@@ -132,7 +140,7 @@
     10,
     22
    ],
-   "seconds": 12.83,
+   "seconds": 14.04,
    "title": "Four traditions",
    "narration": "Bodo Bagurumba, with the kham, sifung and serja. Mising Oi Nitom. Koch-Rajbongshi Kushan Gaan, led on the one-string bena. And the dhol and pepa of Bihu.",
    "sources": [
@@ -146,7 +154,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Bodo · Mising · Koch-Rajbongshi · Bihu",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/04-four.mp3"
   },
   {
    "id": "suite",
@@ -156,7 +165,7 @@
     0,
     12
    ],
-   "seconds": 10.53,
+   "seconds": 11.58,
    "title": "Make something new",
    "narration": "A creation lab, led by Bernardi Music Group: faculty and tradition-bearers co-write the Brahmaputra Suite, a movement for each tradition, credited to it.",
    "sources": [
@@ -170,7 +179,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "The Brahmaputra Suite",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/05-suite.mp3"
   },
   {
    "id": "concert",
@@ -180,7 +190,7 @@
     12,
     24
    ],
-   "seconds": 13.89,
+   "seconds": 14.85,
    "title": "The concert",
    "narration": "On the fifth of June 2027, in Assam: a concert in three parts. Roots. Meeting. And the Suite, closing with Dr Bhupen Hazarika's Mahabahu Brahmaputra.",
    "sources": [
@@ -194,7 +204,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Roots · Meeting · Suite. 5 June 2027, Assam (venue to be chosen)",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/06-concert.mp3"
   },
   {
    "id": "london",
@@ -204,7 +215,7 @@
     10,
     20
    ],
-   "seconds": 8.68,
+   "seconds": 10.22,
    "title": "Our aspiration",
    "narration": "Our aspiration: London, in September 2027, during Totally Thames. Music of the Brahmaputra, beside the Thames.",
    "sources": [
@@ -218,7 +229,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Our aspiration: Totally Thames, September 2027",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/07-london.mp3"
   },
   {
    "id": "join",
@@ -228,7 +240,7 @@
     24,
     30
    ],
-   "seconds": 8.13,
+   "seconds": 8.37,
    "title": "Join us",
    "narration": "Cultural bodies, tradition-bearers, sponsors, universities: join us. All subject to suitable sponsorship.",
    "sources": [
@@ -242,7 +254,8 @@
    "source_line": "The conservatoire's 2027 vision page",
    "on_screen": "Join us. sevensistersconservatoire.org/get-involved. Subject to suitable sponsorship.",
    "lead": 0.25,
-   "tail": 0.7
+   "tail": 0.7,
+   "audio": "audio/08-join.mp3"
   },
   {
    "id": "credits",

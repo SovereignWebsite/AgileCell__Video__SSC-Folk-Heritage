@@ -13,15 +13,17 @@
  "label_end_only": true,
  "voice": {
   "made_by_ai": true,
-  "provider": "fal.ai",
-  "model": "Qwen3-TTS 1.7B (fal-ai/qwen-3-tts/text-to-speech/1.7b)",
-  "voice": "Ryan (a stock voice of the model), the one stock voice for films 5, 6 and the tradition films, at Mondweep's choice (1 Dec 2026)",
+  "provider": "OpenRouter",
+  "model": "openai/gpt-audio",
+  "voice": "ash (a stock preset)",
   "label": "Voice made by AI",
   "settings": "English; temperature 0.7; one take per scene, a second or third where the first had long gaps",
   "voiced_by": "voice@SSC-May27.mondweep, at productions.river's request (R7), relayed by ssc.conductor, 1 Dec 2026",
   "names": "Every spoken name is respelt in the voice-only `say` fields from film/pronunciation.md: Assam, Brahmaputra and Bhupen Hazarika; and, from Mondweep's IPA (1 Dec 2026, 21:30 UTC), Paul Robeson (PAWL ROHB-sun, the UK reading), Zubeen Garg (zoo-BEEN GARG) and Bistirno Parore (bis-TEER-no pah-ROR-eh). The interim \"Ryan\" clips were made before those three were checked.",
   "checked": "Every clip transcribed by fal.ai Whisper: all complete, none cut off.",
-  "status": "stand-in: the \"Ryan\" clips (94.6 s) are interim; account A to re-voice v0.1 in its default voice from the `say` fields (R9, R11). Not released until Mondweep approves the exact version."
+  "speed": 1.2,
+  "script": "tools/voice_film.py",
+  "from": "each scene's say field where set, else its narration"
  },
  "from": {
   "what": "Film 5 v0.1, the first draft from film5/treatment.md and film5/claims.md: player cards, and the ssc3-river block twice (two rivers; why September)",
@@ -76,7 +78,7 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 5.46,
+   "seconds": 3.56,
    "audio": "audio/01-cover.mp3"
   },
   {
@@ -115,7 +117,7 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 8.58,
+   "seconds": 8,
    "audio": "audio/02-rivers.mp3"
   },
   {
@@ -138,7 +140,7 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 11.46,
+   "seconds": 9.62,
    "audio": "audio/03-thames.mp3"
   },
   {
@@ -165,7 +167,7 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 8.51,
+   "seconds": 7.25,
    "audio": "audio/04-fits.mp3"
   },
   {
@@ -201,7 +203,7 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 20.68,
+   "seconds": 19.68,
    "audio": "audio/05-bridge.mp3"
   },
   {
@@ -233,7 +235,7 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 13.14,
+   "seconds": 12.03,
    "audio": "audio/06-september.mp3"
   },
   {
@@ -268,7 +270,7 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 9.71,
+   "seconds": 8.81,
    "audio": "audio/07-november.mp3"
   },
   {
@@ -290,7 +292,7 @@
    "source_line": "The conservatoire's London page (sevensistersconservatoire.org/get-involved/preparations/#london)",
    "lead": 0.25,
    "tail": 0.7,
-   "seconds": 11.46,
+   "seconds": 9.88,
    "audio": "audio/08-close.mp3"
   },
   {

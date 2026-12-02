@@ -233,6 +233,7 @@ const home = shell({
       ${filmMeta({ title: 'One string, many fields', kind: 'Landscape, draft v0.5', len: fmtLen(H.len), transcript: '/video/#transcript', extra: ' · <a href="/video/#main">Every version</a>' })}
     </figure>
   </div>
+  <p class="films-note"><a href="/drafts/">Draft films for review</a>: every film the team is making, newest version first. Drafts, not approved.</p>
   <p class="films-note">Both cuts are drafts for review: the names are still to be checked with the communities, and the film is not yet approved by the Seven Sisters Conservatoire. There is no music, by rule: no machine should imitate songs that belong to living communities.</p>
 </div>
 </section>
