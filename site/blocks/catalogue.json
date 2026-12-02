@@ -209,6 +209,25 @@
  ],
  "drafts": [
   {
+   "id": "film3-v0.4",
+   "title": "Brahmaputra: River of Songs",
+   "version": "v0.4",
+   "url": "/drafts/film3-v0.4/",
+   "seconds": 91.5,
+   "components": [
+    "ssc3-open",
+    "ssc3-river",
+    "ssc3-four",
+    "ssc3-suite"
+   ],
+   "voiced": true,
+   "path": "film3/v0.4",
+   "changed": "2026-12-02T00:39:29+00:00",
+   "commit": "8e8d2dc",
+   "author": "Claude",
+   "change": "R12: films 3 v0.4, 5 v0.1 and 6 v0.1 voiced (OpenRouter, ash, 1.2x, speech only); tools/render.js renders any draft to MP4 in this cell; home page links /drafts/"
+  },
+  {
    "id": "film3",
    "title": "Brahmaputra: River of Songs",
    "version": "v0.1",
@@ -314,36 +333,66 @@
    "change": "Film 4 voiced in Mondweep's voice: main v0.1 (128.0 s) and the elevator cta (R5)"
   },
   {
+   "id": "film4-v0.2",
+   "title": "Two teams, one purpose",
+   "version": "v0.2",
+   "url": "/drafts/film4-v0.2/",
+   "seconds": 132.2,
+   "components": [
+    "ssc-graph"
+   ],
+   "voiced": true,
+   "path": "film4/v0.2",
+   "changed": "2026-12-01T21:36:09+00:00",
+   "commit": "63c41d9",
+   "author": "productions.two-teams",
+   "change": "Film 4 v0.2: English captions (WebVTT) and 9:16 posters for both cuts, for the Release and the website embed"
+  },
+  {
+   "id": "film4-elevator-v0.2",
+   "title": "Two teams, one purpose: the 30-second cut",
+   "version": "v0.2",
+   "url": "/drafts/film4-elevator-v0.2/",
+   "seconds": 31.2,
+   "components": [],
+   "voiced": true,
+   "path": "film4/elevator/v0.2",
+   "changed": "2026-12-01T21:36:09+00:00",
+   "commit": "63c41d9",
+   "author": "productions.two-teams",
+   "change": "Film 4 v0.2: English captions (WebVTT) and 9:16 posters for both cuts, for the Release and the website embed"
+  },
+  {
    "id": "film6-v0.1",
    "title": "Bagurumba",
    "version": "v0.1",
    "url": "/drafts/film6-v0.1/",
-   "seconds": 88.3,
+   "seconds": 94.9,
    "components": [
     "ssc3-four"
    ],
-   "voiced": false,
+   "voiced": true,
    "path": "film6/v0.1",
-   "changed": "2026-12-01T11:31:17+00:00",
-   "commit": "03372fc",
-   "author": "productions.bagurumba",
-   "change": "Film 6 v0.1: treatment and scenes; B31 doing; R6 to account A"
+   "changed": "2026-12-02T00:39:29+00:00",
+   "commit": "8e8d2dc",
+   "author": "Claude",
+   "change": "R12: films 3 v0.4, 5 v0.1 and 6 v0.1 voiced (OpenRouter, ash, 1.2x, speech only); tools/render.js renders any draft to MP4 in this cell; home page links /drafts/"
   },
   {
    "id": "film5-v0.1",
    "title": "From the Brahmaputra to the Thames",
    "version": "v0.1",
    "url": "/drafts/film5-v0.1/",
-   "seconds": 84.1,
+   "seconds": 84.4,
    "components": [
     "ssc3-river"
    ],
-   "voiced": false,
+   "voiced": true,
    "path": "film5/v0.1",
-   "changed": "2026-12-01T11:36:11+00:00",
-   "commit": "8828796",
-   "author": "productions.river",
-   "change": "Film 5 v0.1: silent draft page at /drafts/film5-v0.1/"
+   "changed": "2026-12-02T00:39:29+00:00",
+   "commit": "8e8d2dc",
+   "author": "Claude",
+   "change": "R12: films 3 v0.4, 5 v0.1 and 6 v0.1 voiced (OpenRouter, ash, 1.2x, speech only); tools/render.js renders any draft to MP4 in this cell; home page links /drafts/"
   }
  ],
  "teams": [
