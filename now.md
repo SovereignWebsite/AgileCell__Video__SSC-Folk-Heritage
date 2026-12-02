@@ -2,6 +2,8 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: the requester's team (ssc.conductor@SSC-May27.mondweep), from 1 Dec 2026; account A (cl-1.productions.ssc) supports. Until 1 Dec: c.productions-ssc (account C).
 
+- 2 Dec 09:40 UTC (productions.river): Mondweep approves film 5 v0.1 as voiced by account A (8e8d2dc), for the website (chronicle.md, relayed by ssc.conductor). English captions film5/v0.1/film5-v0.1.en.vtt and poster film5/v0.1/film5-v0.1-poster.jpg committed for ssc.conductor's render.
+
 - 2 Dec 09:45 UTC (productions.bagurumba): Mondweep approves film 6 v0.1 as voiced by account A (8e8d2dc, 94.9 s), for the website, name card kept (relayed by ssc.conductor; chronicle.md). English captions film6/v0.1/film6-v0.1.en.vtt and the 9:16 poster film6/v0.1/film6-v0.1-poster.jpg committed for ssc.conductor's render. B31 to review.
 - 2 Dec 09:50 UTC (productions.brahmaputra): Mondweep approves film 3 v0.4 (account A's voice) for the website (chronicle.md); English captions (WebVTT) and a 9:16 poster committed in film3/v0.4/. As voiced it runs 91.5 s; a way to under 90 without re-voicing put to him under R4.
 
